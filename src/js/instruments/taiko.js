@@ -14,7 +14,7 @@
 .taiko-pad { position: relative; border: 0; padding: 0; cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; color: #14201e; font: 800 1.05rem var(--font-body); }
 .taiko-pad span { display: block; pointer-events: none; }
 .taiko-pad small { font-weight: 600; font-size: .74rem; opacity: .8; display: block; }
-.taiko-don { aspect-ratio: 1 / 1; max-height: 300px; width: 100%; border-radius: 50%; background: radial-gradient(circle at 50% 50%, #f3e1bd 0 34%, #e4c991 35% 100%); box-shadow: 0 0 0 10px #7a3b1e, 0 0 0 13px #3b1d0e, inset 0 0 0 2px rgba(0,0,0,.25); display: grid; place-items: center; align-content: center; }
+.taiko-don { aspect-ratio: 1 / 1; width: min(100%, 300px); justify-self: center; border-radius: 50%; background: radial-gradient(circle at 50% 50%, #f3e1bd 0 34%, #e4c991 35% 100%); box-shadow: 0 0 0 10px #7a3b1e, 0 0 0 13px #3b1d0e, inset 0 0 0 2px rgba(0,0,0,.25); display: grid; place-items: center; align-content: center; }
 .taiko-don .rim { position: absolute; inset: 3%; border-radius: 50%; border: 2px dashed rgba(60,30,10,.35); pointer-events: none; }
 .taiko-side { display: grid; gap: 12px; grid-template-rows: 1fr 1fr; }
 .taiko-ka { border-radius: 14px; background: #c9553a; box-shadow: inset 0 0 0 3px #7a3b1e; min-height: 64px; color: #fff4e6; }

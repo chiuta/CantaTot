@@ -114,7 +114,7 @@
 .shaku-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .shaku-opt{min-height:44px;min-width:64px}
 .shaku-seq{display:flex;gap:6px;flex-wrap:wrap}
-.shaku-seq span{padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);font-weight:600;min-width:40px;text-align:center}
+.shaku-seq span{color:var(--ink);padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);font-weight:600;min-width:40px;text-align:center}
 .shaku-seq span.on{background:var(--brass-soft);border-color:var(--brass)}
 .shaku-tab td,.shaku-tab th{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line)}
 .shaku-tab{border-collapse:collapse;width:100%}

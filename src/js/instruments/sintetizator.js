@@ -39,7 +39,7 @@
 .sint-panel { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
 .sint-sec { border: 1px solid var(--stage-line); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .sint-sec h4 { margin: 0; font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: #e0a443; font-family: var(--font-body); }
-.sint-ctl .sint-lab { display: flex; justify-content: space-between; gap: 8px; }
+.sint-lab { display: flex; justify-content: space-between; gap: 8px; }
 .sint-ctl output { color: var(--stage-ink); font-variant-numeric: tabular-nums; font-weight: 600; }
 .sint-ctl input[type=range] { width: 100%; min-height: 28px; margin: 0; }
 .sint-waves { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
@@ -51,7 +51,7 @@
 .sint-view { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .sint-view canvas { width: 100%; height: 110px; background: #0e1816; border: 1px solid var(--stage-line); border-radius: 8px; display: block; }
 .sint-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-.sint-bar .field { min-width: 120px; }
+.sint-bar .field { min-width: 120px; } .sint-bar .sint-lab { gap: 12px; }
 .sint-info { font-variant-numeric: tabular-nums; }
 .sint-chain { display: flex; flex-wrap: wrap; gap: 6px; align-items: stretch; }
 .sint-blk { border: 1px solid var(--stage-line); border-radius: 8px; padding: 8px 12px; display: flex; flex-direction: column; min-width: 96px; transition: background .25s, border-color .25s; }
