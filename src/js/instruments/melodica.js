@@ -582,13 +582,14 @@
   ];
   function renderRef(el) {
     const items = SCALES.map((s) => Object.assign({ id: s.id, title: s.title, bpm: 72, seq: scaleSeq(s.toks), note: s.note || 'Urcă și coboară legato, apoi încearcă cu limba.' }, s.fingers ? { fingers: s.fingers } : {}));
-    el.append(h('h3', 'Game'), sequenceStage(el, { items, lo: 53, hi: 86, art: 'legato', height: 130 }) && null);
+    el.append(h('h3', 'Game: urcă și coboară'));
+    sequenceStage(el, { items, lo: 53, hi: 86, art: 'legato', height: 130 });
     const chords = h('table', h('thead', h('tr', ['Acord', 'Note', 'Treaptă în Do major'].map((t) => h('th', t)))),
       h('tbody', [['Do major', 'Do – Mi – Sol (C E G)', 'I'], ['Fa major', 'Fa – La – Do (F A C)', 'IV'], ['Sol major', 'Sol – Si – Re (G B D)', 'V'], ['la minor', 'La – Do – Mi (A C E)', 'vi']].map((r) => h('tr', r.map((c) => h('td', c))))));
     const dyn = h('table', h('thead', h('tr', ['Semn', 'Nume', 'Aer (melodica)'].map((t) => h('th', t)))),
-      h('tbody', [['pp', 'pianissimo, foarte încet', 'puțin, aproape un șoapte'], ['p', 'piano, încet', 'puțin'], ['mp', 'mezzopiano', 'mediu spre puțin'], ['mf', 'mezzoforte', 'mediu'], ['f', 'forte, tare', 'mult, dar controlat'], ['ff', 'fortissimo, foarte tare', 'cât se poate fără sunet strident']].map((r) => h('tr', r.map((c) => h('td', c))))));
+      h('tbody', [['pp', 'pianissimo, foarte încet', 'puțin, aproape în șoaptă'], ['p', 'piano, încet', 'puțin'], ['mp', 'mezzopiano', 'mediu spre puțin'], ['mf', 'mezzoforte', 'mediu'], ['f', 'forte, tare', 'mult, dar controlat'], ['ff', 'fortissimo, foarte tare', 'cât se poate fără sunet strident']].map((r) => h('tr', r.map((c) => h('td', c))))));
     const art = h('table', h('thead', h('tr', ['Semn', 'Nume', 'Cum sună pe melodica'].map((t) => h('th', t)))),
-      h('tbody', [['arc peste note', 'legato (liră)', 'o singură „du”, degetele schimbă nota fără reatac'], ['punct sub/peste notă', 'staccato', 'notă scurtă, aerul se oprește repede'], ['liniuță', 'tenuto', 'notă ținută complet, ușor apăsată cu limba'], ['>', 'accent', 'atac mai puternic cu limba și un plus de aer']].map((r) => h('tr', r.map((c) => h('td', c))))));
+      h('tbody', [['arc peste note', 'legato (liră)', 'o singură „du”, degetele schimbă nota fără reatac'], ['punct sub/peste notă', 'staccato', 'notă scurtă, aerul se oprește repede'], ['liniuță', 'tenuto', 'notă ținută pe toată valoarea, cu atac ușor'], ['>', 'accent', 'atac mai puternic cu limba și un plus de aer']].map((r) => h('tr', r.map((c) => h('td', c))))));
     const names = h('table', h('thead', h('tr', ['Română', 'Do', 'Re', 'Mi', 'Fa', 'Sol', 'La', 'Si'].map((t) => h('th', t)))), h('tbody', h('tr', ['Literă internațională', 'C', 'D', 'E', 'F', 'G', 'A', 'B'].map((t) => h('td', t)))));
     el.append(
       h('div.card', h('h3', 'Acorduri simple pentru acompaniament'), h('div.melodica-tbl-wrap.prose', chords), h('p.small.muted', 'Pe melodica poți cânta două sau trei clape deodată, în modul „Acorduri” din tabul Cântă. La instrumentele cu 32 de clape, acordurile de trei sunete sunt la limita comodă a mâinii.')),
@@ -664,7 +665,7 @@
         { id: 'gama-pent', title: 'Pentatonica Do', seq: scaleSeq(['C4', 'D4', 'E4', 'G4', 'A4', 'C5']), bpm: 72 }], lo: 53, hi: 79, height: 120 }); } },
 
     { id: 'oda', title: 'Prima melodie: Oda bucuriei', level: 2, minutes: 12,
-      html: `<p>Tema din finalul Simfoniei a IX-a de Beethoven este un cântec de domeniu public și intră întreg în poziția Do–Sol: 3 4 5 – 5 4 3 2 – 1 1 2 3 – 3 2 2 (pentru primul rând).</p>
+      html: `<p>Tema din finalul Simfoniei a IX-a de Beethoven este un cântec de domeniu public și intră întreg în poziția Do–Sol: 3 3 4 5 – 5 4 3 2 – 1 1 2 3 – 3 2 2 (primul rând).</p>
 <p>Pași de lucru: 1) Ascultă. 2) Exersează pas cu pas, cu clapa luminată. 3) Oprește luminarea și cântă din memorie. 4) Cântă legato, cu respirație la sfârșitul fiecărui rând.</p>`,
       demo(el) { sequenceStage(el, { items: [MELODII[0]], lo: 53, hi: 79, height: 120 }); } },
 
@@ -685,7 +686,7 @@
 <li>Nu trage aer prin muștiuc; sufli doar.</li>
 <li>După cântat, scoate muștiucul, scutură ușor instrumentul cu orificiul în jos ca să iasă condensul, apoi lasă-l la uscat.</li>
 <li>Nu îndoi lamelele și nu băga obiecte în interior. Păstrează instrumentul în husă, ferit de umezeală și căldură puternică.</li>
-<li>Acordajul este fix de la fabrică, în general la La = 440 Hz. Dacă o notă sună greșit, ceea ce se face la un service nu se face acasă.</li></ul>
+<li>Acordajul este fix de la fabrică, în general la La = 440 Hz. Dacă o notă sună fals, nu încerca să o repari singur: apelează la un service.</li></ul>
 <div class="note">Detaliile exacte (ce se poate demonta, cum se curăță) diferă între modele: citește instrucțiunile producătorului sau întreabă un profesor.</div>` },
   ];
 
