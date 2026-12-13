@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Violă — modul pentru „Școala de instrumente”. Acordaj Do–Sol–Re–La (C3 G3 D4 A4), citire în cheia de Do (alto). */
 (function () {
   'use strict';

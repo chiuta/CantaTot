@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul FLAUT DE PAN (model didactic: 15 tuburi închise, gama Do major, Do4 … Do6). */
 (function () {
   'use strict';

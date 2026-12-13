@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul VIOARĂ. Acordaj Sol-Re-La-Mi (G3 D4 A4 E5), poziția I. */
 (function () {
   'use strict';

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul Bouzouki (tetrachordo Do–Fa–La–Re = C4 F4 A4 D5, 4 coruri duble). */
 (function () {
   'use strict';

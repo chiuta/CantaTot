@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modul OCARINĂ (transversală, 12 găuri, alto în Do: La4–Fa6). */
 (function () {
   'use strict';

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul ORGĂ (orgă cu tuburi + ruda ei electronică, Hammond).
    Sinteză aditivă: fiecare registru/trăgător adaugă o sinusoidă la armonica lui. */
 (function () {

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Eufoniu în Si♭, 3 pistoane (al 4-lea opțional), cheia Fa, sunet real. Modul de sine stătător. */
 (function () {
   const S = window.School, h = S.h, A = S.audio, M = S.music;

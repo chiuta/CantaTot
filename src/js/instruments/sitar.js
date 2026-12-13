@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Sitar — modul pentru „Școala de instrumente”. Sa = Do (C4) în tot modulul. */
 (function () {
   const S = window.School, h = S.h, A = S.audio, M = S.music;

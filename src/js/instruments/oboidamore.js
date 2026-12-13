@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Oboi d'amore — modul „Școala de instrumente”. Instrument în La: nota scrisă sună o terță mică mai jos. */
 (function () {
   'use strict';

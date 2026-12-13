@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Kora vest-africană (21 de coarde) — modul pentru „Școala de instrumente”.
    Acordaj heptatonic SIMPLIFICAT (Do major diatonic, Do3–Si5), așezare simplificată: coarde alternate stânga/dreapta. */
 (function () {

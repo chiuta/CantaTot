@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Tubă în Si♭ (BB♭), 3 pistoane, cheia Fa, sunet real. Modul de sine stătător. */
 (function () {
   const S = window.School, h = S.h, A = S.audio, M = S.music;

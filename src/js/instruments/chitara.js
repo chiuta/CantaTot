@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul CHITARĂ (clasică / acustică, acordaj standard Mi La Re Sol Si Mi). */
 (function () {
   'use strict';

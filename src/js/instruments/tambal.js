@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Țambal — modul pentru „Școala de instrumente”. Vezi MODULE_API.md.
    Dispunerea notelor este una didactică, simplificată (rânduri cromatice), NU harta reală a corzilor. */
 (function () {

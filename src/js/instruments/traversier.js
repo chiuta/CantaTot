@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Flaut traversier (Boehm, în Do) — modul pentru „Școala de instrumente”. */
 (function () {
   const S = window.School, h = S.h, A = S.audio, M = S.music;

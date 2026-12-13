@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul CORNET (în Si♭, 3 piston-uri).
    Aplicația afișează nota SCRISĂ; sunetul real este cu un ton (2 semitonuri) mai jos. */
 (function () {

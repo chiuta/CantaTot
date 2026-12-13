@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul CAJON. Un singur fișier, de sine stătător. */
 (function () {
   'use strict';

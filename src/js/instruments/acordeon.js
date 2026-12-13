@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Acordeon — clape la mâna dreaptă, bași Stradella la mâna stângă. */
 (function () {
   'use strict';

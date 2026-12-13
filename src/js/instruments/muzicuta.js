@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Muzicuță diatonică (10 găuri, Do, acordaj Richter) — modul pentru Școala de instrumente. */
 (function () {
   'use strict';

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul CAVAL (flaut de capăt cu 5 găuri), model didactic în Re.
    Sunet sintetizat: sinus + puține parțiale + suflu (zgomot filtrat pe frecvența notei) + vibrato lent. */
 (function () {

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modul CONTRABAS.
    Convenție internă: notele scrise ca text ('F2', 'Bb2') sunt note SCRISE în cheia Fa;
    contrabasul sună cu o octavă mai jos, deci înălțimea reală = midi scris − 12. */

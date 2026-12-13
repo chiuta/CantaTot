@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Fagot — modul pentru „Școala de instrumente”. Un singur fișier, de sine stătător. */
 (function () {
   const S = window.School, h = S.h, A = S.audio;

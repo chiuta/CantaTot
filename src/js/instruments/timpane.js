@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Timpane (set de 4, acordabile prin pedală). Modul de sine stătător. */
 (function () {
   const S = window.School, h = S.h, A = S.audio, M = S.music;

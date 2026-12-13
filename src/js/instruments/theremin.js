@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul Theremin.
    Suprafață pointer/touch: axa X = înălțime (continuă, logaritmică), axa Y = volum (sus = mai tare). */
 (function () {

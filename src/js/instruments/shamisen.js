@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Shamisen (lăută japoneză cu 3 coarde) — modul pentru „Școala de instrumente”. */
 (function () {
   const S = window.School, h = S.h, A = S.audio, M = S.music;

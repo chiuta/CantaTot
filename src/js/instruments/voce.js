@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul Voce (cântatul).
    Aplicația NU folosește microfonul: nu poate asculta ce cânți. Antrenează urechea, respirația, memoria melodică și înțelegerea tehnicii. */
 (function () {

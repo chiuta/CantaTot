@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Fluier ciobănesc cu dop, 6 găuri, în Re — modul pentru „Școala de instrumente”. */
 (function () {
   'use strict';

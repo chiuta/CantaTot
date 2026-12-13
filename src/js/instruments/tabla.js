@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Tabla — modul pentru „Școala de instrumente”. De sine stătător; vezi MODULE_API.md. */
 (function () {
   const S = window.School, h = S.h, A = S.audio, M = S.music;

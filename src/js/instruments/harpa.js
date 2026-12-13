@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul HARPĂ (harpă cu clape, acordată în Do major). */
 (function () {
   'use strict';

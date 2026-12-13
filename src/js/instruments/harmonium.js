@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul HARMONIUM (harmoniumul indian portabil, cu burduf pompat cu mâna stângă). */
 (function () {
   'use strict';

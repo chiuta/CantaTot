@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Xilofon (și marimba, vibrafon, glockenspiel) — modul pentru „Școala de instrumente”. */
 (function () {
   'use strict';

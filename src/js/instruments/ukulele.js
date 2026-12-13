@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul Ukulele (sopran/concert, acordaj reentrant Sol-Do-Mi-La = G4 C4 E4 A4). */
 (function () {
   'use strict';

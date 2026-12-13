@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul Balalaică (balalaica prima, acordaj Mi-Mi-La = E4 E4 A4). */
 (function () {
   'use strict';

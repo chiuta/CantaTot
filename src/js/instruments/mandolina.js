@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Mandolină — modul de instrument pentru „Școala de instrumente”. De sine stătător. */
 (function () {
   'use strict';

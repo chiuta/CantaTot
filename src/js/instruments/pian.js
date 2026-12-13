@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul PIAN. Vezi MODULE_API.md. */
 (function () {
   'use strict';

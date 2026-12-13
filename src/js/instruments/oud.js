@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Oud — modul pentru „Școala de instrumente”. Lăută fără taste; acordaj ales: Do2–Fa2–La2–Re3–Sol3–Do4 (6 coruri, 11 coarde). */
 (function () {
   const S = window.School, h = S.h, A = S.audio, M = S.music;

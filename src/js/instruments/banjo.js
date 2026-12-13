@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Banjo cu 5 corzi (acordaj Sol deschis, gDGBD) — modul pentru Școala de instrumente. */
 (function () {
   const S = window.School, h = S.h, A = S.audio, M = S.music;

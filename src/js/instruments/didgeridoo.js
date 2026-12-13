@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Didgeridoo — modul pentru Școala de instrumente. Sunet sintetizat (dronă, vocale/formanți, toot, ritm pe limbă). */
 (function () {
   'use strict';

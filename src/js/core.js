@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — core: registry, routing, audio engine, shared UI.
    Instrument modules call School.register({...}). See MODULE_API.md. */
 (function () {

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Cimpoi (sac + cântător cu 7 găuri + burdon) — modul pentru „Școala de instrumente”. */
 (function () {
   'use strict';

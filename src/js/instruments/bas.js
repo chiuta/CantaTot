@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul „Chitară bas” (4 corzi, Mi–La–Re–Sol). */
 (function () {
   'use strict';

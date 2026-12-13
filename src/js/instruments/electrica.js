@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Chitară electrică — modul pentru „Școala de instrumente”. Vezi MODULE_API.md. */
 (function () {
   'use strict';

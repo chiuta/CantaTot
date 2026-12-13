@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Steelpan (steel drum) — modul pentru „Școala de instrumente”. */
 (function () {
   'use strict';

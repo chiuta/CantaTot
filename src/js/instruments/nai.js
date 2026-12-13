@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Școala de instrumente — modulul NAI (nai românesc, diatonic, în Sol major, 20 de tuburi: Si3 … Sol6). */
 (function () {
   'use strict';

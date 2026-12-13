@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Cobză — modul pentru „Școala de instrumente”. Acordaj folosit: Re–La–Re–Sol (d–a–d–g). */
 (function () {
   const S = window.School, h = S.h, A = S.audio, M = S.music;

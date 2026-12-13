@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Saxofon alto (Mi♭) — modul pentru „Școala de instrumente”. Toate notele din date sunt note SCRISE;
    sunetul real este cu o sextă mare (9 semitonuri) mai jos. */
 (function () {

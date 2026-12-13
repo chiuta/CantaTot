@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /* Trombon tenor (Si♭, scris în Do, cheia Fa). Toate notele se calculează din model: poziție (1–7) + armonică (1–8). */
 (function () {
   'use strict';
