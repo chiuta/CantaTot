@@ -43,12 +43,21 @@ jsonld = {
     'license': 'https://www.apache.org/licenses/LICENSE-2.0', 'image': HOST + 'screenshot.png',
     'author': {'@type': 'Person', 'name': 'chiuta.ro', 'url': 'https://chiuta.ro/'},
 }
+SW_REG = ("if('serviceWorker' in navigator&&window.isSecureContext&&/^https?:$/.test(location.protocol))addEventListener('load',function(){"
+          "var s=navigator.serviceWorker;s.register('./sw.js',{updateViaCache:'none'}).catch(function(){});"
+          "s.ready.then(function(r){if(s.controller)return r.update()}).catch(function(){})})")
 meta = '\n'.join([
     kit,
     '<meta name="application-version" content="%s">' % VERSION,
     '<meta name="last-updated" content="%s">' % UPDATED,
     '@@CSP@@',
     '<meta name="theme-color" content="#14201d">',
+    '<!--fff:pwa:start-->',
+    '<link rel="manifest" href="manifest.webmanifest">',
+    '<link rel="icon" type="image/png" href="icon-192.png">',
+    '<link rel="apple-touch-icon" href="icon-192.png">',
+    '<script>' + SW_REG + '</script>',
+    '<!--fff:pwa:end-->',
     '<meta name="description" content="%s">' % DESC,
     '<meta name="author" content="chiuta.ro">',
     '<link rel="canonical" href="%s">' % HOST,
@@ -76,10 +85,10 @@ html = re.sub(r'<meta name="claude:search" content="[^"]*">', '<meta name="claud
 # fff-info: după kit, înainte de aplicație
 info = {
     'schema': 1, 'slug': SLUG, 'name': TITLE, 'version': VERSION, 'updated': UPDATED, 'description': DESC,
-    'egress': [], 'permissions': ['clipboard', 'localStorage', 'Web Crypto', 'BroadcastChannel'],
+    'egress': [], 'permissions': ['clipboard', 'serviceWorker', 'localStorage', 'Web Crypto', 'BroadcastChannel'],
     'storageKeys': ['scoala.'], 'sizeBytes': 0, 'sha256': '',
     'csp': {'present': True, 'directives': {}, 'scriptInline': 'hash', 'connect': "'self' data: blob:"},
-    'features': {'export': True, 'import': True, 'i18n': ['ro'], 'pwa': {'manifest': False, 'serviceWorker': False}, 'modules': MODULES},
+    'features': {'export': True, 'import': True, 'i18n': ['ro'], 'pwa': {'manifest': True, 'serviceWorker': True}, 'modules': MODULES},
     'kit': {'version': '1.8.2', 'modules': MODULES}, 'selfSerializing': False, 'exceptions': [],
 }
 
@@ -101,7 +110,7 @@ hashes = sorted(set(hashes))
 dirs = {
     'default-src': "'none'", 'script-src': ' '.join("'sha256-%s'" % h for h in hashes), 'style-src': "'unsafe-inline'",
     'img-src': "'self' data: blob:", 'media-src': "'self' data: blob:", 'connect-src': "'self' data: blob:",
-    'base-uri': "'none'", 'form-action': "'none'", 'upgrade-insecure-requests': '',
+    'manifest-src': "'self'", 'worker-src': "'self'", 'base-uri': "'none'", 'form-action': "'none'", 'upgrade-insecure-requests': '',
 }
 csp = '; '.join((k + ' ' + v).strip() for k, v in dirs.items())
 html = html.replace('@@CSP@@', '<meta http-equiv="Content-Security-Policy" content="%s">' % csp)
@@ -120,6 +129,15 @@ for _ in range(4):
     size = new_size
 digest = hashlib.sha256(canon).hexdigest()
 out = out.replace('data-fff-hash=""', 'data-fff-hash="%s"' % digest, 1).replace('"sha256":""', '"sha256":"%s"' % digest, 1)
+outdir = os.path.dirname(os.path.abspath(sys.argv[1])) if len(sys.argv) > 1 else ROOT
+json.dump({'name': NAME, 'short_name': NAME, 'id': './', 'start_url': './', 'scope': './', 'display': 'standalone', 'lang': 'ro',
+           'description': DESC, 'background_color': '#14201d', 'theme_color': '#14201d', 'categories': ['education', 'music'],
+           'icons': [{'src': 'icon-192.png', 'sizes': '192x192', 'type': 'image/png', 'purpose': 'any'},
+                     {'src': 'icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any'},
+                     {'src': 'icon-maskable-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}],
+           'x_fff_pwa': 1}, open(os.path.join(outdir, 'manifest.webmanifest'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+sw = read(os.path.join(ROOT, 'vendor', 'sw-template.js')).replace('{{SLUG}}', SLUG).replace('{{VERSION}}', VERSION)
+open(os.path.join(outdir, 'sw.js'), 'w', encoding='utf-8').write(sw)
 dest = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'index.html')
 open(dest, 'w', encoding='utf-8').write(out)
 print('%d scripturi inline, %d hash-uri CSP, %d octeți, sha256 %s' % (n_scripts, len(hashes), len(out.encode('utf-8')), digest[:12]))

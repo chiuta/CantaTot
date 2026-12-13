@@ -13,7 +13,8 @@ Fișierul include kitul „trade-free” FFF (`vendor/fff-kit-1.8.2.html`): apas
 ## Structură
 - `index.html` – aplicația completă (generată).
 - `src/` – sursele: `css/app.css`, `js/core.js` (audio, rutare, plan personalizat) și un modul pe instrument în `js/instruments/`.
-- `vendor/` – kitul FFF inclus la build.
+- `vendor/` – kitul FFF și șablonul service worker-ului, incluse la build.
+- `manifest.webmanifest`, `sw.js`, `icon-*.png` – PWA (instalabilă, funcționează offline după prima vizită; pictogramele se regenerează cu `node tools/make-icons.js`).
 - `screenshot.png` – imaginea de previzualizare (Open Graph / Twitter), 1280×800.
 - `build-single.py` – reconstruiește `index.html` din `src/`, adaugă kitul, CSP, metadate și hash-ul: `python3 build-single.py`.
 - `MODULE_API.md` – contractul unui modul de instrument; `BRIEF_COMMON.md` – cerințele de conținut.
