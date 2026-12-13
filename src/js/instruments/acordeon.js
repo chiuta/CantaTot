@@ -542,7 +542,7 @@
     const grid = stradella({ cols: [1, 2, 3, 4, 5, 6, 7, 8], onDown: (r, c) => { info.textContent = btnInfo(r, c); } });
     let lab = true;
     const tog = h('button.btn', { type: 'button', 'aria-pressed': 'false', onclick: () => { lab = !lab; grid.labels(lab); tog.setAttribute('aria-pressed', String(!lab)); } }, 'Ascunde numele (ca pe instrument)');
-    el.append(h('div.stage', h('span.small.muted', 'Rândul de sus e cel de lângă burduf. Butonul cu inel auriu este Do-ul marcat; Mi (și La♭, în afara imaginii) au de obicei un semn mai mic.'),
+    el.append(h('div.stage', h('span.small.muted', 'Rândul de sus e cel de lângă burduf. Butonul cu inel auriu este Do-ul marcat; Pe unele instrumente și Mi (sau La♭, în afara imaginii) au un semn mai mic.'),
       grid.el, info, h('div.row', tog)));
   }
 
@@ -604,8 +604,8 @@
         '<ul><li><strong>Coloanele merg din cvintă în cvintă</strong>: … Si♭ – Fa – <strong>Do</strong> – Sol – Re – La – Mi … Urcând pe instrument (spre bărbie) mergi spre Sol, Re, La; coborând, spre Fa, Si♭, Mi♭.</li>' +
         '<li><strong>Fiecare coloană are aceleași rânduri</strong>, numărate de la burduf spre exterior:</li></ul>' +
         '<table><tr><th>Rând</th><th>Ce sună</th><th>Pe coloana Do</th></tr><tr><td>1. Contrabas</td><td>terța mare a fundamentalei</td><td>Mi</td></tr><tr><td>2. Bas fundamental</td><td>nota coloanei</td><td>Do</td></tr><tr><td>3. Major</td><td>acord major</td><td>Do – Mi – Sol</td></tr><tr><td>4. Minor</td><td>acord minor</td><td>Do – Mi♭ – Sol</td></tr><tr><td>5. Septimă</td><td>acord de septimă de dominantă</td><td>Do – Mi – Si♭</td></tr><tr><td>6. Micșorat</td><td>acord micșorat</td><td>Do – Mi♭ – La</td></tr></table>' +
-        '<p>Basul fundamental <strong>Do are un semn în relief</strong> (o adâncitură sau o piatră). Pe instrumentele mai mari sunt marcate și La♭ și Mi. Pune degetul <strong>4</strong> pe Do-ul marcat: de aici numeri restul.</p>' +
-        '<p class="small muted">Acordeoanele de 48 de bași au doar primele patru rânduri; cele de 72 au cinci.</p>',
+        '<p>Basul fundamental <strong>Do are un semn în relief</strong> (o adâncitură sau o piatră). Pe unele instrumente mai sunt marcate și alte butoane (de exemplu Mi și La♭). Pune degetul <strong>4</strong> pe Do-ul marcat: de aici numeri restul.</p>' +
+        '<p class="small muted">Instrumentele mici au mai puține coloane și uneori mai puține rânduri (de exemplu doar primele patru); cele mari le au pe toate șase.</p>',
       demo: demoOrient },
     { id: 'umpa', title: 'Bas–acord: „um-pa” în 2/4', level: 1, minutes: 10,
       html: '<p>Acompaniamentul de bază al acordeonului este <strong>bas – acord</strong>: „um” (basul, pe timpul 1) și „pa” (acordul, pe timpul 2).</p>' +
@@ -651,7 +651,7 @@
       demo(el) { accomp(el, { pat: 'umpa', prog: ['Lam', 'Lam', 'Rem', 'Rem', 'Mi7', 'Mi7', 'Lam', 'Lam'], alt: true, cols: [4, 5, 6, 7, 8, 9], rows: [0, 1, 2, 3, 4], bpm: 92, pick: { pats: ['umpa', 'vals', 'hora'], progs: [{ n: 'La m – Re m – Mi7 – La m', ch: ['Lam', 'Lam', 'Rem', 'Rem', 'Mi7', 'Mi7', 'Lam', 'Lam'] }, { n: 'Do – Sol7 – Sol7 – Do', ch: ['Do', 'Do', 'Sol7', 'Sol7', 'Sol7', 'Sol7', 'Do', 'Do'] }, { n: 'La m – Mi7', ch: ['Lam', 'Lam', 'Mi7', 'Mi7', 'Mi7', 'Mi7', 'Lam', 'Lam'] }] } }); } },
     { id: 'piesa', title: 'Prima piesă: un vals cu um-pa-pa', level: 2, minutes: 20,
       html: '<p><strong>Clementine</strong> este un vals simplu, numai cu două acorduri: <strong>Do</strong> și <strong>Sol7</strong>. Melodia e scrisă aici în Do major, între Sol și Sol-ul de deasupra.</p>' +
-        '<ul><li><strong>Anacruza:</strong> primele două note („Oh, my…”) vin înaintea primei măsuri întregi; stânga intră abia pe timpul 1 următor.</li>' +
+        '<ul><li><strong>Anacruza:</strong> primele două note vin înaintea primei măsuri întregi; stânga intră abia pe timpul 1 următor.</li>' +
         '<li><strong>Dreapta:</strong> pornește cu degetul 2 pe Do, ca degetul 1 să ajungă ușor la Sol-ul de jos, iar 5 la Sol-ul de sus.</li>' +
         '<li><strong>Stânga:</strong> um-pa-pa. Unde același acord ține două măsuri, basul alternează cu cvinta (Do → Sol, Sol → Re).</li>' +
         '<li><strong>Burduful:</strong> schimbi la fiecare 4 măsuri, la capătul versului.</li></ul>' +

@@ -544,7 +544,7 @@
     { id: 'la-acord', title: 'La-ul de acord', level: 2, minutes: 8,
       html: `<p>Înaintea unui concert, <strong>oboiul dă La-ul</strong> după care se acordează toată orchestra. Motivele: sunetul lui pătrunzător se aude limpede prin tot ansamblul, iar înălțimea lui e stabilă – un oboi nu poate fi lungit sau scurtat ca alte instrumente, intonația ține mai ales de ancie.</p>
 <ul><li>Nota este <strong>La4</strong>: mâna stângă, degetele 1 2.</li>
-<li>Standardul internațional este <strong>La = 440 Hz</strong>; multe orchestre europene, inclusiv din România, acordează la <strong>442 Hz</strong>. Diferența e de numai 8 cenți, dar se aude.</li>
+<li>Standardul internațional este <strong>La = 440 Hz</strong>; multe orchestre europene acordează la <strong>442 Hz</strong> (sau puțin peste 440). Diferența e de numai 8 cenți, dar se aude.</li>
 <li>Oboistul verifică La-ul cu acordorul, apoi îl ține lung, drept, <strong>fără vibrato</strong> și fără să-l „împingă”.</li></ul>
 <p>Când două sunete sunt aproape la fel de înalte, se aud <strong>bătăi</strong> – o unduire a volumului. Cu cât bătăile sunt mai rare, cu atât ești mai aproape. Antrenează-ți urechea mai jos.</p>
 <p class="note">Dacă La-ul tău e mereu jos: ancia e prea veche sau prea trasă afară, ori aerul e prea leneș. Dacă e mereu sus: muști ancia sau ai prea multă trestie în gură.</p>`,
@@ -559,7 +559,7 @@
       demo(el) { seqPlayer(el, PIECES[0].s, { bpm: 84, title: 'Odă bucuriei – în Re major', hint: 'Atinge orice notă ca să-i vezi digitația. Alte piese găsești în tabul „Piese”.' }); } },
     { id: 'acut', title: 'Registrul acut: La5–Do6 și clapa II de octavă', level: 3, minutes: 12,
       html: `<p>De la <strong>La5</strong> în sus intră în joc <strong>clapa II de octavă</strong>, clapa laterală de pe corpul superior. O apeși cu <strong>marginea arătătorului stâng</strong>, aproape de încheietura degetului, printr-o mică rotire a mâinii – vârful arătătorului rămâne pe clapa lui.</p>
-<table><tr><th>Nota</th><th>Digitație</th></tr><tr><td>La5</td><td>clapa II + stânga 1 2</td></tr><tr><td>Si♭5</td><td>clapa II + stânga 1 | dreapta 1</td></tr><tr><td>Si5</td><td>clapa II + stânga 1</td></tr><tr><td>Do6</td><td>clapa II + stânga 1 | dreapta 1</td></tr></table>
+<table><tr><th>Nota</th><th>Digitație</th></tr><tr><td>La5</td><td>clapa II + stânga 1 2</td></tr><tr><td>Si♭5</td><td>clapa II + stânga 1 | dreapta 1</td></tr><tr><td>Si5</td><td>clapa II + stânga 1</td></tr><tr><td>Do6</td><td>clapa II + stânga 2</td></tr></table>
 <p>Sunt aceleași digitații ca la La4–Do5, cu clapa II. Pe oboaiele cu sistem semiautomat (cele mai multe) degetul mare poate rămâne pe clapa I când apeși clapa II.</p>
 <ul><li>Aerul devine <strong>mai rapid și mai concentrat</strong>, dar buzele nu strâng. Gândește vocala „i”.</li>
 <li>Trecerea <strong>Sol5 ↔ La5</strong> schimbă clapa de octavă: exerseaz-o legat, foarte rar.</li>
