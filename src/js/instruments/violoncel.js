@@ -525,7 +525,7 @@
 <li><b>Policele</b> (P), îndoit spre exterior, se sprijină cu vârful în locul unde talonul întâlnește bagheta.</li>
 <li><b>Mijlociul</b> (2) stă în fața policelui, peste baghetă, atingând inelul metalic al talonului.</li>
 <li><b>Arătătorul</b> (1) se așază pe baghetă puțin mai departe, sprijinit între prima și a doua articulație; prin el transmiți greutatea.</li>
-<li><b>Inelarul</b> (3) coboară pe lateralul talonului, iar <b>degetul mic</b> (4) se așază tot peste baghetă, curbat și relaxat — la violoncel nu stă cocoțat deasupra, ca la vioară.</li></ol>
+<li><b>Inelarul</b> (3) coboară pe lateralul talonului, iar <b>degetul mic</b> (4) se așază tot peste baghetă, curbat și relaxat.</li></ol>
 <p class="note">Exersează întâi pe un creion: degete rotunde, police îndoit, încheietură moale. Apoi fă „ștergătorul de parbriz” cu arcușul în aer.</p>`,
       demo(el) {
         el.append(h('div.stage', h('span.eyebrow', { style: { color: '#e0a443' } }, 'Unde stau degetele'), h('div.scroll-x', { html: bowSVG() })));
@@ -547,7 +547,7 @@
       html: `<p>Primul sunet se face pe corzi libere, fără mâna stângă. Așază arcușul la jumătatea distanței dintre <b>căluș</b> și capătul tastierei, perpendicular pe coardă.</p>
 <ul><li><b>Arcuș în jos</b> (semnul ⊓, „tras”): pornești de la talon și mergi spre vârf — brațul se deschide spre dreapta.</li>
 <li><b>Arcuș în sus</b> (semnul V, „împins”): de la vârf înapoi spre talon.</li>
-<li>Fiecare coardă are <b>nivelul ei de braț</b>: cotul e cel mai sus pe coarda Do și cel mai jos pe coarda La (invers decât la vioară).</li>
+<li>Fiecare coardă are <b>nivelul ei de braț</b>: brațul drept se ridică sau coboară ușor, după coarda pe care cânți.</li>
 <li>Sunetul plin vine din <b>greutatea brațului</b> și o viteză constantă, nu din apăsare. Corzile groase cer arcuș mai lent și mai greu.</li></ul>
 <p>Cântă întâi note de patru timpi cu tot arcușul, apoi de doi timpi, apoi de un timp cu jumătatea de sus a arcușului.</p>`,
       demo(el) {
@@ -649,7 +649,7 @@
 <ul><li><b>Împarte arcușul</b>: două note legate = câte o jumătate de arcuș pentru fiecare; patru note = câte un sfert.</li>
 <li>Degetele cad ferm și la timp — ele articulează notele, nu arcușul.</li>
 <li>Viteza arcușului rămâne egală; nu „umfla” fiecare notă.</li></ul>
-<p><b>Schimbarea de coardă</b> o face <b>brațul întreg</b>, printr-o mișcare mică și rotundă: cotul urcă spre corzile groase și coboară spre coarda La. Pregătește mișcarea în timpul notei dinainte, ca trecerea să nu se audă. În legato peste două corzi, arcușul se apropie treptat de coarda nouă până le atinge o clipă pe amândouă.</p>`,
+<p><b>Schimbarea de coardă</b> o face <b>brațul întreg</b>, printr-o mișcare mică și rotundă: nivelul cotului se schimbă puțin de la o coardă la alta. Pregătește mișcarea în timpul notei dinainte, ca trecerea să nu se audă. În legato peste două corzi, arcușul se apropie treptat de coarda nouă până le atinge o clipă pe amândouă.</p>`,
       demo(el) {
         score(el, EX.legato1, { title: 'Legato pe o coardă: câte două, apoi câte patru note pe arcuș', key: 'D', bpm: 66, toggle: false });
         score(el, EX.legato2, { title: 'Schimbări de coardă: separat, apoi legat', bpm: 66, toggle: false });

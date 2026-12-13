@@ -226,14 +226,14 @@
       note: 'Melodia din finalul Simfoniei a IX-a, aici simplificată la o singură voce. Mâna dreaptă, degetarul 3-3-4-5 | 5-4-3-2 | 1-1-2-3 | 3-2-2.',
       seq: 'E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 E4:1.5 D4:.5 D4:2 E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 D4:1.5 C4:.5 C4:2' },
     { id: 'steluta', title: 'Ah! vous dirai-je, maman', tag: 'melodie tradițională franceză, domeniu public', bpm: 84, pedal: false, from: 'C4', to: 'C6',
-      note: 'Melodia cunoscută în multe limbi (la noi, „Sclipește, mică stea”). Doar cinci sunete în sus, apoi coborâre.',
+      note: 'Melodia cunoscută în multe limbi (la noi, „Sclipește, mică stea”). Doar șase note vecine (Do–La): un salt de cvintă în sus, apoi coborâre pe trepte.',
       seq: 'C4:1 C4:1 G4:1 G4:1 A4:1 A4:1 G4:2 F4:1 F4:1 E4:1 E4:1 D4:1 D4:1 C4:2 G4:1 G4:1 F4:1 F4:1 E4:1 E4:1 D4:2 G4:1 G4:1 F4:1 F4:1 E4:1 E4:1 D4:2 C4:1 C4:1 G4:1 G4:1 A4:1 A4:1 G4:2 F4:1 F4:1 E4:1 E4:1 D4:1 D4:1 C4:2' },
     { id: 'clopotei', title: 'Clopoței (motiv original)', tag: 'motiv original, pentatonică Do', bpm: 92, pedal: true, from: 'C4', to: 'C6',
       note: 'Compus pentru această școală. Folosește doar Do Re Mi Sol La, deci nu poate suna „greșit”. Cu pedala, notele se amestecă ca într-o cutie muzicală.',
       seq: 'E5:.5 G5:.5 A5:1 G5:.5 E5:.5 D5:1 C5:.5 D5:.5 E5:1 G5:1 E5:2 E5:.5 G5:.5 A5:1 C6:1 A5:.5 G5:.5 E5:2 D5:.5 E5:.5 D5:.5 C5:.5 C5:3 R:1' },
     { id: 'cristal', title: 'Cutia de cristal (motiv original)', tag: 'motiv original, ritm de 3/4', bpm: 66, pedal: true, from: 'C4', to: 'C6',
       note: 'Compus pentru această școală, în 3/4, rar și liniștit. Pedala se schimbă la fiecare măsură (la fiecare trei bătăi), apăsând-o din nou imediat după ridicare.',
-      seq: 'C5:1 E5:1 G5:1 C6:2 G5:1 A5:1 G5:1 E5:1 F5:1 E5:1 D5:2 R:1 D5:1 F5:1 A5:1 G5:2 E5:1 E5:1 D5:1 C5:1 C5:3' },
+      seq: 'C5:1 E5:1 G5:1 C6:2 G5:1 A5:1 G5:1 E5:1 F5:1 E5:1 D5:1 D5:1 F5:1 A5:1 G5:2 E5:1 E5:1 D5:1 C5:1 C5:3' },
   ];
 
   /* ---------- lecții ---------- */
@@ -251,7 +251,7 @@
     { id: 'ce-este', title: 'Ce este celesta', level: 1, minutes: 5,
       html: `<p>Celesta arată ca un pian mic, dar sunetul vine din <b>lamele de metal</b> (plăci de oțel) lovite de ciocănele cu fetru, fiecare lamelă fiind așezată deasupra unei mici cutii de rezonanță din lemn. De aici sunetul limpede, ca de clopoțel sau de cutie muzicală.</p>
 <p>A fost patentată de Auguste Mustel la Paris, în 1886. Cea mai cunoscută apariție în orchestră este „Dansul Zânei Drajeu” din baletul <i>Spărgătorul de nuci</i> de Ceaikovski (1892).</p>
-<p>Se cântă ca un pian: cu degetele pe clape, cu o pedală de sustain în dreapta. Nu poți sufla mai tare sau mai încet cu pedala, dar poți lovi clapa mai ușor sau mai apăsat, iar sunetul se schimbă puțin.</p>
+<p>Se cântă ca un pian: cu degetele pe clape, cu o pedală de sustain în dreapta. Pedala nu schimbă volumul, dar poți lovi clapa mai ușor sau mai apăsat, iar intensitatea se schimbă puțin.</p>
 <p><b>Încearcă:</b> apasă clapele de mai jos. Poți și tasta literele A S D F G H J K de pe tastatură.</p>`,
       demo(el) { const d = mini(el, { title: 'Prima atingere', hint: 'Apasă orice clapă și ascultă cum se stinge sunetul.' }); d.kb.onPress = (m) => { d.out.textContent = 'Ai lovit lamela scrisă ' + full(m) + '.'; }; } },
     { id: 'octava', title: 'Scris și sunet: o octavă mai sus', level: 1, minutes: 7,

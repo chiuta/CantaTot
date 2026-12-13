@@ -135,7 +135,7 @@
     },
     dadra: {
       name: 'Dadra', beats: 6, groups: [3, 3], marks: ['x', '', '', '0', '', ''],
-      bols: ['Dha', 'Dhi', 'Na', 'Dha', 'Tu', 'Na'],
+      bols: ['Dha', 'Dhi', 'Na', 'Na', 'Tu', 'Na'],
       info: '6 bătăi, 3 + 3. Sam pe 1, khali pe 4.',
     },
     keherwa: {
@@ -393,7 +393,7 @@
       id: 'laya', title: 'Tempo (laya) și alte tala', level: 2, minutes: 8,
       html: `<p><b>Laya</b> înseamnă tempo. În mod obișnuit se vorbește de trei trepte: <b>vilambit</b> (lent), <b>madhya</b> (mediu) și <b>drut</b> (rapid). Nu există cifre fixe; mulți începători exersează lent și cresc treptat.</p>
 <p>Alte tala utile, aici cu grafia lor uzuală (grafiile variază):</p>
-<ul><li><b>Dadra</b> (6): Dha Dhi Na | Dha Tu Na</li><li><b>Keherwa</b> (8): Dha Ge Na Ti | Na Ka Dhi Na</li></ul>
+<ul><li><b>Dadra</b> (6): Dha Dhi Na | Na Tu Na</li><li><b>Keherwa</b> (8): Dha Ge Na Ti | Na Ka Dhi Na</li></ul>
 <p>Alege-le din tabul „Theka”.</p>`,
       demo(el) { cyclePlayer(el, spec(TALA.keherwa), { bpm: 70 }); },
     },

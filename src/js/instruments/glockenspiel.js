@@ -554,7 +554,7 @@
       '<p><b>Notele (scrise):</b> Mi Mi Fa Sol | Sol Fa Mi Re | Do Do Re Mi | Mi (pătrime cu punct) Re (optime) Re (două timpi).</p>' +
       '<ul><li>Ascultă mai întâi de la început până la sfârșit.</li><li>Folosește „Exersează pas cu pas”: lovești doar lamela marcată.</li><li>Apoi cântă fără ajutorul ecranului, lent, cu metronomul.</li></ul>' },
     { id: 'iacob', title: 'Frate Iacob: sărituri și cvintă', level: 2, minutes: 8, demo: demoMelody('iacob'), html:
-      '<p>„Frate Iacob” este o melodie populară cunoscută în multe limbi. Are câteva sărituri: Do – Sol este o <b>cvintă</b> (cinci trepte), iar Mi – Sol o <b>terță</b>.</p>' +
+      '<p>„Frate Iacob” este o melodie populară cunoscută în multe limbi. Are câteva sărituri: Mi – Do (în jos) este o <b>terță</b>, iar Do – Sol grav, la final, este o <b>cvartă</b>.</p>' +
       '<p>Ritmul amestecă pătrimi cu optimi (G A G F la mijloc), deci numără „1 și 2 și” în minte.</p>' +
       '<ul><li>Joacă fiecare frază de două măsuri separat, apoi leagă-le cu următoarea.</li><li>Ultima frază coboară în Sol grav (Sol4 scris): privește rândul de jos, la stânga.</li></ul>' },
     { id: 'twinkle', title: 'Twinkle, twinkle: salturi mari și repetiții', level: 2, minutes: 8, demo: demoMelody('twinkle'), html:
@@ -574,7 +574,7 @@
       '<p class="note">Începe încet și lovește cu aceeași forță ambele ciocănele: ele trebuie să atingă lamelele în același moment.</p>' },
     { id: 'jingle', title: 'Piesă de sezon: Jingle Bells', level: 2, minutes: 9, demo: demoMelody('jingle'), html:
       '<p>„Jingle Bells” a fost compusă de James Lord Pierpont (1857) și este din domeniul public. Prima frază folosește aceeași notă de multe ori, deci tot ce contează e un ritm egal.</p>' +
-      '<ul><li>E E E (Mi Mi Mi, trei lovituri egale, ultima de două timpi).</li><li>E G C D E: mișcare spre Do și apoi pe Mi.</li><li>Folosește D S alternat și ține tempoul constant.</li></ul>' },
+      '<ul><li>E E E (Mi Mi Mi: două lovituri de un timp și a treia de două timpi).</li><li>E G C D E: mișcare spre Do și apoi pe Mi.</li><li>Folosește D S alternat și ține tempoul constant.</li></ul>' },
     { id: 'gliss', title: 'Glissando și numărarea pauzelor', level: 3, minutes: 9, demo: demoGliss, html:
       '<p>Glockenspielul apare în orchestră cu accente scurte, luminoase. Rolul tău este adesea ca să <b>numeri pauzele</b> corect și să intri precis.</p>' +
       '<ul><li><b>Glissando</b>: ciocănelul alunecă pe lamele, de jos în sus; sunetul seamănă cu o scară foarte rapidă.</li><li><b>Pauze lungi</b>: numără măsurile cu voce în gând (1 2 3 4, 2 2 3 4…).</li><li><b>Intrarea</b>: pregătește ciocănelele deasupra lamelei cu o măsură înainte.</li></ul>' },

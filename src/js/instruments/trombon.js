@@ -327,7 +327,7 @@
     { id: 'oda', title: 'Odă bucuriei', by: 'L. van Beethoven, Simfonia a 9-a (1824)', bpm: 96,
       txt: 'D3 D3 Eb3 F3 | F3 Eb3 D3 C3 | Bb2 Bb2 C3 D3 | D3:1.5 C3:.5 C3:2 | D3 D3 Eb3 F3 | F3 Eb3 D3 C3 | Bb2 Bb2 C3 D3 | C3:1.5 Bb2:.5 Bb2:2 | C3 C3 D3 Bb2 | C3 D3:.5 Eb3:.5 D3 Bb2 | C3 D3:.5 Eb3:.5 D3 C3 | Bb2 C3 F2:2 | D3 D3 Eb3 F3 | F3 Eb3 D3 C3 | Bb2 Bb2 C3 D3 | C3:1.5 Bb2:.5 Bb2:2',
       tip: 'Doar cinci note în registrul mediu, plus un Fa grav în poziția 6. Atenție la drumul lung 4 → 6 (Re → Do): mișcă repede culisa, dar suflă egal.' },
-    { id: 'frate', title: 'Frère Jacques (Frate Ioane)', by: 'canon tradițional francez', bpm: 100,
+    { id: 'frate', title: 'Frère Jacques (Frate Iacob)', by: 'canon tradițional francez', bpm: 100,
       txt: 'Bb2 C3 D3 Bb2 | Bb2 C3 D3 Bb2 | D3 Eb3 F3:2 | D3 Eb3 F3:2 | F3:.5 G3:.5 F3:.5 Eb3:.5 D3 Bb2 | F3:.5 G3:.5 F3:.5 Eb3:.5 D3 Bb2 | Bb2 F2 Bb2:2 | Bb2 F2 Bb2:2',
       tip: 'Optimile din măsurile 5–6 cer limbă ușoară („da-da-da-da”) și mișcări scurte: 1 – 4 – 1 – 3.' },
     { id: 'sfintii', title: 'Când sfinții mărșăluiesc', by: 'spiritual tradițional american', bpm: 132,
@@ -478,7 +478,7 @@
           h('p.muted.small', 'Imită sirena cu buzele tale: întâi fără muștiuc, apoi cu el.')));
       } },
     { id: 'prima-nota', title: 'Prima notă: Fa sau Si♭', level: 1, minutes: 8,
-      html: `<p>Cu culisa în <b>poziția 1</b> (închisă), trombonul dă de la sine mai multe note. Cele mai ușoare pentru început sunt <b>Fa (F3)</b> și <b>Si♭ (B♭2)</b>, aflat o cvintă mai jos. Oricare iese prima e bună.</p>
+      html: `<p>Cu culisa în <b>poziția 1</b> (închisă), trombonul dă de la sine mai multe note. Cele mai ușoare pentru început sunt <b>Fa (F3)</b> și <b>Si♭ (B♭2)</b>, aflat o cvartă mai jos. Oricare iese prima e bună.</p>
 <ol><li>Inspiră larg pe gură.</li><li>Pune buzele ca la buzz și spune în muștiuc „<b>taaa</b>”: vârful limbii atinge gingia din spatele dinților de sus și se retrage, dând drumul aerului.</li><li>Ține sunetul 4 timpi, drept, fără să tremure și fără să crească sau să scadă.</li></ol>
 <ul><li>Dacă a ieșit o notă mai gravă decât Fa, e Si♭: relaxezi mai puțin buzele și sufli aer mai rapid ca să urci la Fa.</li><li>Dacă a ieșit una mai înaltă (Si♭ de sus), lasă falca puțin mai jos și gândește „tooo”.</li><li>Sunetul se termină <b>cu aerul</b>, nu cu limba („taaa”, nu „taaat”).</li></ul>
 <p class="note">Țintă pentru prima săptămână: Fa și Si♭ ținute câte 8 secunde, cu același volum de la început până la sfârșit.</p>`,
@@ -544,10 +544,10 @@ ${posTable()}
       html: `<p>Si♭ major este gama „de acasă” a trombonului. Are doi bemoli: <b>Si♭ și Mi♭</b>. Pe o octavă, de la Si♭2 la Si♭3:</p>
 <div class="scroll-x"><table><thead><tr><th>Nota</th>${scaleNotes.map((m) => '<td>' + ro(m) + '</td>').join('')}</tr></thead><tbody><tr><th>Poziția</th>${scaleNotes.map((m) => '<td><b>' + primary(m).p + '</b></td>').join('')}</tr></tbody></table></div>
 <p>Ține minte șirul: <b>${scaleNotes.map((m) => primary(m).p).join(' – ')}</b>.</p>
-<ul><li>Drumul cel mai lung este de la Si♭ (1) la Do (6): mișcă brațul hotărât, dar fără să smucești instrumentul.</li><li>De la Re (4) la Mi♭ (3) și de la La (2) la Si♭ (1) culisa vine <b>spre tine</b> în timp ce sunetul urcă.</li><li>Între Mi♭ (3) → Fa (1) și Fa (1) → Sol (4) se schimbă și armonica: buzele se strâng puțin.</li><li>Cântă gama rar, cu note lungi, apoi cu „da” legat. Urcă și coboară dintr-o singură respirație abia când intonația e sigură.</li></ul>`,
+<ul><li>Drumul cel mai lung este de la Si♭ (1) la Do (6): mișcă brațul hotărât, dar fără să smucești instrumentul.</li><li>De la Re (4) la Mi♭ (3) și de la La (2) la Si♭ (1) culisa vine <b>spre tine</b> în timp ce sunetul urcă.</li><li>Între Si♭ (1) → Do (6) și Fa (1) → Sol (4) se schimbă și armonica: buzele se strâng puțin.</li><li>Cântă gama rar, cu note lungi, apoi cu „da” legat. Urcă și coboară dintr-o singură respirație abia când intonația e sigură.</li></ul>`,
       demo(el) { const c = h('div.card'); el.append(c); songView(c, SCALE, { names: true }); } },
     { id: 'glissando', title: 'Glissando', level: 2, minutes: 6,
-      html: `<p>Trombonul este singurul instrument de alamă care poate aluneca lin între note: culisa e continuă. Efectul se numește <b>glissando</b> și se notează cu o linie oblică între două note.</p>
+      html: `<p>Trombonul este singurul instrument de alamă din orchestră care poate aluneca lin între note: culisa e continuă. Efectul se numește <b>glissando</b> și se notează cu o linie oblică între două note.</p>
 <ul><li>Un glissando adevărat se poate face doar <b>pe aceeași armonică</b>, deci cel mult pe distanța dintre pozițiile 1 și 7: o cvartă mărită (șase semitonuri). Exemplu: Si♭3 (poziția 1) → Mi3 (poziția 7).</li><li>Aerul rămâne <b>plin și constant</b> tot drumul; limba atacă doar prima notă. Dacă aerul slăbește, sunetul „cade” pe armonica de dedesubt.</li><li>Culisa se mișcă <b>egal</b>, pe toată durata notei, nu doar la sfârșit.</li><li>În sus (culisa vine spre tine) e nevoie de puțin mai mult aer spre final.</li></ul>
 <p>Glissando-ul e și un exercițiu excelent de intonație: oprește-te din alunecare exact pe o poziție și verifică după acul de cenți.</p>`,
       demo(el) {

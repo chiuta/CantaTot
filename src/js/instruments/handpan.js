@@ -198,7 +198,7 @@
   }
 
   const RHYTHMS = [
-    { id: 'alt', name: 'Alternare simplă D–S', desc: 'Patru note egale, mâinile alternează. Baza oricărei improvizații.', steps: [4, 5, 4, 5, 4, 6, 4, 5], spb: 2, bpm: 80 },
+    { id: 'alt', name: 'Alternare simplă D–S', desc: 'Opt note egale (patru pulsații), mâinile alternează. Baza oricărei improvizații.', steps: [4, 5, 4, 5, 4, 6, 4, 5], spb: 2, bpm: 80 },
     { id: 'baza', name: 'Bătaie de bază 4/4', desc: 'Dingul pe prima pulsație, tonale pe celelalte.', steps: [0, -1, 4, -1, 5, -1, 4, -1], spb: 2, bpm: 76 },
     { id: 'leg', name: 'Legănat în 6/8', desc: 'Două pulsații a câte trei optimi, ca un leagăn.', steps: [0, -1, 4, 6, -1, 5], spb: 3, bpm: 84 },
     { id: 'val', name: 'Val în 3/4', desc: 'Trei timpi, dingul pe primul.', steps: [0, -1, 3, 4, 3, -1], spb: 2, bpm: 84 },
@@ -525,7 +525,7 @@
     },
     {
       id: 'alternare', title: 'Alternarea mâinilor', level: 1, minutes: 7,
-      html: '<p>Cheia unui ritm curgător este alternarea: dreapta (D), stânga (S), dreapta… Fiecare mână lovește aproape de nota pe care o ajunge ușor, ca să nu încrucișezi brațele. Mâna dominantă o să preia, de obicei, nota mai importantă.</p><p>Începe cu un pas lent: patru note egale, alternând mâinile. Sub fiecare notă vezi litera mâinii sugerate.</p>',
+      html: '<p>Cheia unui ritm curgător este alternarea: dreapta (D), stânga (S), dreapta… Fiecare mână lovește aproape de nota pe care o ajunge ușor, ca să nu încrucișezi brațele. Mâna dominantă o să preia, de obicei, nota mai importantă.</p><p>Începe cu un pas lent: note egale, alternând mâinile. Sub fiecare notă vezi litera mâinii sugerate.</p>',
       demo(el) { patternPlayer(el, RHYTHMS.slice(0, 1)); },
     },
     {

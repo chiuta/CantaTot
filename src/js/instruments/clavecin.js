@@ -174,10 +174,10 @@
     ['E4', 1], ['G4', 1], ['C5', 1], ['D5', 1, 'm'], ['E5', 1], ['C5', 1], ['A4', 1], ['B4', 1], ['G4', 1], ['C5', 3, 't'],
   ]);
   const PIECES = [
-    { id: 'ode', title: 'Odă bucuriei (Beethoven, tema, domeniu public)', seq: ODE, bpm: 96, lo: 60, hi: 76, note: 'Doar mâna dreaptă, în Do major, pe pozițiile Mi–Sol. Fiecare notă = o bătaie, în afară de cele marcate cu punct.' },
+    { id: 'ode', title: 'Odă bucuriei (Beethoven, tema, domeniu public)', seq: ODE, bpm: 96, lo: 60, hi: 76, note: 'Doar mâna dreaptă, în Do major, pe pozițiile Do–Sol. Fiecare notă = o bătaie, în afară de cele marcate cu punct.' },
     { id: 'prel', title: 'Preludiul în Do (J. S. Bach, BWV 846), primele trei măsuri', seq: PRELUDIU, bpm: 84, lo: 59, hi: 77, note: 'Doar tiparul de arpegii din primele măsuri (în partitura completă, mâna stângă ține și bas). Finalul pe Do este adăugat de curs.' },
     { id: 'bas', title: 'Bas și acorduri (progresie de tip „Canon”, domeniu public)', seq: CONTINUO, bpm: 60, lo: 40, hi: 69, note: 'Do – Sol – La minor – Mi minor – Fa – Do – Fa – Sol: o progresie clasică, aici în versiune simplificată de basso continuo (bas + triadă).' },
-    { id: 'dans', title: 'Dans mic cu mordent și tril (motiv ORIGINAL)', seq: DANS, bpm: 108, lo: 64, hi: 77, note: 'Compus pentru curs, în 3/4. Mordent pe Re din măsura 3 și tril lung pe ultimul Do.' },
+    { id: 'dans', title: 'Dans mic cu mordent și tril (motiv ORIGINAL)', seq: DANS, bpm: 108, lo: 64, hi: 77, note: 'Compus pentru curs, în 3/4. Mordent pe Re din măsura 5 și tril lung pe ultimul Do.' },
   ];
 
   /* ---------- widgeturi reutilizabile ---------- */
@@ -218,7 +218,7 @@
         el.append(h('div.row', h('button.btn', { type: 'button', onclick() { voice(67); } }, 'Apăs încet (Sol)'), h('button.btn', { type: 'button', onclick() { voice(67); } }, 'Apăs tare (Sol)')));
       } },
     { id: 'postura', title: 'Postura și mâna', level: 1, minutes: 5,
-      html: `<p>Stai la mijlocul claviaturii, cu coatele aproximativ la înălțimea clapelor. Încheietura rămâne dreaptă, degetele ușor curbate, ca și cum ai ține o minge mică. Pe clavecin clapele sunt ușoare și mai înguste decât la pian: degetul apasă din vârf, fără greutatea brațului.</p>
+      html: `<p>Stai la mijlocul claviaturii, cu coatele aproximativ la înălțimea clapelor. Încheietura rămâne dreaptă, degetele ușor curbate, ca și cum ai ține o minge mică. Pe clavecin clapele sunt mai ușoare decât la pian: degetul apasă din vârf, fără greutatea brațului.</p>
 <p>Pentru că nu poți „cânta tare cu greutatea brațului”, mâna trebuie să fie relaxată: orice încordare se aude doar ca ritm neregulat.</p>`,
       demo(el) {
         const items = ['Scaunul la înălțimea la care antebrațul e aproape orizontal', 'Umerii relaxați, fără să ridici brațele', 'Degetele curbate, vârful degetului pe clapă', 'Încheietura la nivelul dosului palmei, nici sus, nici jos', 'Apăs doar cât să ciupesc coarda; nu „bat” în clapă'];

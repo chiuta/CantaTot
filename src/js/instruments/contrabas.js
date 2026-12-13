@@ -567,7 +567,7 @@
 <tr><td>Talonul</td><td>îngust, ca la violoncel</td><td>înalt și lat</td></tr>
 <tr><td>Priza</td><td>de deasupra, cu palma în jos</td><td>din lateral, cu palma spre interior, „ca o strângere de mână”</td></tr>
 <tr><td>Degetele</td><td>degetul mare îndoit, sprijinit lângă talon; celelalte degete atârnă peste baghetă</td><td>degetul mare deasupra baghetei, arătătorul și mijlociul pe lateral, degetul mic sub talon</td></tr></table>
-<p>Arcușul german este foarte răspândit în Germania, Austria și Europa Centrală și de Est; cel francez în Franța, Italia și Marea Britanie. Întreabă-ți profesorul ce arcuș se folosește la școala ta.</p>
+<p>Arcușul german este răspândit mai ales în Germania, Austria și Europa Centrală și de Est; cel francez în Franța, Marea Britanie și America. Întreabă-ți profesorul ce arcuș se folosește la școala ta.</p>
 <h4>Valabil pentru amândouă</h4>
 <ul><li>Strânge șurubul până când între păr și baghetă încape cam un creion; slăbește-l după ce termini de cântat.</li>
 <li>Dă părul cu <strong>sacâz</strong> de contrabas (mai moale și mai lipicios decât cel de vioară), cu mișcări rare.</li>
@@ -923,7 +923,7 @@
       h('div.card', h('h3', 'Pozițiile după Simandl'),
         h('p.small.muted', 'Pentru fiecare coardă: notele de sub degetele 1 – 2 – 4. Poziția se numește după locul degetului 1; între 1 și 2 și între 2 și 4 este mereu câte un semiton.'),
         h('div.scroll-x', h('table.contrabas-table', { html: '<tr><th>Poziția</th>' + STR.map((s) => '<th>Coarda ' + s.ro + ' (' + s.roman + ')</th>').join('') + '</tr>' + rows })),
-        h('p.small.muted', 'Notele cu ♯ și ♭ au câte două nume (La♭ = Sol♯, Mi♭ = Re♯, Si♭ = La♯, Fa♯ = Sol♭, Do♯ = Re♭). Mai sus de poziția IV mâna ajunge la călcâiul gâtului, iar apoi începe poziția de police (cu degetul mare pe coardă).')),
+        h('p.small.muted', 'Notele cu ♯ și ♭ au câte două nume (La♭ = Sol♯, Mi♭ = Re♯, Si♭ = La♯, Fa♯ = Sol♭, Do♯ = Re♭). Mai sus, mâna ajunge la călcâiul gâtului, iar mai departe se trece la poziția de police (cu degetul mare pe coardă).')),
       h('div.card', h('div.row', { style: { justifyContent: 'space-between' } }, h('h3', 'Game pe o octavă'), seg([['fa', 'Fa major'], ['sib', 'Si♭ major'], ['sol', 'Sol major']], 'fa', showScale, 'Gama')), scaleBox),
       h('div.grid',
         h('div.card', h('h3', 'Acordaj'), h('p.small', { html: 'Mi – La – Re – Sol (E1 A1 D2 G2), în cvarte perfecte. Sună cu o octavă mai jos decât se scrie. Unele contrabasuri de orchestră au și o a cincea coardă, Si grav, sau o extensie care coboară coarda Mi până la Do.' })),

@@ -289,7 +289,7 @@
       h('div.card', h('h3', 'Regula de aur'), h('p', 'Corn englez în Fa: ce vezi scris, sună cu o cvintă perfectă (7 semitonuri) mai jos. Scrii „în sus” o cvintă ca să obții nota scrisă din cea care trebuie să sune.'),
         h('div.cornenglez-range', { 'aria-label': 'Ambitus scris și ambitus real' },
           h('i.w', { style: { left: pct(LOW) + '%', width: pct(HIGH) - pct(LOW) + '%' }, title: 'Scris' }), h('i.s', { style: { left: pct(LOW - SHIFT) + '%', width: pct(HIGH) - pct(LOW) + '%' }, title: 'Sună' })),
-        h('p.muted.small', 'Sus (verde): ambitus scris, aproximativ Si3–Sol6. Jos (auriu): sunetul real, aproximativ Mi3–Do5. Limitele exacte diferă după instrument și interpret (unele modele coboară până la Si♭ scris); simplificare didactică.')),
+        h('p.muted.small', 'Sus (verde): ambitus scris, aproximativ Si3–Sol6. Jos (auriu): sunetul real, aproximativ Mi3–Do6. Limitele exacte diferă după instrument și interpret (unele modele coboară până la Si♭ scris); simplificare didactică.')),
       h('div.card', h('h3', 'Cele 12 note'), tbl),
       h('div.card', h('h3', 'Tonalitatea'), h('p', 'Partea scrisă pentru corn englez are cu o cvintă mai sus decât tonalitatea reală, adică cu un diez în plus sau cu un bemol în minus în armură.'),
         h('table.prose', h('tr', h('th', 'Tonalitate reală (sună)'), h('th', 'Tonalitate scrisă')), keys.map(([a, b]) => h('tr', h('td', a + ' major'), h('td', b + ' major'))))),

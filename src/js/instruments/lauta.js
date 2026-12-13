@@ -226,7 +226,7 @@
         el.append(h('div.col', { style: { gap: '10px' } }, row, out));
       } },
     { id: 'acordaj', title: 'Acordajul în Sol', level: 1, minutes: 8,
-      html: '<p>Lăuta renascentistă cu 6 cursuri se acordă adesea „în Sol”. De la cursul cel mai grav la cel mai acut: <b>Sol – Do – Fa – La – Re – Sol</b> (G2 C3 F3 A3 D4 G4).</p><p>Între cursurile vecine sunt cvarte (patru trepte), cu o singură excepție: între cursul 4 (Fa) și cursul 3 (La) este o <b>terță mare</b>. Aceeași schemă o are și vihuela și, aproximativ, patru dintre corzile chitarei.</p><p>Înălțimea absolută nu era fixă în epocă; Sol este doar un punct de pornire comod. Verifică acordajul prin tastă: pe cursurile de jos, tasta 5 sună ca și cursul liber următor, iar între cursul 4 și 3 tasta 4 sună ca și La-ul liber.</p>',
+      html: '<p>Lăuta renascentistă cu 6 cursuri se acordă adesea „în Sol”. De la cursul cel mai grav la cel mai acut: <b>Sol – Do – Fa – La – Re – Sol</b> (G2 C3 F3 A3 D4 G4).</p><p>Între cursurile vecine sunt cvarte (patru trepte), cu o singură excepție: între cursul 4 (Fa) și cursul 3 (La) este o <b>terță mare</b>. Aceeași schemă o are și vihuela; chitara are o schemă asemănătoare (cvarte și o singură terță mare, dar între alte coarde).</p><p>Înălțimea absolută nu era fixă în epocă; Sol este doar un punct de pornire comod. Verifică acordajul prin tastă: pe cursurile de jos, tasta 5 sună ca și cursul liber următor, iar între cursul 4 și 3 tasta 4 sună ca și La-ul liber.</p>',
       demo(el) {
         const rows = h('div.col', { style: { gap: '8px' } });
         for (let i = 5; i >= 0; i--) {
@@ -383,7 +383,7 @@
         h('div.row', { style: { marginTop: '6px' } }, h('button.btn', { type: 'button', onclick: () => strum(c.frets, false) }, 'Împreună'), h('button.btn', { type: 'button', onclick: () => strum(c.frets, true) }, 'Arpegiu'))));
     });
     el.append(h('div.col', { style: { gap: '16px' } },
-      h('div', h('h3', 'Acordajul în Sol'), h('div.scroll-x', tuning), h('p.note', 'Intervale de la cursul 6 la cursul 1: cvartă, cvartă, cvartă, terță mare, cvartă. Terța mare este între cursul 4 (Fa) și cursul 3 (La). Înălțimea absolută a variat în epocă; aici, Sol3 = Sol (G) de lângă Do central.')),
+      h('div', h('h3', 'Acordajul în Sol'), h('div.scroll-x', tuning), h('p.note', 'Intervale de la cursul 6 la cursul 1: cvartă, cvartă, cvartă, terță mare, cvartă. Terța mare este între cursul 4 (Fa) și cursul 3 (La). Înălțimea absolută a variat în epocă; aici, cursul 1 este Sol4, Sol-ul de deasupra lui Do central (Do4).')),
       h('div', h('h3', 'Acorduri simple'), h('p.muted.small', 'Cursul 1 este în stânga numărătorii; x = cursul nu se cântă. Digitațiile sunt cele mai simple posibile, nu singurele.'), grid),
       h('div', h('h3', 'Glosar'), h('ul', h('li', h('b', 'Curs: '), 'pereche de coarde cântate ca una.'), h('li', h('b', 'Tabulatură: '), 'notație care arată unde pui degetul, nu ce notă sună.'), h('li', h('b', 'Cuierar: '), 'partea gâtului unde sunt cheile.'), h('li', h('b', 'Rozetă: '), 'orificiul decorativ din față.'), h('li', h('b', 'Cântarea: '), 'cursul cel mai acut.')))));
   }

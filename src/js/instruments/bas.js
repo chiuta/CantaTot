@@ -307,7 +307,7 @@
       bars: [['Do', 'A3 - - A3 A3 - - A2'], ['Sol', 'E3 - - E3 E3 - - -'], ['La m', 'E5 - - E5 E5 - E3 -'], ['Fa', 'E1 - - E1 E1 - E3 A2']] },
     { id: 'bossa', name: 'Bossa nova', key: 'Do major', bpm: 128, sub: 2, gate: 0.9,
       drums: { k: 'x..xx..x', r: 'x..x..x.', h: 'xxxxxxxx' },
-      about: 'Ritmul clasic de bossa: fundamentală lungă, apoi cvinta anticipată cu o optime. La Re m7 și Do maj7 cvinta e luată dedesubt. Cântă moale, aproape de grif, pentru un sunet cald.',
+      about: 'Ritmul clasic de bossa: fundamentală lungă, repetată anticipat cu o optime înainte de timpul 3, apoi cvinta, repetată și ea anticipat. La Re m7 și Do maj7 cvinta e luată dedesubt. Cântă moale, aproape de grif, pentru un sunet cald.',
       bars: [['La m7', 'E5 - - E5 A7 - - A7'], ['Re m7', 'A5 - - A5 E5 - - E5'], ['Sol7', 'E3 - - E3 A5 - - A5'], ['Do maj7', 'A3 - - A3 E3 - - E3']] },
   ];
   const lineById = (id) => LINES.find((l) => l.id === id);
@@ -626,7 +626,7 @@
     const say = h('p.muted.small', { 'aria-live': 'polite' }, 'Notele de sus rămân aceleași: Do – Mi – Sol. Se schimbă doar basul.');
     const opts = [['Bas pe Do', 36, 'Cu Do în bas auzi un acord de Do major, stabil și luminos.'],
       ['Bas pe La', 33, 'Cu La în bas, aceleași note devin La minor cu septimă: mai trist, mai moale.'],
-      ['Bas pe Fa', 29, 'Cu Fa în bas, acordul se deschide și plutește (Fa major cu septimă și nonă).']];
+      ['Bas pe Fa', 29, 'Cu Fa în bas, acordul se deschide și plutește (Fa cu septimă mare și nonă, fără terță).']];
     const row = h('div.row');
     opts.forEach(([label, midi, text]) => row.append(h('button.btn', { type: 'button', onclick() {
       if (active && active.running) active.stop();
@@ -735,7 +735,7 @@
       playerUI(L.octava, { title: 'Jos – sus – jos – sus', note: 'Arătătorul (i) cântă nota de jos, mijlociul (m) pe cea de sus. După fiecare notă ridică ușor degetul mâinii stângi, ca octavele să nu se suprapună.' }).el);
   }
   function demoEighths(el) {
-    el.append(playerUI(L.optimi, { title: 'La – Fa♯ m – Re – Mi pe optimi', alt: true, note: 'Numără cu voce tare „1 și 2 și 3 și 4 și”. Fusul bate și el optimi: fiecare notă a ta trebuie să cadă exact pe o lovitură de fus.' }).el);
+    el.append(playerUI(L.optimi, { title: 'La – Fa♯ m – Re – Mi pe optimi', alt: true, note: 'Numără cu voce tare „1 și 2 și 3 și 4 și”. Hi-hat-ul bate și el optimi: fiecare notă a ta trebuie să cadă exact pe o lovitură de hi-hat.' }).el);
   }
   function demoScales(el) { scaleExplorer(el, { pc: 0, type: 'major', types: ['major', 'pentm'] }); }
   function demoMute(el) {
@@ -873,8 +873,8 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
       <ul>
         <li>Ascultă întâi ritmul tobei mari și bate-l cu palma. Abia apoi pune note pe el.</li>
         <li>Nu trebuie să cânți pe fiecare lovitură, dar notele tale importante cad pe ea.</li>
-        <li><strong>Premierul</strong>, pe timpii 2 și 4, este locul în care notele de bas se termină des: o pauză pe premier face ritmul să respire.</li>
-        <li><strong>Fusul</strong> îți dă optimile: după el îți potrivești „și”-urile.</li>
+        <li><strong>Toba mică</strong>, pe timpii 2 și 4, este locul în care notele de bas se termină des: o pauză pe toba mică face ritmul să respire.</li>
+        <li><strong>Hi-hat-ul</strong> îți dă optimile: după el îți potrivești „și”-urile.</li>
       </ul>
       <p class="note">După această lecție, mergi în tabul „Antrenament”, la antrenorul de groove: îți măsoară în milisecunde cât de aproape de tobă cazi.</p>` },
     { id: 'walking', title: 'Prima piesă: blues în 12 măsuri cu walking bass', level: 3, minutes: 12, demo: demoWalk, html: `

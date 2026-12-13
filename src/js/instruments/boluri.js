@@ -316,7 +316,7 @@
   // [bol, timp în bătăi, forță]; -1 = doar pauză (nu e nevoie, pauza = timp)
   const PIECES = [
     { id: 'unda', name: 'Undă (motiv original)', bpm: 44, long: 1.3, seq: [[3, 0, 0.6], [1, 4, 0.55], [0, 8, 0.7], [3, 12, 0.5], [4, 14, 0.5], [5, 16, 0.65]], note: 'Șase lovituri rare. Lasă fiecare sunet să se stingă aproape de tot înainte de următorul.' },
-    { id: 'perechi', name: 'Perechi (motiv original)', bpm: 52, long: 1, seq: [[0, 0, 0.7], [3, 0, 0.5], [1, 4, 0.6], [4, 4, 0.45], [2, 8, 0.65], [5, 8, 0.5], [0, 12, 0.7], [3, 12, 0.5], [5, 12, 0.4]], note: 'Două boluri lovite împreună, apoi alte două. Ascultă cum se amestecă parțialele.' },
+    { id: 'perechi', name: 'Perechi (motiv original)', bpm: 52, long: 1, seq: [[0, 0, 0.7], [3, 0, 0.5], [1, 4, 0.6], [4, 4, 0.45], [2, 8, 0.65], [5, 8, 0.5], [0, 12, 0.7], [3, 12, 0.5], [5, 12, 0.4]], note: 'Perechi de boluri lovite împreună; la final se adaugă și un al treilea. Ascultă cum se amestecă parțialele.' },
     { id: 'urcus', name: 'Urcuș și odihnă (motiv original)', bpm: 60, long: 0.9, seq: [[0, 0, 0.55], [1, 1.5, 0.55], [2, 3, 0.6], [3, 4.5, 0.6], [4, 6, 0.65], [5, 7.5, 0.75], [3, 12, 0.4], [0, 16, 0.6]], note: 'Gama urcă în pași egali, apoi urmează o pauză lungă și două lovituri blânde.' },
   ];
   function piecePlayer(root) {

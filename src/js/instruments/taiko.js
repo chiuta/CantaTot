@@ -213,7 +213,7 @@ button.taiko-c { cursor: pointer; height: 38px; }
       } },
     { id: 'pauza', title: 'Pauza și kiai', level: 2, minutes: 8,
       html: '<p>Pauza face parte din muzică: bachi se oprește <b>sus</b>, corpul rămâne gata. Numără în minte și ține postura; a doua lovitură va suna mai sigur.</p><p>În multe ansambluri, interpreții strigă scurt în momentele de forță (<b>kiai</b>), ca semn de energie și de sincronizare. Poate fi un „ho!” sau un „sa!”; nu e obligatoriu la început.</p><p>Exersează tiparul „Don – ka” cu pauze mari între fraze și numără 1-2-3-4.</p>',
-      demo(el) { pcdemo(el, 'dokoka'); } },
+      demo(el) { pcdemo(el, 'donka'); } },
     { id: 'piesa', title: 'Prima piesă: „Valuri” (originală)', level: 3, minutes: 12,
       html: '<p>Piesa de mai jos este un <b>motiv original</b> compus pentru acest curs (nu o piesă tradițională). Are opt măsuri și crește în volum și în număr de straturi: pulsul, don–ka, doko, ostinato, trei straturi, final.</p><p>Exersează în ordine: citește silabele cu voce tare, bate pe masă, apoi cântă pe toba virtuală cu metronomul. Poți schimba tempo-ul.</p>',
       demo(el) {

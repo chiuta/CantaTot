@@ -562,7 +562,7 @@
       id: 'grif', title: 'Gâtul fără taste: intonație și repere în cenți', level: 1, minutes: 9,
       html: P('Pe un oud nu există taste: poziția degetului decide cât de înalt sună nota. Distanțele se măsoară în <b>cenți</b>: 100 cenți = un semiton temperat, 200 = un ton, 1200 = o octavă, iar 50 cenți = un sfert de ton.') +
         P('Repere utile: jumătatea lungimii vibrante dă octava. Pe măsură ce urci, distanțele dintre note scad (de aceea pozițiile nu sunt egal depărtate). Tot ce faci aici este „după ureche”: compară mereu cu o coardă liberă sau cu o dronă.') +
-        '<ul><li>Pe o coardă, 700 cenți (cvinta) sunt cam la o treime din lungimea vibrantă.</li><li>Dacă nota sună prea joasă, mută degetul puțin spre pod; dacă sună prea înaltă, spre prag.</li><li>Un ajutor: ascultă „bătăile” cu coarda liberă vecină când vrei un unison sau o cvartă.</li></ul>',
+        '<ul><li>Pe o coardă, 700 cenți (cvinta) cad cam la o treime din lungimea vibrantă, măsurată de la prag.</li><li>Dacă nota sună prea joasă, mută degetul puțin spre pod; dacă sună prea înaltă, spre prag.</li><li>Un ajutor: ascultă „bătăile” cu coarda liberă vecină când vrei un unison sau o cvartă.</li></ul>',
       demo(el) {
         let ci = 3, c = 0, tone = null;
         const out = h('div.oud-read'), r = rng(0, 700, 0, 1, 'Poziția degetului în cenți', (v) => { c = v; upd(); });

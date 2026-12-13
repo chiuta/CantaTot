@@ -383,7 +383,7 @@
       pardas: ['Pardas (tastele)', 'Taste mobile și curbate, din metal, legate de gât cu ață; se mută ca să se potrivească raga.'],
       jawari: ['Jawari (podețul)', 'Podul coardelor, cu suprafața ușor curbată; face coardele să „bâzâie” ușor, sunetul caracteristic.'],
       tarab: ['Tarab (coarde simpatice)', 'Coarde care nu se ciupesc: stau sub taste și vibrează de la sine când se cântă note înrudite.'],
-      chikari: ['Chikari', 'Câteva coarde laterale, mai groase, ciupite cu degetul mic al mâinii drepte pentru ritm și ca drone.'],
+      chikari: ['Chikari', 'Câteva coarde laterale (de obicei acordate la Sa și Pa), ciupite cu degetul mic al mâinii drepte pentru ritm și ca drone.'],
       mizrab: ['Mizrab', 'Plectrul de sârmă purtat pe arătătorul mâinii drepte. Nu e desenat aici.'],
     };
     const svg = sv('svg', { viewBox: '0 0 600 150', width: '100%', role: 'img', 'aria-label': 'Schemă simplificată de sitar' }); svg.style.maxWidth = '720px';

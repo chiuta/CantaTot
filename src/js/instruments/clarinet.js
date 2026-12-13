@@ -589,7 +589,7 @@ ${[190, 230, 270, 372, 412, 452].map((x) => `<circle class="clarinet-ring" cx="$
     {
       id: 'gama-sol', title: 'Gama Sol major (scris)', level: 2, minutes: 10,
       html: `<p><strong>Sol3 – La3 – Si3 – Do4 – Re4 – Mi4 – Fa♯4 – Sol4</strong>, cu un diez la cheie: <strong>Fa♯</strong>. Două digitații noi cer atenție:</p>
-<ul><li><strong>Si3 natural</strong>: T 1 2 3 | – 2 – (doar mijlociul drept). De la La3 la Si3 ridici arătătorul și inelarul drept și lași mijlociul.</li>
+<ul><li><strong>Si3 natural</strong>: T 1 2 3 | – 2 – (doar mijlociul drept). De la La3 (1 2) la Si3 ridici arătătorul drept și lași doar mijlociul.</li>
 <li><strong>Fa♯4</strong>: doar arătătorul stâng pe orificiul 1, <em>fără degetul mare</em>. De la Mi4 (T 1) ridici degetul mare; apoi, pentru Sol4, ridici și arătătorul.</li></ul>
 <p>La Fa♯4 instrumentul e ținut doar de un deget, de degetul mare drept și de gură – ține-l stabil. Degetul mare stâng rămâne la câțiva milimetri de orificiul lui.</p>
 <p class="small muted">Sunet real: Fa major.</p>`,

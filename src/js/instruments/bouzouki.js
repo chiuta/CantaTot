@@ -44,11 +44,11 @@
   ];
 
   /* ------------------------------------------------------------------ sunet */
-  // Corurile 1–2 au o coardă în octavă, deci sună dublat; corurile 3–4 sunt în unison.
+  // Corurile 1–2 au o coardă în octavă superioară, deci sună dublat; corurile 3–4 sunt în unison.
   function pn(ci, fret, when, gain, dur) {
     const m = OPEN[ci] + fret, d = dur || 1.6, g = gain == null ? 0.4 : gain;
     A.pluck(M.freq(m), { when: when, dur: d, bright: 0.9, gain: g });
-    if (ci < 2) A.pluck(M.freq(m - 12), { when: when, dur: d, bright: 0.8, gain: g * 0.7 });
+    if (ci < 2) A.pluck(M.freq(m + 12), { when: when, dur: d, bright: 0.8, gain: g * 0.7 });
     else A.pluck(M.freq(m) * 1.002, { when: when, dur: d, bright: 0.85, gain: g * 0.45 });
   }
   function pnMidi(midi, ci, when, gain, dur) { pn(ci, midi - OPEN[ci], when, gain, dur); }
@@ -410,7 +410,7 @@
   }
   function demoTuning(el) {
     const info = h('p.small', 'Apasă un cor ca să-l auzi (cele două corzi împreună).');
-    const row = h('div.row', CN.map((n, i) => h('button.btn', { type: 'button', style: { minWidth: '88px', minHeight: '56px', flexDirection: 'column' }, onclick: () => { pn(i, 0, A.now(), 0.55, 2); info.textContent = 'Corul ' + (i + 1) + ': ' + n + ' (' + CI[i] + (i < 2 ? ') + octava inferioară' : ') + coardă în unison') + '.'; } }, h('b', n), h('small.muted', CI[i]))));
+    const row = h('div.row', CN.map((n, i) => h('button.btn', { type: 'button', style: { minWidth: '88px', minHeight: '56px', flexDirection: 'column' }, onclick: () => { pn(i, 0, A.now(), 0.55, 2); info.textContent = 'Corul ' + (i + 1) + ': ' + n + ' (' + CI[i] + (i < 2 ? ') + octava superioară' : ') + coardă în unison') + '.'; } }, h('b', n), h('small.muted', CI[i]))));
     const rel = [[0, 5, 1, 'Corul 1, tasta 5 = Fa = corul 2 liber'], [1, 4, 2, 'Corul 2, tasta 4 = La = corul 3 liber'], [2, 5, 3, 'Corul 3, tasta 5 = Re = corul 4 liber']];
     el.append(h('div.card', h('h4', 'Corurile libere'), row, info),
       h('div.card', h('h4', 'Verifică acordajul „5 – 4 – 5”'), h('p.muted.small', 'Apasă un buton: auzi nota de pe tastă, apoi corul următor liber. Trebuie să sune identic.'),
@@ -457,7 +457,7 @@
   const LESSONS = [
     {
       id: 'instrument', title: 'Bouzouki: instrumentul și părțile lui', level: 1, minutes: 6,
-      html: '<p>Bouzouki-ul este o lăută cu gât lung și taste, cu cutia de rezonanță <b>bombată</b>. Se cântă cu o pană (plectru) și este asociat în special cu muzica populară greacă.</p><p>Varianta modernă are <b>opt corzi grupate în patru coruri duble</b> (tetrachordo). Există și bouzouki tradițional cu <b>trei coruri</b> (trihordo), acordat Re–La–Re. În acest curs folosim varianta cu patru coruri, în acordajul <b>Do–Fa–La–Re</b>, ca la o chitară în care ai folosi doar primele patru coarde. Dacă profesorul tău folosește alt acordaj, schimbă-l: diagramele de aici nu mai sunt valabile.</p><p>Numerotăm corurile de la cel mai grav (Do) la cel mai subțire (Re): <b>cor 1 = Do, cor 2 = Fa, cor 3 = La, cor 4 = Re</b>.</p>',
+      html: '<p>Bouzouki-ul este o lăută cu gât lung și taste, cu cutia de rezonanță <b>bombată</b>. Se cântă cu o pană (plectru) și este asociat în special cu muzica populară greacă.</p><p>Varianta modernă are <b>opt corzi grupate în patru coruri duble</b> (tetrachordo). Există și bouzouki tradițional cu <b>trei coruri</b> (trihordo), acordat Re–La–Re. În acest curs folosim varianta cu patru coruri, în acordajul <b>Do–Fa–La–Re</b>, ca pe cele patru coarde subțiri ale chitarei (Re–Sol–Si–Mi), ca tipar de intervale. Dacă profesorul tău folosește alt acordaj, schimbă-l: diagramele de aici nu mai sunt valabile.</p><p>Numerotăm corurile de la cel mai grav (Do) la cel mai subțire (Re): <b>cor 1 = Do, cor 2 = Fa, cor 3 = La, cor 4 = Re</b>.</p>',
       demo: partsDemo,
     },
     {
@@ -467,7 +467,7 @@
     },
     {
       id: 'acordare', title: 'Acordarea: Do–Fa–La–Re', level: 1, minutes: 7,
-      html: '<p>Acordajul ales: <b>Do (C4) – Fa (F4) – La (A4) – Re (D5)</b>. Intervalele dintre coruri: cvartă – terță – cvartă (la fel ca primele patru coarde ale unei chitare). La corurile 1 și 2 a doua coardă este acordată în <b>octavă</b> mai jos; la 3 și 4 ambele corzi sunt în unison.</p><p>Aceasta este o simplificare practică: există variante (de exemplu trihordo Re–La–Re) și alți profesori preferă altă înălțime absolută. Important este să păstrezi intervalele.</p><p>Verificare: tasta 5 de pe un cor = coarda liberă a corului următor, cu o singură excepție: între corul 2 și 3 este tasta 4. De aceea spunem „5 – 4 – 5”.</p>',
+      html: '<p>Acordajul ales: <b>Do (C4) – Fa (F4) – La (A4) – Re (D5)</b>. Intervalele dintre coruri: cvartă – terță – cvartă (la fel ca la cele patru coarde subțiri ale chitarei: Re–Sol–Si–Mi). La corurile 1 și 2 a doua coardă (subțire) este acordată în <b>octavă</b> mai sus; la 3 și 4 ambele corzi sunt în unison. Notele sunt scrise aici cu o octavă mai sus decât sună de obicei pe instrumentul real (Do3 Fa3 La3 Re4).</p><p>Aceasta este o simplificare practică: există variante (de exemplu trihordo Re–La–Re) și alți profesori preferă altă înălțime absolută. Important este să păstrezi intervalele.</p><p>Verificare: tasta 5 de pe un cor = coarda liberă a corului următor, cu o singură excepție: între corul 2 și 3 este tasta 4. De aceea spunem „5 – 4 – 5”.</p>',
       demo: demoTuning,
     },
     {

@@ -367,7 +367,7 @@
   const lessons = [
     {
       id: 'ce-este', title: 'Ce este cavalul', level: 1, minutes: 5,
-      html: `<p>Cavalul este un <b>flaut de capăt, fără dop</b>: un tub lung (în jur de 60–70 cm la un caval în Re), de obicei din lemn, deschis la ambele capete, cu <b>cinci găuri pentru degete</b>. Unele variante au și o gaură în plus; aici folosim modelul simplu cu cinci.</p>
+      html: `<p>Cavalul este un <b>flaut de capăt, fără dop</b>: un tub lung (de ordinul a 60 cm la un caval în Re; lungimea variază), de obicei din lemn, deschis la ambele capete, cu <b>cinci găuri pentru degete</b>. Unele variante au și o gaură în plus; aici folosim modelul simplu cu cinci.</p>
 <p>Se ține <b>oblic</b> și se suflă <b>peste muchia</b> capătului de sus, ca la un flaut de capăt: jetul de aer se rupe de muchie și pune coloana de aer din tub în vibrație.</p>
 <ul><li><b>Fluierul</b> are un dop (canal de aer) care îndreaptă jetul spre muchie; cavalul nu are, așa că tu trebuie să dirijezi aerul cu buzele.</li><li><b>Naiul</b> are mai multe tuburi, închise jos, fiecare cu o singură notă; cavalul are un singur tub deschis, iar notele se schimbă din degete.</li></ul>
 <p>Există cavale în multe tonalități. În aplicație folosim un <b>caval în Re</b>: Re este nota cu toate găurile acoperite. Digitațiile sunt un <b>model didactic</b>; la instrumentul tău ele pot diferi, așa că verifică-le cu profesorul sau cu meșterul care l-a făcut. În muzica populară din Balcani cavalul apare mai ales în melodii cântate liber, cu mult ornament.</p>`,

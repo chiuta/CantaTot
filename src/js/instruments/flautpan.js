@@ -426,7 +426,7 @@
       } },
     { id: 'salturi', title: 'Salturi, note repetate, glissando', level: 2, minutes: 8,
       html: '<p>Pe flautul de pan treci de la un tub la altul <b>mutând instrumentul (sau capul) în lateral</b>, fără să oprești aerul dacă vrei legato. La salturi (de ex. Do → Sol) țintește de dinainte tubul, cu privirea.</p><ul><li>Note repetate: pornește fiecare cu „tu” scurt.</li><li>Glissando: poți trage degetul peste tuburi în demo ca să auzi scara completă.</li></ul><p>Cântă exercițiul Do-Mi-Sol-Mi-Do (arpegiu de Do major) de 5 ori, în tempo lent.</p>',
-      demo(el) { const f = miniFlute(el, 0, 7); el.append(h('button.btn', { type: 'button', style: { marginTop: '8px' }, onclick: () => [0, 2, 4, 2, 0, 4, 7].forEach((k, n) => later(() => f.play(k, 400), 100 + n * 520)) }, 'Ascultă arpegiul')); } },
+      demo(el) { const f = miniFlute(el, 0, 7); el.append(h('button.btn', { type: 'button', style: { marginTop: '8px' }, onclick: () => [0, 2, 4, 2, 0].forEach((k, n) => later(() => f.play(k, 400), 100 + n * 520)) }, 'Ascultă arpegiul')); } },
     { id: 'articulare', title: 'Articulare și respirație', level: 2, minutes: 8,
       html: '<p>Articularea se face cu limba, ca pronunțând silabe: <b>tu</b> (clar, cu un mic „pocnet” de aer), <b>du</b> (mai moale), <b>hu</b> (fără atac, foarte lin). Respirația: inspiri pe nas și gură, jos, în abdomen, la sfârșitul unei fraze muzicale, nu în mijloc.</p><p>Alege atacul și cântă aceeași notă de câteva ori.</p>',
       demo(el) {

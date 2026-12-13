@@ -540,7 +540,7 @@
     {
       id: 'strum', title: 'Strumming cu un deget: jos și sus', level: 1, minutes: 8,
       html: '<p>Balalaica se cântă des cu un singur deget, <b>arătătorul</b>. <b>Jos</b> (↓): unghia sau vârful degetului trece peste toate cele 3 corzi, de la 1 la 3. <b>Sus</b> (↑): înapoi, de obicei mai încet, mai ușor, pe corzile 3→1.</p>' +
-        '<p>În limbajul tradițional lovitura puternică se numește adesea „rasgueado”, iar alternanța „bubnenie” e o variantă ritmică cu degetul; numele și tehnicile exacte variază după școală. Lucrează cu un profesor pentru detalii.</p>' +
+        '<p>Terminologia tradițională rusă (de exemplu „бряцание”, strumming) și tehnicile exacte variază după școală. Lucrează cu un profesor pentru detalii.</p>' +
         '<p>Pornește metronomul. Începe cu „doar jos pe timpi”, apoi „jos-sus pe optimi”. Numără „1 și 2 și 3 și 4 și”.</p>',
       demo(el) { injectCss(); strumTrainer(el, { chord: OPEN_CH }); },
     },

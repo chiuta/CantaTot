@@ -409,8 +409,8 @@
   const G = 'm6/0:2 m6/0:1 m6/0:1';
   const RIFFS = [
     makeRiff({ id: 'rock', title: 'Asfalt încins', style: 'Rock', bpm: 104, sound: 'crunch', drums: 'rock',
-      desc: 'Power chords pe coarda La (La5, Do5, Re5) cu lovituri înăbușite între ele, apoi o coborâre pe pentatonica de La minor.',
-      focus: 'Schimbul rapid între acorduri deschise și palm mute.',
+      desc: 'Power chords pe coarda La (La5, Do5, Re5) cu lovituri înăbușite între ele, apoi o frază scurtă pe pentatonica de La minor.',
+      focus: 'Alternarea rapidă între power chords deschise și palm mute.',
       tab: 'C5/0:2 mC5/0:1 mC5/0:1 C5/3:2 mC5/0:2 C5/5:3 C5/3:1 r:2 C5/0:2 | C5/0:2 mC5/0:1 mC5/0:1 C5/3:2 mC5/0:2 6/3:2 6/5:2 5/3:2 5/0:2' }),
     makeRiff({ id: 'ocoarda', title: 'Pe un singur fir', style: 'Rock pe o coardă', bpm: 112, sound: 'crunch', drums: 'drive',
       desc: 'Tot riff-ul stă pe coarda Mi groasă: coarda liberă ține pulsul, iar tastele 3, 5 și 7 (Sol, La, Si) desenează melodia.',

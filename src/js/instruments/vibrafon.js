@@ -510,7 +510,7 @@
     },
     {
       id: 'pedala', title: 'Pedala de sustain', level: 1, minutes: 8,
-      html: `<p>Pedala controlează <b>amortizoarele</b>: cât timp e <b>ridicată</b> (piciorul nu apasă), o bară de fetru stă pe lamele și sunetul se stinge repede. Când <b>apeși</b> pedala, bara se ridică și lamelele sună lung, cu zeci de secunde de rezonanță în registrele grave.</p>
+      html: `<p>Pedala controlează <b>amortizoarele</b>: cât timp e <b>ridicată</b> (piciorul nu apasă), o bară de fetru stă pe lamele și sunetul se stinge repede. Când <b>apeși</b> pedala, bara se ridică și lamelele sună lung, cu multe secunde de rezonanță, mai ales în registrele grave.</p>
 <ul><li>Pentru note legate, <b>schimbă pedala</b> odată cu schimbarea acordului sau a armoniei: ridic-o, apoi o apeși din nou imediat după lovitura nouă.</li><li>Dacă o ții apăsată prea mult, notele vechi se amestecă cu cele noi și sună „murdar”.</li><li>În melodiile rapide pedala de obicei rămâne sus.</li></ul>
 <p class="note">Ascultă mai jos două acorduri Do – Fa: o dată cu pedala ținută tot timpul (se amestecă), apoi cu pedala schimbată corect.</p>`,
       demo(el) {
@@ -575,7 +575,7 @@
       html: `<p>Vibrafonul este foarte folosit în <b>jazz</b>. Când acompaniezi, ai rolul unui pian: cânți acorduri scurte, pe ritm sincopat, în loc să cânți o melodie.</p>
 <ul><li>În <b>swing</b>, optimile nu sunt egale: prima e mai lungă, a doua mai scurtă, apropiat de un triolet (lung–scurt). Se simte ca un legănat.</li>
 <li>O progresie foarte frecventă este <b>ii–V–I</b>: în Do major, Re minor 7 – Sol 7 – Do major 7.</li>
-<li>Tipar de bază: acordul se lovește pe prima bătaie și apoi pe „și-ul” bătăii a doua.</li></ul>
+<li>Tipar de bază: acordul se lovește pe prima bătaie și apoi pe „și-ul” bătăii a treia.</li></ul>
 <p class="note">Acompaniamentul de mai jos este un exemplu original, cu acordurile Dm7 – G7 – Cmaj7 – Cmaj7. Pornește-l, apoi încearcă să cânți la unison pe lamele cu gama Do major.</p>`,
       demo(el) {
         const bag = mkBag(); S.onLeave(bag.clear);
@@ -598,7 +598,7 @@
     },
     {
       id: 'piesa', title: 'Prima piesă: „Oda bucuriei”', level: 2, minutes: 10,
-      html: `<p>Tema „Odei bucuriei” (Beethoven, Simfonia a IX-a) merge în mare parte pe trepte. O cânți cu două ciocane, mâinile alternând, în octava Do4–Re5.</p>
+      html: `<p>Tema „Odei bucuriei” (Beethoven, Simfonia a IX-a) merge în mare parte pe trepte. O cânți cu două ciocane, mâinile alternând, în ambitusul Do4–Sol4.</p>
 <ol><li>Învață fraza întâi la tempo mic (60–70 BPM).</li><li>Cântă cu <b>pedala ridicată</b>: fiecare notă trebuie să se stingă înainte de următoarea.</li><li>Apoi încearcă cu pedala schimbată la fiecare măsură, ca să leagi frazele.</li><li>Pornește motorul lent; auzi cum melodia capătă căldură.</li></ol>
 <p class="note">Mai multe melodii găsești în tabul „Piese”.</p>`,
       demo(el) { songWidget(el, [songBy('oda')], { hands: false }); },

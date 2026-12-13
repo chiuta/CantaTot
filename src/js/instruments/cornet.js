@@ -323,14 +323,14 @@
   }
   const SONGS = [
     { id: 'hot', title: 'Hot Cross Buns (cântec popular englez)', amb: 'Mi4–Do4', bpm: 80, tip: 'Trei note: 1-2, 1-3 și 0. Perfect pentru primele schimbări de piston.',
-      s: 'E4 D4 C4:2 | E4 D4 C4:2 | C4 C4 C4 C4 D4 D4 D4 D4 | E4 D4 C4:2' },
+      s: 'E4 D4 C4:2 | E4 D4 C4:2 | C4:.5 C4:.5 C4:.5 C4:.5 D4:.5 D4:.5 D4:.5 D4:.5 | E4 D4 C4:2' },
     { id: 'stea', title: 'Stea, steluță (melodie franceză, sec. XVIII)', amb: 'Do4–La4', bpm: 92, tip: 'Salturi de cvintă (Do–Sol) pe armonicele 2 și 3, apoi La cu 1-2.',
       s: 'C4 C4 G4 G4 | A4 A4 G4:2 | F4 F4 E4 E4 | D4 D4 C4:2 | G4 G4 F4 F4 | E4 E4 D4:2 | G4 G4 F4 F4 | E4 E4 D4:2 | C4 C4 G4 G4 | A4 A4 G4:2 | F4 F4 E4 E4 | D4 D4 C4:2' },
     { id: 'jacques', title: 'Frère Jacques (cântec popular francez)', amb: 'Sol3–Sol4', bpm: 92, tip: 'Începe cu Do, urcă la Sol. Fiecare frază se repetă: bun pentru legătura dintre note.',
       s: 'C4 D4 E4 C4 | C4 D4 E4 C4 | E4 F4 G4:2 | E4 F4 G4:2 | G4:.5 A4:.5 G4:.5 F4:.5 E4 C4 | G4:.5 A4:.5 G4:.5 F4:.5 E4 C4 | C4 G3 C4:2 | C4 G3 C4:2' },
     { id: 'oda', title: 'Odă bucuriei (L. van Beethoven, Simfonia a IX-a, 1824)', amb: 'Do4–Sol4', bpm: 96, tip: 'Pași apropiați Do–Re–Mi–Fa–Sol. Ritm punctat în măsurile 4 și 8.',
       s: 'E4 E4 F4 G4 | G4 F4 E4 D4 | C4 C4 D4 E4 | E4:1.5 D4:.5 D4:2 | E4 E4 F4 G4 | G4 F4 E4 D4 | C4 C4 D4 E4 | D4:1.5 C4:.5 C4:2' },
-    { id: 'fanfara', title: 'Fanfară originală pe armonice (compusă pentru această școală)', amb: 'Do4–Do5', bpm: 88, tip: 'Doar piston-uri libere: Do–Sol–Do–Mi–Sol. Schimbi doar poziția buzelor, ca într-un semnal de fanfară.',
+    { id: 'fanfara', title: 'Fanfară originală pe armonice (compusă pentru această școală)', amb: 'Do4–Sol5', bpm: 88, tip: 'Doar piston-uri libere: Do–Sol–Do–Mi–Sol. Schimbi doar poziția buzelor, ca într-un semnal de fanfară.',
       s: 'C4 C4 G4:2 | C5 C5 G4:2 | C4 G4 C5 E5 | G5:2 E5:2 | C5 G4 C4:4' },
   ];
   SONGS.forEach((x) => { x.notes = parse(x.s); });
@@ -484,7 +484,7 @@
       html: `<p>Trei note, Mi–Re–Do, coboară pe trepte (1-2, 1-3 și 0), apoi ritmuri de optimi. Cântă încet, cu sunet plin.</p><p>Respiră la sfârșitul fiecărei fraze. Atacă clar cu „ta”.</p>`,
       demo: songDemo('hot') },
     { id: 'gama', title: 'Gama Do major pe o octavă', level: 2, minutes: 9,
-      html: `<p>Gama Do major scrisă: Do–Re–Mi–Fa–Sol–La–Si–Do. Digitații: <b>0 – 1-3 – 1-2 – 1 – 0 – 1-2 – 2 – 0</b>. Observă că Sol (sus și jos) și Do (sus și jos) sunt pe armonici diferite.</p><p>Cântă gama în valori egale, cu metronomul, pe un singur aer în sus și în jos. La sunetul real, aceasta este gama de Si♭ major.</p>`,
+      html: `<p>Gama Do major scrisă: Do–Re–Mi–Fa–Sol–La–Si–Do. Digitații: <b>0 – 1-3 – 1-2 – 1 – 0 – 1-2 – 2 – 0</b>. Observă că Do-ul de jos și cel de sus sunt pe armonici diferite (2 și 4).</p><p>Cântă gama în valori egale, cu metronomul, pe un singur aer în sus și în jos. La sunetul real, aceasta este gama de Si♭ major.</p>`,
       demo: demoScale },
     { id: 'lip-slur', title: 'Legato de buze (lip slurs)', level: 2, minutes: 8,
       html: `<p>Un <b>lip slur</b> trece de la o armonică la alta (Do–Sol–Do) fără a mișca piston-urile și fără atac nou: se schimbă doar tensiunea buzelor și viteza aerului.</p><p>Exercițiu: Do4–Sol4–Do5–Sol4–Do4, câte 2 timpi. Mai întâi cu „ta” la fiecare notă, apoi legat cu „du-ee-oo”. Nu tensiona buzele în sus; gândește aerul „în sus” și spațiul din gură „mai mic”.</p>`,

@@ -514,7 +514,7 @@ ${pat('1 e și a 2 e și a\nS .  . S S .  T T\nd      s d    d s')}
 <li><strong>În mijloc:</strong> chemarea poate anunța și o schimbare – alt pas de dans, o pauză comună, o parte nouă.</li>
 </ul>
 <p>O formă de chemare în 4/4, des predată începătorilor:</p>
-${pat('1 e și a 2 e și a 3 e și a 4 e și a\nfT . T T . T  . T T .  . . . .  . .')}
+${pat('1 e și a 2 e și a 3 e și a 4 e și a\nfT . T T . T  . T T .  . . . .  . . .')}
 <p><strong>fT</strong> înseamnă ton cu apogiatură (<em>flam</em>): cele două mâini lovesc aproape în același timp, una cu o clipă înaintea celeilalte – „tra”. Restul măsurii este liniște: în ea respiri și te pregătești să intri.</p>
 <p>În demonstrație: „Pornește cu chemare” cântă chemarea, apoi intră acompaniamentul. Cât merge ritmul, „Oprește cu chemare” o cântă din nou la începutul măsurii următoare, iar ritmul se încheie pe timpul 1.</p>
 <p class="note">Versiune de învățare simplificată: chemarea diferă de la ritm la ritm și de la un profesor la altul. Important este mecanismul – asculți semnalul și reacționezi la el fără să te oprești din numărat.</p>`,
@@ -526,10 +526,10 @@ ${pat('1 e și a 2 e și a 3 e și a 4 e și a\nfT . T T . T  . T T .  . . . .  
 <p>Farmecul muzicii de djembe vine din <strong>suprapunere</strong>: două tipare simple, cântate deodată, dau o melodie pe care niciunul nu o cântă singur.</p>
 <p>Al doilea acompaniament de învățat:</p>
 ${pat('1 e și a 2 e și a\nT .  T T S .  . S\nd    d s d      s')}
-<p>Cu vocea: <em>„go · go do pa · · ta”</em>. Observă că este rudă cu primul: aceleași două celule, în ordine inversă.</p>
+<p>Cu vocea: <em>„go · go do pa · · ta”</em>. Observă că este rudă cu primul: celule asemănătoare (slap – pauză – pauză – slap și o grupare de tonuri), în ordine inversă.</p>
 <p>Puse unul peste altul:</p>
 ${pat('Djembe 1   S . . S S . T T\nDjembe 2   T . T T S . . S')}
-<p>Tonurile unuia cad în golurile celuilalt, iar slap-urile se întâlnesc pe timpul 2 și pe ultimul pas. Ascultă „melodia” de tonuri care trece de la o tobă la alta.</p>
+<p>Tonurile unuia cad în golurile celuilalt, iar slap-urile se întâlnesc pe timpul 2. Ascultă „melodia” de tonuri care trece de la o tobă la alta.</p>
 <p>Exercițiu în trei pași, cu grila de mai jos:</p>
 <ol>
 <li>Lasă ambele voci active și doar ascultă. Cântă cu vocea când una, când cealaltă.</li>

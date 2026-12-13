@@ -306,7 +306,7 @@
       html: `<p>„Frère Jacques” (Frate Ioane) se potrivește perfect: începe pe Do4 (pe coarda Sol, luneta 5) și coboară la <strong>Sol3</strong>, care este chiar coarda Sol liberă. Cântă-o încet și egal, fără să te grăbești la notele de optime.</p>`,
       demo(el) { demoSong(el, SONGS[1]); } },
     { id: 'acorduri', title: 'Coarde libere: bas și acorduri', level: 2, minutes: 10,
-      html: `<p>Acompaniamentul se face cu coardele libere: un <strong>bas</strong> (nota fundamentală a acordului, grav) și un <strong>acord</strong> (treimea, cvinta etc., mai sus). Aici acordurile sunt generate simplificat din note, nu reproduc aranjamentul real al coardelor unei țitere, dar îți arată armonia.</p>
+      html: `<p>Acompaniamentul se face cu coardele libere: un <strong>bas</strong> (nota fundamentală a acordului, grav) și un <strong>acord</strong> (terța, cvinta etc., mai sus). Aici acordurile sunt generate simplificat din note, nu reproduc aranjamentul real al coardelor unei țitere, dar îți arată armonia.</p>
 <p>Începe cu <strong>Do – Fa – Sol7 – Do</strong>, trei acorduri care acompaniază multe melodii simple.</p>`,
       demo(el) { el.append(stage(chordPanel('C'))); } },
     { id: 'vals', title: 'Vals alpin: bas – acord – acord', level: 2, minutes: 10,
@@ -314,7 +314,7 @@
       demo(el) { demoLoop(el, ['C', 'G7', 'C', 'G7'], 'vals', 84); } },
     { id: 'impreuna', title: 'Melodie și acompaniament împreună', level: 3, minutes: 12,
       html: `<p>Pasul final: mâna dreaptă cântă melodia cu inelul, iar acompaniamentul vine din bucla de mai jos. Aici melodia este <strong>Vals alpin</strong>, un motiv original scris pentru această școală, în 3/4. Mai întâi o asculți cu acompaniament, apoi o încerci pas cu pas, ascultând acompaniamentul separat.</p>`,
-      demo(el) { demoSong(el, SONGS[4]); } },
+      demo(el) { demoSong(el, SONGS[3]); } },
   ];
 
   /* ================= taburi ================= */

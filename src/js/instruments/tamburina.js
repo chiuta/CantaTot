@@ -254,7 +254,7 @@
     },
     {
       id: 'palma', title: 'Palma în centru: bătaia de bază', level: 1, minutes: 6,
-      html: `<p>Lovitura de bază se face cu <strong>palma sau cu degetele întinse</strong>, într-un loc între centru și margine, cu o mișcare scurtă, care sare imediat de pe piele (ca atunci când atingi o plită fierbinte). Sunetul are două părți: un „bum” surd al pielii și foșnetul zurgălăilor.</p>
+      html: `<p>Lovitura de bază se face cu <strong>palma sau cu degetele întinse</strong>, spre centrul pielii, nu chiar la margine, cu o mișcare scurtă, care sare imediat de pe piele (ca atunci când atingi o plită fierbinte). Sunetul are două părți: un „bum” surd al pielii și foșnetul zurgălăilor.</p>
 <p>Exersează <strong>sferturi egale</strong> cu metronomul: o bătaie la fiecare click. Contează să fie la timp și egale ca tărie, nu să fie tari.</p>`,
       demo(el) {
         const st = h('div.tamb-demo'); el.append(st);
@@ -283,7 +283,7 @@
     },
     {
       id: 'pop', title: 'Primul ritm pop: pe 2 și 4', level: 1, minutes: 8,
-      html: `<p>În multe cântece pop și rock tamburina cântă frecvent pe <strong>timpii 2 și 4</strong> ai măsurii de patru timpi, împreună cu lovitura de caia (tobă mică) a bateriei. Aici sunt notați în optimi: <code>1 + 2 + 3 + 4 +</code>, iar palmele cad pe „2” și „4”.</p>
+      html: `<p>În multe cântece pop și rock tamburina cântă frecvent pe <strong>timpii 2 și 4</strong> ai măsurii de patru timpi, împreună cu lovitura de tobă mică (snare) a bateriei. Aici sunt notați în optimi: <code>1 + 2 + 3 + 4 +</code>, iar palmele cad pe „2” și „4”.</p>
 <p>Numără tare „unu – DOI – trei – PATRU” și bate doar pe cuvintele scrise cu majuscule. Apoi pornește și al doilea ritm din lista de sus: cel cu atingeri ușoare pe contratimpi („+”).</p>`,
       demo: demoPlayer('..P...P.', 8, 90, PIECES),
     },

@@ -317,7 +317,7 @@
   const PRESETS = [
     { id: 'calypso', name: 'Calypso simplificat', note: 'Tipar ORIGINAL, simplificat: doar sugerează balansul sincopat, fără a reproduce vreun ritm anume.', rows: [[0, 6, 8, 14], [3, 7, 11, 15], [2, 5, 10, 13]] },
     { id: 'puls', name: 'Pulsație simplă', note: 'Tipar original: bas pe fiecare bătaie, acord pe contratimp.', rows: [[0, 4, 8, 12], [2, 6, 10, 14], []] },
-    { id: 'balans', name: 'Balans 3+3+2', note: 'Tipar original: grupare 3+3+2 a celor opt optimi, repetată de două ori.', rows: [[0, 3, 6, 8, 11, 14], [4, 12], [0, 3, 6, 8, 11, 14]] },
+    { id: 'balans', name: 'Balans 3+3+2', note: 'Tipar original: grupare 3+3+2 de șaisprezecimi (opt șaisprezecimi = două bătăi), repetată de două ori într-o măsură.', rows: [[0, 3, 6, 8, 11, 14], [4, 12], [0, 3, 6, 8, 11, 14]] },
     { id: 'ecou', name: 'Ecou', note: 'Tipar original: melodia răspunde basului ca un ecou.', rows: [[0, 8], [4, 12], [0, 2, 8, 10]] },
   ];
   function renderRhythm(el) {

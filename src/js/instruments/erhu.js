@@ -297,11 +297,11 @@
 
   /* ---------- melodii originale ---------- */
   const PIECES = [
-    { id: 'parau', title: 'Pârâu (motiv original)', bpm: 80, note: 'Pe coarda joasă, trepte apropiate, arcuș lung.',
+    { id: 'parau', title: 'Pârâu (motiv original)', bpm: 80, note: 'Mai ales pe coarda joasă, trepte apropiate, arcuș lung; La (treapta 5) este coarda înaltă liberă.',
       seq: [[0, 1], [1, 1], [2, 1], [1, 1], [0, 1], [1, 1], [2, 2], [3, 1], [2, 1], [1, 1], [0, 1], [1, 1], [0, 3]] },
     { id: 'amurg', title: 'Glissando în amurg (motiv original)', bpm: 66, note: 'Notele legate cu „~” se leagă printr-un glissando, fără a opri arcușul.',
       seq: [[2, 2], [3, 2, 1], [4, 2], [5, 2, 1], [4, 1], [3, 1], [2, 2], [0, 4, 1]] },
-    { id: 'dans', title: 'Dans pe două coarde (motiv original)', bpm: 96, note: 'Ritm mai vioi; treapta 6 și mai sus se cântă pe coarda înaltă.',
+    { id: 'dans', title: 'Dans pe două coarde (motiv original)', bpm: 96, note: 'Ritm mai vioi; treapta 5 (La) și mai sus se cântă pe coarda înaltă.',
       seq: [[0, 0.5], [2, 0.5], [3, 1], [3, 0.5], [2, 0.5], [0, 1], [1, 0.5], [3, 0.5], [4, 1], [4, 0.5], [3, 0.5], [1, 1], [0, 2]] },
   ];
   const degName = (d) => M.ro(62 + semis(d));
@@ -421,7 +421,7 @@
         range.oninput = upd;
         S.onLeave(stop);
         el.append(h('div.erhu-ctl', btn, h('button.btn', { type: 'button', onclick: () => { range.value = (Math.random() * 60 - 30).toFixed(1); upd(); } }, 'Dezacordează')), range, meter, rd,
-          h('p.muted.small', 'Reperul este cvinta curată 3:2 (cu 2 cenți sub cvinta temperată).'));
+          h('p.muted.small', 'Reperul este cvinta curată 3:2 (cu 2 cenți peste cvinta temperată).'));
         upd();
       } },
     { id: 'intonatie', title: 'Fără tastieră: intonația', level: 1, minutes: 8,
@@ -503,7 +503,7 @@
         el.append(h('p.small.muted', 'Alege o notă de final; se redă cu un burdon.'), row, msg); draw();
       } },
     { id: 'prima-melodie', title: 'Prima melodie: Pârâu', level: 2, minutes: 10,
-      html: '<p>Un motiv original, scurt, în Re pentatonic, ca să pui totul cap la cap: arcuș lung, intonație curată, trepte apropiate. Parcurge-l în trei pași: (1) ascultă; (2) cântă-l încet, fără vibrato; (3) adaugă vibrato doar pe notele lungi. Cântă pe coarda joasă. Dacă o notă iese falsă, oprește-te și caut-o cu nota liberă alături.</p>',
+      html: '<p>Un motiv original, scurt, în Re pentatonic, ca să pui totul cap la cap: arcuș lung, intonație curată, trepte apropiate. Parcurge-l în trei pași: (1) ascultă; (2) cântă-l încet, fără vibrato; (3) adaugă vibrato doar pe notele lungi. Cântă mai ales pe coarda joasă (La este coarda înaltă liberă). Dacă o notă iese falsă, oprește-te și caut-o cu nota liberă alături.</p>',
       demo(el) { el.append(pieceView(PIECES[0], true)); } },
     { id: 'intonatie-fina', title: 'Intonația fină: temperat și natural', level: 3, minutes: 8,
       html: '<p>Pianul e temperat: terța mare are 400 de cenți. Raportul simplu 5:4 dă ≈ 386 cenți, mai jos cu aproape 14. Pe un instrument fără taste poți alege. Cvinta se aude cel mai bine curată (3:2), pe când terța curată sună mai „liniștită”.</p>' +

@@ -216,7 +216,7 @@
     piesa(el) { phraseDemo(el, PIECES[0].seq, PIECES[0].bpm); },
   };
   function phraseDemo(el, str, bpm) {
-    const ev = seq(str), box = h('div.shaku-seq'), spans = ev.map((e) => h('span', e.rest ? 'ma' : (NOTES.find((n) => n.m === (e.m > 72 + 2 ? e.m - 12 : e.m)) || {}).n + (e.m >= 74 ? '+' : '') + (e.br ? ' ’' : '')));
+    const ev = seq(str), box = h('div.shaku-seq'), spans = ev.map((e) => h('span', e.rest ? 'ma' : (NOTES.find((n) => n.m === (e.m >= 74 ? e.m - 12 : e.m)) || {}).n + (e.m >= 74 ? '+' : '') + (e.br ? ' ’' : '')));
     box.append(...spans); let pl = null;
     const b = h('button.btn.primary.shaku-opt', { type: 'button', onclick: () => { if (pl) { pl.stop(); pl = null; return; } b.textContent = 'Oprește'; pl = playPhrase(ev, bpm, (i) => spans.forEach((s, j) => s.classList.toggle('on', j === i)), () => { pl = null; b.textContent = 'Ascultă'; }); } }, 'Ascultă');
     el.append(h('div.stage.shaku-demo', box, h('div.small.muted', '’ = respirație. Fiecare notă ține câțiva timpi.'), b));
