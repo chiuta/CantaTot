@@ -65,16 +65,16 @@
     const f = new Set(m == null ? [] : fingerOf(m));
     const ns = 'http://www.w3.org/2000/svg';
     const svg = document.createElementNS(ns, 'svg');
-    svg.setAttribute('viewBox', '0 0 120 250'); svg.setAttribute('class', 'clarinetbas-diag'); svg.setAttribute('role', 'img');
+    svg.setAttribute('viewBox', '0 0 120 286'); svg.setAttribute('class', 'clarinetbas-diag'); svg.setAttribute('role', 'img');
     svg.setAttribute('aria-label', m == null ? 'Digitație' : 'Digitația notei ' + full(m));
     const add = (tag, a) => { const e = document.createElementNS(ns, tag); for (const k in a) e.setAttribute(k, a[k]); svg.append(e); return e; };
     const txt = (x, y, t, fill) => { const e = add('text', { x, y, 'text-anchor': 'middle', 'font-size': 11, fill: fill || 'currentColor', 'font-family': 'sans-serif' }); e.textContent = t; };
-    add('rect', { x: 52, y: 4, width: 16, height: 240, rx: 8, fill: 'none', stroke: 'currentColor', 'stroke-opacity': .3 });
+    add('rect', { x: 52, y: 4, width: 16, height: 276, rx: 8, fill: 'none', stroke: 'currentColor', 'stroke-opacity': .3 });
     const hole = (id, x, y, lab) => { const on = f.has(id); add('circle', { cx: x, cy: y, r: 13, fill: on ? '#e0a443' : 'none', stroke: 'currentColor', 'stroke-width': 2 }); txt(x, y + 4, lab, on ? '#14201e' : null); };
     const key = (id, x, y, lab) => { const on = f.has(id); add('rect', { x: x - 20, y: y - 9, width: 40, height: 18, rx: 9, fill: on ? '#e0a443' : 'none', stroke: 'currentColor', 'stroke-width': 1.5 }); txt(x, y + 4, lab, on ? '#14201e' : null); };
     key('R', 60, 14, 'Reg'); hole('T', 28, 44, 'T'); key('A', 92, 44, 'La');
     hole('1', 60, 80, '1'); hole('2', 60, 114, '2'); hole('3', 60, 148, '3');
-    hole('4', 60, 186, '1'); hole('5', 60, 218, '2');
+    hole('4', 60, 186, '1'); hole('5', 60, 218, '2'); hole('6', 60, 250, '3');
     txt(100, 188, 'mâna', null); txt(100, 200, 'dreaptă', null);
     return svg;
   }

@@ -157,10 +157,6 @@
     const click = h('button.btn', { type: 'button', 'aria-pressed': 'true', onclick: () => { m.click = !m.click; click.setAttribute('aria-pressed', m.click); click.textContent = m.click ? 'Click: pornit' : 'Click: oprit'; } }, 'Click: pornit');
     const reset = h('button.btn', { type: 'button', onclick: () => { pat.splice(0, pat.length, ...orig.split('')); g.repaint(); } }, 'Resetează');
     const clear = h('button.btn', { type: 'button', onclick: () => { pat.fill('.'); g.repaint(); } }, 'Golește');
-    function load(p) {
-      spb = p.spb; orig = p.pat; pat.splice(0, pat.length, ...p.pat.split(''));
-      g.rebuild(); /* grila își ia lungimea din tabloul pat, spb se schimbă prin reconstrucție */
-    }
     let gridHolder = h('div', g.el);
     function swap(p) {
       const wasOn = m.running; if (wasOn) m.stop();
@@ -176,7 +172,6 @@
       h('div.row', { style: { flexWrap: 'wrap', gap: '10px 14px', alignItems: 'center' } }, play, tempo, lbl,
         h('label.field', { style: { flexDirection: 'row', alignItems: 'center', gap: '6px' } }, 'Dinamică', dsel), click, reset, clear),
       h('p.muted.small', 'Apasă pe o căsuță ca să schimbi lovitura (pauză, palmă, accent, deget, ușor, scuturat, tremolo). Poți edita și în timpul redării.'));
-    void load;
     root.append(stage);
     return { m, swap };
   }
@@ -184,14 +179,12 @@
   /* ----------------------------------------------------------------- pad */
   function mkPad(root, opt = {}) {
     let dyn = S.store.get('dyn', 2), accent = false;
-    const held = new Set(), logEl = h('div.tamb-log');
-    const timers = new Set();
+    const trem = new Map(), logEl = h('div.tamb-log');
     const log = (k) => {
       logEl.append(h('span', { style: { background: { P: '#e0a443', A: '#f2c26b', D: '#8fc7b8', u: '#8fc7b8', S: '#ef8d6b', R: '#c8a2e0' }[k] } }, LABEL[k]));
       while (logEl.children.length > 14) logEl.firstChild.remove();
     };
     const flash = (el, cls) => { el.classList.add(cls); setTimeout(() => el.classList.remove(cls), 130); };
-    const jings = [];
     const rim = h('button.tamb-rim', { type: 'button', 'aria-label': 'Marginea: lovitură cu degetul' });
     for (let i = 0; i < 8; i++) {
       const a = (i / 8) * 2 * Math.PI + Math.PI / 8, x = 50 + 44 * Math.cos(a), y = 50 + 44 * Math.sin(a);
@@ -199,7 +192,6 @@
     }
     const head = h('button.tamb-head', { type: 'button', 'aria-label': 'Centrul: lovitură cu palma' }, h('span', 'Palmă', h('small', 'în centru')));
     rim.append(h('div.tamb-rimlbl', 'deget'), head);
-    void jings;
     const dynLbl = h('span.num', DYN[dyn].n + ' – ' + DYN_TXT[dyn]);
     const vel = (k) => VEL[k] * DYN[dyn].v;
     const hit = (k, el) => { playStroke(k, A.now() + 0.005, vel(k), 0.3); log(k); if (el) flash(el, 'hit'); };
@@ -207,15 +199,14 @@
     const finger = () => hit('D', rim);
     const shake = () => { playStroke('S', A.now() + 0.005, vel('S'), 0.55); log('S'); flash(rim, 'shake'); setTimeout(() => rim.classList.remove('shake'), 560); rim.classList.add('shake'); };
     function tremStart(src) {
-      if (held.has(src)) return; held.add(src); rim.classList.add('shake'); log('R');
-      const id = setInterval(() => jingle(A.now() + 0.005, vel('R') * rnd(0.75, 1), 0.1, false), 34);
-      timers.add(id); held.add(id); held.set = held.set; held[src] = id;
+      if (trem.has(src)) return; rim.classList.add('shake'); log('R');
+      trem.set(src, setInterval(() => jingle(A.now() + 0.005, vel('R') * rnd(0.75, 1), 0.1, false), 34));
     }
     function tremStop(src) {
-      if (!held.has(src)) return; held.delete(src); clearInterval(held[src]); timers.delete(held[src]); delete held[src];
-      if (![...held].some((x) => typeof x === 'string')) rim.classList.remove('shake');
+      if (!trem.has(src)) return; clearInterval(trem.get(src)); trem.delete(src);
+      if (!trem.size) rim.classList.remove('shake');
     }
-    const stopAll = () => { timers.forEach(clearInterval); timers.clear(); held.clear(); rim.classList.remove('shake'); };
+    const stopAll = () => { trem.forEach(clearInterval); trem.clear(); rim.classList.remove('shake'); };
     S.onLeave(stopAll);
     rim.addEventListener('pointerdown', (e) => { e.preventDefault(); finger(); });
     head.addEventListener('pointerdown', (e) => { e.preventDefault(); e.stopPropagation(); palm(); });
@@ -287,7 +278,6 @@
         DYN.forEach((d, i) => row.append(h('button.btn', { type: 'button', onclick: () => playStroke('P', A.now() + 0.01, VEL.P * d.v, 0.3) }, d.n)));
         const cres = h('button.btn.primary', { type: 'button', onclick: () => DYN.concat(DYN.slice(0, 4).reverse()).forEach((d, i) => playStroke('P', A.now() + 0.05 + i * 0.4, VEL.P * d.v, 0.3)) }, 'Crescendo, apoi diminuendo');
         pad.append(h('p.muted.small', 'Apasă pe fiecare nivel și compară. Butonul de jos le cântă pe rând: crește, apoi scade.'), row, cres);
-        st.append(h('hr'));
         el.append(st);
       },
     },

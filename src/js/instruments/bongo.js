@@ -182,7 +182,7 @@
     });
     const startBtn = h('button.btn.primary', { type: 'button', 'aria-pressed': 'false', onclick: () => { const on = m.toggle(); if (on) { startBtn.textContent = 'Oprește'; startBtn.setAttribute('aria-pressed', 'true'); } } }, 'Pornește');
     const lab = h('span.num', m.bpm + ' BPM');
-    const range = h('input', { type: 'range', min: 50, max: 140, value: m.bpm, 'aria-label': 'Tempo (optimi pe minut)', oninput: () => { m.bpm = +range.value; lab.textContent = m.bpm + ' BPM'; } });
+    const range = h('input', { type: 'range', min: 50, max: 140, value: m.bpm, 'aria-label': 'Tempo (bătăi pe minut)', oninput: () => { m.bpm = +range.value; lab.textContent = m.bpm + ' BPM'; } });
     const click = h('input', { type: 'checkbox', checked: true, onchange: () => { clickOn = click.checked; } });
     const pbtns = ids.map((id) => h('button.btn', { type: 'button', 'data-id': id, 'aria-pressed': 'false', onclick: () => load(id) }, PRESETS[id].label));
     const el = h('div.col', h('div.row', pbtns), h('div.scroll-x', grid),
@@ -356,7 +356,7 @@
   S.register({
     id: 'bongo', name: 'Bongo', family: 'Percuție',
     tagline: 'Două tobe mici între genunchi: ritmul ascuțit al Cubei.',
-    intro: 'Bongo se cântă cu degetele și palma pe doi tobe mici, macho (ascuțită) și hembra (plină). Învață loviturile, apoi ritmul martillo și dialogul dintre cele două tobe.',
+    intro: 'Bongo se cântă cu degetele și palma pe două tobe mici, macho (ascuțită) și hembra (plină). Învață loviturile, apoi ritmul martillo și dialogul dintre cele două tobe.',
     lessons,
     tabs: [
       { id: 'canta', label: 'Cântă', render: tabCanta },
