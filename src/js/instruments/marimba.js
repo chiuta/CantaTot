@@ -453,7 +453,7 @@
 <li>Degetele de la mijloc, inelar și mic se strâng lejer în jurul lui; capătul bețișorului stă în palmă.</li>
 <li>Palmele privesc în jos. Mișcarea vine din <b>încheietura mâinii</b>, nu din umăr.</li>
 <li>Lovește și lasă ciocănelul să revină (rebound): nu apăsa pe lamelă.</li></ul>
-<p>Ritmul în care înveți aceste detalii contează mai mult decât viteza. Cere profesorului să-ți corecteze priza la început.</p>` },
+<p>Priza corectă contează mai mult decât viteza. Dacă ai ocazia, cere unui profesor să-ți verifice priza de la început.</p>` },
     { id: 'locul-loviturii', title: 'Unde lovești lamela', level: 1, minutes: 6, demo: demoZone, html: `
 <p>O lamelă este sprijinită pe două suporturi apropiate de <b>noduri</b>, adică zonele care aproape nu vibrează (aproximativ la 22% de fiecare capăt). Cel mai plin sunet îl obții lovind în <b>centru</b>.</p>
 <ul><li>Lovitura în centru: sunet plin, cu fundamentala clară.</li>
