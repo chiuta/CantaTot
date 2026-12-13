@@ -334,7 +334,7 @@
       src: "D5 D5 A5 A5 | B5 B5 A5:2 ' | G5 G5 F#5 F#5 | E5 E5 D5:2 ' | A5 A5 G5 G5 | F#5 F#5 E5:2 ' | A5 A5 G5 G5 | F#5 F#5 E5:2 ' | D5 D5 A5 A5 | B5 B5 A5:2 ' | G5 G5 F#5 F#5 | E5 E5 D5:2" },
     oda: { title: '„Odă bucuriei” (Beethoven)', bpm: 100, sub: 'Tema din Simfonia a IX-a de L. van Beethoven (1824, domeniu public) – primele două fraze. Re major, de la Re la La.',
       src: "F#5 F#5 G5 A5 | A5 G5 F#5 E5 | D5 D5 E5 F#5 | F#5:1.5 E5:.5 E5:2 ' | F#5 F#5 G5 A5 | A5 G5 F#5 E5 | D5 D5 E5 F#5 | E5:1.5 D5:.5 D5:2" },
-    frate: { title: '„Frère Jacques” (Frate Ioane)', bpm: 104, sub: 'Canon francez tradițional (domeniu public), în Sol major: folosește Do natural în furculiță și urcă în octava a doua.',
+    frate: { title: '„Frère Jacques” (Frate Iacob)', bpm: 104, sub: 'Canon francez tradițional (domeniu public), în Sol major: folosește Do natural în furculiță și urcă în octava a doua.',
       src: "G5 A5 B5 G5 | G5 A5 B5 G5 ' | B5 C6 D6:2 ' | B5 C6 D6:2 ' | D6:.5 E6:.5 D6:.5 C6:.5 B5 G5 | D6:.5 E6:.5 D6:.5 C6:.5 B5 G5 ' | G5 D5 G5:2 | G5 D5 G5:2" },
     doina: { title: 'Motiv original în stil de doină', bpm: 66, sub: 'Motiv ORIGINAL, scris pentru această lecție în stilul unei doine (nu este o melodie culeasă din folclor). Mod de Mi cu notele fluierului în Re; cântă-l liber, fără grabă, cu ornamente.',
       src: "B5:3:mord A5 G5 A5:1:cut B5:2 ' | D6:3 B5 A5:2:cut G5 F#5 ' | G5 A5 B5 A5:1:cut G5 F#5 E5:4:tril ' | E5 F#5:1:gl G5:2 F#5 E5:1:cut D5 E5:5" },
@@ -450,7 +450,7 @@
       '<h3>Familia fluierelor</h3><ul>' +
       '<li><strong>Fluier cu dop</strong> – cel din acest curs.</li>' +
       '<li><strong>Fluier fără dop</strong> – un tub deschis la ambele capete; sunetul se formează din buze, pe marginea tubului, ceea ce cere mai mult exercițiu.</li>' +
-      '<li><strong>Caval</strong> – fluier lung, cu sunet grav și cald, cu 5 găuri grupate 2 + 3.</li>' +
+      '<li><strong>Caval</strong> – fluier lung, fără dop, cu sunet grav și cald, suflat peste marginea tubului.</li>' +
       '<li><strong>Tilincă</strong> – tub fără nicio gaură pentru degete; melodia se face numai din armonice, schimbând tăria suflului și astupând sau lăsând liber capătul de jos.</li></ul>' +
       '<p class="note">Fluierul din lecții este <strong>în Re</strong>: cu toate găurile acoperite sună Re, iar ridicând degetele pe rând obții gama Re major. Există fluiere în multe tonalități (Do, Sol, La și altele) – mai lungi sună mai jos, mai scurte mai sus – dar <strong>digitațiile relative sunt aceleași</strong>, așa că tot ce înveți aici se mută pe orice fluier cu 6 găuri.</p>' },
     { id: 'tinuta', title: 'Cum ții fluierul', level: 1, minutes: 5, demo: demoHold, html:
@@ -507,7 +507,7 @@
       '<li>Sol, La, Si: suflu blând. Do: furculiță.</li>' +
       '<li>De la Re acut în sus: suflu tare, aceleași degete ca în octava de jos.</li>' +
       '<li>Trecerea Do → Re acut e comodă: din furculiță mai adaugi doar cele trei degete ale mâinii drepte.</li></ul>' +
-      '<p>Canonul „Frère Jacques” („Frate Ioane”) folosește exact aceste note, plus un Re grav la sfârșit.</p>' },
+      '<p>Canonul „Frère Jacques” („Frate Iacob”) folosește exact aceste note, plus un Re grav la sfârșit.</p>' },
     { id: 'respiratie', title: 'Respirația în frază', level: 2, minutes: 8, demo(el) { player(el, [T.frazare]); }, html:
       '<p>O melodie este alcătuită din fraze, la fel ca vorbirea. Respirația se face <strong>între fraze</strong>, nu la întâmplare și nu când rămâi fără aer.</p><ul>' +
       '<li>Inspiră <strong>pe gură</strong>, repede și fără zgomot, lăsând abdomenul să se umfle; umerii nu se ridică.</li>' +

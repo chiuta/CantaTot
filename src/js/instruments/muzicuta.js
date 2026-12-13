@@ -631,7 +631,7 @@
 <p>De ce? Notele importante cad pe <b>tras</b>, în găurile joase, unde sună gros și se pot îndoi (bend). Iar acordul de bază, -1234, e chiar Sol major.</p>
 <p>Gama de blues în Sol (Sol, Si♭, Do, Re♭, Re, Fa, Sol):</p>
 <p class="muzicuta-tabtxt">-2 -3' 4 -4' -4 -5 6</p>
-<p>Două note cer bend (-3' și -4'). Până le înveți, folosește varianta fără bend-uri, care sună deja a blues: <b>-2 -3 4 -4 -5 6</b>.</p>
+<p>Două note cer bend (-3' și -4'). Până le înveți, folosește varianta fără bend-uri: <b>-2 -3 4 -4 -5 6</b>. Ea are Si natural (-3) în loc de Si♭, deci sună mai degrabă a pentatonică majoră cu Do și Fa, dar merge bine peste acordul de Sol.</p>
 <div class="note">În poziția 1 nota de bază e suflată (4). În poziția a 2-a e trasă (-2). Aceeași notă Sol există și la 3 suflat – folosește-o când ai nevoie să scapi de aer.</div>`),
       demo(el) { tabPlayer(el, [
         { title: 'Fără bend-uri', tab: T('-2 -3 4 -4 -5 6:2 6 -5 -4 4 -3 -2:2'), bpm: 92 },

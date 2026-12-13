@@ -699,7 +699,7 @@
 <ul>
 <li>Numără „<b>1</b>-la-li <b>2</b>-la-li”. Basul cade pe 1 și pe 2.</li>
 <li>Tiparul de mai jos: <i>bas – sus – sus</i>, de două ori pe măsură; primul bas este fundamentala, al doilea cvinta.</li>
-<li>Fiind șase lovituri pe măsură, alternarea S D S D S D se potrivește perfect și basul cade mereu pe aceeași mână.</li>
+<li>Fiind șase lovituri pe măsură, alternarea S D S D S D se potrivește perfect: fiecare măsură începe mereu cu stânga, primul bas cade pe S, iar al doilea pe D.</li>
 <li>Dificultatea este tempoul. Pornește la 80–90 BPM și urcă treptat spre 120–130, fără să pierzi egalitatea trioletelor.</li>
 </ul>
 <p>Încearcă și progresia cu Re minor și, când ești sigur pe tine, cântă notele acordului peste țiitură, direct pe tablă.</p>`,

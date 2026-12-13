@@ -447,7 +447,7 @@
     {
       id: 'parti', title: 'Părțile mandolinei și cum o ții', level: 1, minutes: 6,
       html: `<p>Mandolina este un instrument mic cu <strong>opt corzi de metal grupate câte două</strong>. Fiecare pereche se numește <strong>cor</strong>: cele două corzi sunt acordate la aceeași notă și se ating și se ciupesc împreună, ca o singură coardă. De aici vine sunetul ei luminos, ușor „tremurat”.</p>
-<p>Există mandoline cu spatele bombat (napolitane) și cu spatele plat (tip A sau F). Toate au aceleași părți și același acordaj.</p>
+<p>Există mandoline cu spatele bombat (napolitane) și cu spatele plat sau sculptat (tip A sau F). Toate au aceleași părți și același acordaj.</p>
 <h3>Cum o ții</h3>
 <ul>
 <li>Stai pe un scaun fără brațe, cu spatele drept. Corpul mandolinei se sprijină pe coapsa dreaptă și de abdomen; o curea ajută mult, mai ales la modelele cu spate bombat, care alunecă.</li>
