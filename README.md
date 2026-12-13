@@ -1,6 +1,6 @@
 # CantaTot
 
-Aplicație web în limba română, într-un singur fișier HTML, care te învață să cânți la 58 de instrumente: lecții progresive, instrument virtual pe ecran, jocuri de antrenament și un plan de exersare personalizat (nivel, minute pe zi, scop).
+Aplicație web în limba română, într-un singur fișier HTML, care te învață să cânți la 90 de instrumente: lecții progresive, instrument virtual pe ecran, jocuri de antrenament și un plan de exersare personalizat (nivel, minute pe zi, scop).
 
 ## Folosire
 Deschide `index.html` într-un browser. Fără server, fără instalare, fără dependențe. Progresul se salvează local, în browser (`localStorage`). Fonturile se încarcă de la Google Fonts, iar fără rețea apar cele implicite.
