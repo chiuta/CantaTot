@@ -27,6 +27,7 @@
     document.title = t('CantaTot — învață să cânți la 90 de instrumente');
     const sf = document.getElementById('site-foot'); if (sf) sf.textContent = t('Apache-2.0 · 100% offline · fără telemetrie');
     const br = document.querySelector('.brand'); if (br) br.setAttribute('aria-label', t('Acasă'));
+    const sk = document.getElementById('skip-link'); if (sk) sk.textContent = t('Sari la conținut');
     const nv = document.getElementById('nav'); if (nv) nv.setAttribute('aria-label', t('Instrumente'));
     const ls = document.getElementById('lang-select'); if (ls) { ls.value = lang; ls.setAttribute('aria-label', t('Limba')); }
     const md = document.querySelector('meta[name="description"]');
@@ -35,6 +36,8 @@
   S.i18n = {
     LANGS, t, get lang() { return lang; },
     add(code, map) { packs[code] = map; if (code === lang) { dict = map; } },
+    // Merge extra keys into a pack (for small additions that do not warrant editing the big pack file).
+    extend(code, map) { packs[code] = Object.assign(packs[code] || {}, map); if (code === lang) { dict = packs[code]; } },
     has(code) { return code === 'ro' || !!packs[code]; },
     set(code, silent) {
       if (!LANGS.some((l) => l[0] === code)) code = 'en';
@@ -312,6 +315,7 @@
   S.onLeave = (fn) => { if (!leaveFns.includes(fn)) leaveFns.push(fn); };
   function runLeave() { while (leaveFns.length) { try { leaveFns.pop()(); } catch (e) { console.error(e); } } }
 
+  let tabSeq = 0;
   S.ui = {
     // Tabs. tabs: [{id, label, render(panelEl)}]. Remembers the last tab under storeKey.
     tabs(root, tabs, storeKey) {
@@ -321,11 +325,22 @@
         const tab = tabs.find((t) => t.id === id) || tabs[0];
         if (current === tab.id) return; current = tab.id;
         runLeave(); if (storeKey) S.store.set(storeKey, tab.id);
-        [...bar.children].forEach((b) => b.setAttribute('aria-selected', b.dataset.id === tab.id));
+        [...bar.children].forEach((b) => { const on = b.dataset.id === tab.id; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; });
+        panel.setAttribute('aria-labelledby', uid + '-' + tab.id);
         panel.replaceChildren();
         try { tab.render(panel); } catch (e) { console.error(e); panel.append(h('p.bad', t('Această secțiune nu s-a putut încărca:') + ' ' + e.message)); }
       };
-      tabs.forEach((t) => bar.append(h('button', { role: 'tab', type: 'button', 'data-id': t.id, onclick: () => show(t.id) }, t.label)));
+      const uid = 'tb' + (++tabSeq);
+      tabs.forEach((t) => bar.append(h('button', { role: 'tab', type: 'button', id: uid + '-' + t.id, 'data-id': t.id, onclick: () => show(t.id) }, t.label)));
+      // Keyboard: arrows / Home / End move between tabs (roving tabindex), as in the WAI-ARIA tabs pattern.
+      bar.addEventListener('keydown', (e) => {
+        const bs = [...bar.children], i = bs.indexOf(document.activeElement); if (i < 0 || e.altKey || e.ctrlKey || e.metaKey) return;
+        const rtl = document.documentElement.dir === 'rtl'; let j = -1;
+        if (e.key === 'ArrowRight') j = i + (rtl ? -1 : 1); else if (e.key === 'ArrowLeft') j = i + (rtl ? 1 : -1);
+        else if (e.key === 'Home') j = 0; else if (e.key === 'End') j = bs.length - 1;
+        if (j < 0 && e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+        e.preventDefault(); j = (j + bs.length) % bs.length; bs[j].focus(); show(bs[j].dataset.id);
+      });
       root.append(bar, panel);
       show((storeKey && S.store.get(storeKey)) || tabs[0].id);
       return { show };
@@ -461,8 +476,14 @@
       const r = box.getBoundingClientRect(), i = Math.min(5, Math.max(0, Math.floor(((e.clientY - r.top) / r.height) * 6)));
       if (i === lastIdx) return; lastIdx = i;
       try { A.pluck(notes[i], { gain: 0.55 }); } catch (err) {}
-      amp[i] = 9; if (!raf) raf = requestAnimationFrame(draw);
+      amp[i] = matchMedia('(prefers-reduced-motion: reduce)').matches ? 2 : 9; if (!raf) raf = requestAnimationFrame(draw);
     }
+    // Keyboard: focus the strings and press 1-6 .
+    box.tabIndex = 0;
+    box.addEventListener('keydown', (e) => {
+      const i = '123456'.indexOf(e.key); if (i < 0 || e.altKey || e.ctrlKey || e.metaKey) return;
+      e.preventDefault(); try { A.pluck(notes[i], { gain: 0.55 }); } catch (err) {} amp[i] = 9; if (!raf) raf = requestAnimationFrame(draw);
+    });
     box.addEventListener('pointerdown', (e) => { down = true; lastIdx = -1; hit(e); });
     box.addEventListener('pointermove', (e) => { if (down || (e.pointerType === 'mouse' && ctx)) hit(e); });
     window.addEventListener('pointerup', () => { down = false; });
@@ -471,13 +492,18 @@
     const ro = new ResizeObserver(() => { if (!raf) raf = requestAnimationFrame(draw); }); ro.observe(box);
     S.onLeave(() => ro.disconnect());
   }
+  let routed = false;
   function route() {
     runLeave();
     const id = (location.hash || '').replace(/^#/, '');
     const mod = registry[id];
     renderNav(mod ? id : null);
     if (mod) renderInstrument(mod); else renderHome();
+    document.title = mod ? t(mod.name) + ' · CantaTot' : t('CantaTot — învață să cânți la 90 de instrumente');
     window.scrollTo(0, 0);
+    // After a navigation (not the first paint) move keyboard / screen-reader focus to the new view.
+    if (routed) { const v = view(); if (v) { v.tabIndex = -1; try { v.focus({ preventScroll: true }); } catch (e) {} } }
+    routed = true;
   }
   S.start = function () {
     S.i18n.set(S.i18n.detect(), true);
@@ -487,6 +513,8 @@
       LANGS.forEach(([c, n]) => sel.append(h('option', { value: c, selected: c === S.i18n.lang, lang: c }, n)));
       bar.append(sel);
     }
+    const sk = document.getElementById('skip-link');
+    if (sk) sk.addEventListener('click', (e) => { e.preventDefault(); const v = view(); if (v) { v.tabIndex = -1; v.focus(); } });
     S.i18n.onchange = () => route();
     window.addEventListener('hashchange', route); route();
   };

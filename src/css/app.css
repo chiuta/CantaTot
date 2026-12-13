@@ -161,3 +161,9 @@ select, .input { max-width: 100%; }
 #langbar select { min-height: 34px; padding: 4px 8px; font-size: .9rem; max-width: 9.5rem; }
 [dir=rtl] .tabs, [dir=rtl] .lesson-foot { direction: rtl; }
 [dir=rtl] .prose { direction: ltr; text-align: left; }
+
+/* a11y: skip link, programmatic focus target without ring */
+.skip-link { position: absolute; left: 8px; top: -60px; z-index: 100; background: var(--brass); color: #14201d; padding: 10px 16px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.skip-link:focus { top: 8px; }
+#view:focus { outline: none; }
+@media (pointer: coarse) { .tabs button, .btn, #nav a { min-height: 44px; } }

@@ -1,0 +1,21 @@
+// Necesită playwright (dev, nu e dependență a aplicației): node tests/a11y.test.mjs
+import { createRequire } from 'node:module'; import path from 'node:path'; import assert from 'node:assert/strict';
+const { chromium } = createRequire(import.meta.url)('playwright');
+const url = 'file://' + path.resolve(path.dirname(new URL(import.meta.url).pathname), '../index.html');
+const b = await chromium.launch(); const p = await (await b.newContext({ locale: 'en-US' })).newPage(); const errs = [];
+p.on('pageerror', (e) => errs.push(String(e).slice(0, 160)));
+await p.goto(url + '#chitara'); await p.waitForSelector('.tabs button');
+assert.equal(await p.textContent('#skip-link'), 'Skip to content');
+assert.equal(await p.evaluate(() => document.title.endsWith('· CantaTot')), true);
+const tabs = await p.$$eval('.tabs button', (bs) => bs.map((x) => [x.getAttribute('aria-selected'), x.tabIndex]));
+assert.ok(tabs.length > 1); assert.deepEqual(tabs[0], ['true', 0]); assert.deepEqual(tabs[1], ['false', -1]);
+await p.focus('.tabs button[aria-selected=true]'); await p.keyboard.press('ArrowRight');
+assert.equal(await p.evaluate(() => document.activeElement.getAttribute('aria-selected')), 'true');
+assert.equal(await p.evaluate(() => document.activeElement.tabIndex), 0);
+await p.keyboard.press('Home'); assert.equal(await p.evaluate(() => document.activeElement === document.querySelector('.tabs button')), true);
+assert.equal(await p.evaluate(() => !!document.querySelector('.tab-panel').getAttribute('aria-labelledby')), true);
+await p.click('.brand'); assert.equal(await p.evaluate(() => document.activeElement.id), 'view');
+await p.focus('#skip-link'); await p.keyboard.press('Enter'); 
+assert.equal(await p.evaluate(() => document.querySelector('.hero-strings').tabIndex), 0);
+await p.selectOption('#lang-select', 'de'); assert.equal(await p.textContent('#skip-link'), 'Zum Inhalt springen');
+assert.deepEqual(errs, []); console.log('a11y ok'); await b.close();

@@ -23,6 +23,12 @@ Fișierul include kitul „trade-free” FFF (`vendor/fff-kit-1.8.2.html`): apas
 - `build-single.py` – reconstruiește `index.html` din `src/`, adaugă kitul, CSP, metadate și hash-ul: `python3 build-single.py`.
 - `MODULE_API.md` – contractul unui modul de instrument; `BRIEF_COMMON.md` – cerințele de conținut.
 
+## Accesibilitate și tastatură
+Legătură „Sari la conținut”, file cu navigare prin săgeți / Home / End (model WAI-ARIA), focusul trece la conținut după fiecare navigare, titlul paginii urmează instrumentul, corzile de pe prima pagină se cântă cu tastele 1–6, mișcare redusă respectată, ținte tactile de 44 px pe ecrane tactile. Textele noi se adaugă în `src/js/i18n-extra.js` (se îmbină peste pachetele de limbă; `School.i18n.extend`).
+
+## Teste
+`node tests/logic.test.mjs` (fără dependențe: muzică, plan, magazin, paritate i18n) și `node tests/a11y.test.mjs` (necesită playwright; verifică `index.html` construit). După modificări: `python3 build-single.py`.
+
 ## Limite
 Toate sunetele sunt sintetizate (Web Audio), nu înregistrări. Nu există microfon, deci aplicația nu poate evalua ce cânți. Unele conținuturi sunt simplificări didactice, marcate ca atare în aplicație. Nu înlocuiește un profesor.
 
