@@ -167,7 +167,7 @@ button.cajon-c.hand { height: 30px; }
     P('sais', 'Șaisprezecimi cu note fantomă', 'BtttStttBtBtSttt', { bpm: 72, desc: 'Mâinile alternează fără oprire D S D S. Doar basul și slap-ul se aud tare; restul sunt tip-uri abia atinse.' }),
     P('balada', 'Baladă (half-time)', 'B.t.t.t.S.t.t.B.', { bpm: 70, desc: 'Un singur slap pe măsură, pe timpul 3. Ritmul pare de două ori mai lent, deși tempoul e același.' }),
     P('funk', 'Groove sincopat', 'B.tBS.tt.BB.S.tB', { bpm: 84, desc: 'Basuri pe șaisprezecimi neaccentuate; slap-ul pe 2 și 4 ține ritmul la locul lui. Exersează întâi rar.' }),
-    P('tangos', 'Tangos flamenco (simplificat)', 't.B.S.t.B.B.S.t.', { bpm: 90, desc: 'Compas de 4 timpi în care timpul 1 e slab (aici doar un tip), iar greutatea cade pe 2, 3 și 4. O formă de bază; cajoneros folosesc multe variante.' }),
+    P('tangos', 'Tangos flamenco (simplificat)', 't.B.S.t.B.B.S.t.', { bpm: 90, desc: 'Compas de 4 timpi, simplificat: pe 1 doar un tip, basuri pe „1 și” și pe 3 (plus „3 și”), slap pe 2 și 4. O formă de bază; cajoneros folosesc multe variante.' }),
     P('rumba', 'Rumba flamenca (simplificat)', 'B.tS.tB.B.t.S.t.', { bpm: 96, desc: 'Prima jumătate grupează șaisprezecimile 3 + 3 + 2 (accente pe 1, pe „a”-ul lui 1 și pe „2 și”), ca mâna dreaptă a chitaristului de rumba. O formă de bază, nu singura.' }),
     P('sase', 'Ritm în 6/8', 'BttSttBtBStt', { spb: 3, bpm: 60, unit: 'BPM (pătrime cu punct)', desc: 'Două măsuri de 6/8, câte șase optimi fiecare, simțite în doi timpi mari: bas pe 1, slap pe 4. În a doua măsură apare un bas în plus pe 3.' }),
     P('buleria', 'Bulería – compasul de 12 (concept)', 'SttSttStStSt', { spb: 1, bpm: 170, block: 6, bar: 12, unit: 'numărători/min', labels: ['12', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11'],
@@ -633,7 +633,7 @@ button.cajon-c.hand { height: 30px; }
     { id: 'bas', title: 'Basul (B)', level: 1, minutes: 8, html: `
 <p><strong>Basul</strong> este sunetul grav al cajonului și ține locul tobei mari. Îl notăm cu <strong>B</strong>.</p>
 <ul>
-<li><strong>Unde:</strong> în partea de sus a tapei, pe mijloc, cam la 10–15 cm sub marginea de sus. Nu în centrul geometric al feței – acolo ar trebui să te apleci, iar sunetul nu e mai bun.</li>
+<li><strong>Unde:</strong> în partea de sus a tapei, pe mijloc, cam la 10–15 cm sub marginea de sus. Adică puțin deasupra centrului feței, unde mâna ajunge natural fără să te apleci.</li>
 <li><strong>Cu ce:</strong> cu toată palma și cu degetele apropiate, mâna plată.</li>
 <li><strong>Cum:</strong> mișcarea pornește din antebraț; mâna lovește și se retrage imediat, ca tapa să vibreze liber. Dacă rămâi pe lemn, basul iese scurt și mort.</li>
 </ul>
@@ -746,7 +746,7 @@ button.cajon-c.hand { height: 30px; }
     { id: 'flamenco', title: 'Flamenco în 4 timpi: tangos și rumba', level: 3, minutes: 12, html: `
 <p>Flamencoul este organizat în <em>palos</em> (stiluri), fiecare cu ciclul lui ritmic, numit <strong>compás</strong>. Două dintre ele sunt în patru timpi și sunt cele mai accesibile pentru început.</p>
 <h3>Tangos</h3>
-<p><em>Tangos flamencos</em> (fără legătură cu tangoul argentinian) au un compás de 4 timpi în care <strong>timpul 1 este slab sau tăcut</strong>, iar greutatea cade pe 2, 3 și 4. Palmele bat adesea „(pauză) – 2 – 3 – 4”. În tiparul de aici, pe 1 este doar un tip, basul intră pe „1 și” și pe 3, iar slap-ul pe 2 și 4.</p>
+<p><em>Tangos flamencos</em> (diferite de tangoul argentinian) au un compás de 4 timpi, într-un mers viu și săltat. Accentele diferă mult după cântăreț, dansator și chitarist. În tiparul de aici, pe 1 este doar un tip, basul intră pe „1 și” și pe 3, iar slap-ul pe 2 și 4.</p>
 <h3>Rumba flamenca</h3>
 <p>Rumba este veselă, dansantă și tot în 4/4. Farmecul ei vine din gruparea <strong>3 + 3 + 2</strong> a celor opt optimi ale măsurii (sau a șaisprezecimilor dintr-o jumătate de măsură), aceeași pe care o bate chitara de rumba. În tiparul nostru accentele cad pe 1, pe „a”-ul lui 1 și pe „2 și”, apoi a doua jumătate e mai simplă: bas pe 3, slap pe 4.</p>
 <div class="note">Ambele tipare sunt forme de bază, simplificate. Cajoneros de flamenco le variază continuu și urmăresc chitara, cântul și dansul. Scopul tău acum este să simți unde cad accentele și să le poți bate curat, în buclă.</div>
@@ -760,7 +760,7 @@ button.cajon-c.hand { height: 30px; }
 <ol>
 <li>Numără cu voce tare de la 12 la 11 și bate din palme doar pe accente.</li>
 <li>Cântă scheletul pe cajon, rar (120–140 numărători pe minut).</li>
-<li>Ascultă înregistrări de bulerías și încearcă să găsești accentul de pe 12 și pe cel de pe 10, după care urmează de obicei o scurtă respirație.</li>
+<li>Ascultă înregistrări de bulerías și încearcă să găsești accentele de pe 12, 3, 6, 8 și 10.</li>
 </ol>
 <div class="note">Bulería adevărată are multe variante de accentuare, contratimpi și semnale între muzicieni; se învață ascultând și cântând cu alții. Ia tiparul de mai jos drept o hartă, nu drept regulă.</div>`,
       demo: demoPat([byId('buleria')], { title: 'Scheletul compasului de 12' }) },
