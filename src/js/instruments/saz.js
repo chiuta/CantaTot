@@ -41,8 +41,8 @@
     ord.forEach((ci, j) => pl(ci, 0, t + j * 0.018, dir === 'U' ? g * 0.8 : g, 1.4));
   }
   const timers = [];
-  function later(fn, ms) { const id = setTimeout(fn, ms); timers.push(id); return id; }
-  S.onLeave(() => { timers.splice(0).forEach(clearTimeout); });
+  const clearAll = () => { timers.splice(0).forEach(clearTimeout); };
+  function later(fn, ms) { S.onLeave(clearAll); const id = setTimeout(fn, ms); timers.push(id); return id; }
 
   // Rulează o secvență [{c,f,b,d}|{s:'D'|'U'|'_',b}]; f = semitonuri (12 trepte egale).
   function playSeq(seq, bpm, onNote, onEnd) {
@@ -441,7 +441,7 @@
   /* ------------------------------------------------------------------ lecții */
   const lessons = [
     { id: 'instrument', title: 'Instrumentul și părțile lui', level: 1, minutes: 5,
-      html: '<p>Saz-ul (în Turcia, adesea <em>bağlama</em>) este un lăută cu gât lung, din familia coardelor ciupite. Se cântă cu o pană (<em>mızrap</em> sau <em>tezene</em>). Coardele sunt grupate în „coruri”, iar gâtul are perdele (frete) legate cu fir, care pot fi mutate.</p><p>Există saz-uri de mărimi diferite, de la cele mici la cele cu gât foarte lung; aici folosim modelul de mijloc cu acordaj bozuk.</p>', demo: demoParts },
+      html: '<p>Saz-ul (în Turcia, adesea <em>bağlama</em>) este o lăută cu gât lung, din familia coardelor ciupite. Se cântă cu o pană (<em>mızrap</em> sau <em>tezene</em>). Coardele sunt grupate în „coruri”, iar gâtul are perdele (frete) legate cu fir, care pot fi mutate.</p><p>Există saz-uri de mărimi diferite, de la cele mici la cele cu gât foarte lung; aici folosim modelul de mijloc cu acordaj bozuk.</p>', demo: demoParts },
     { id: 'postura', title: 'Postura și mızrap', level: 1, minutes: 7,
       html: '<p>Ține corpul instrumentului pe coapsă, gâtul ușor în sus, spatele drept. Mâna stângă susține gâtul fără să-l strângă. Mâna dreaptă ține pana între degetul mare și arătător, relaxat.</p><p>Exercițiu: mișcare jos–sus din încheietură pe cele trei coarde libere, pe tempo lent. Greutatea mâinii face treaba, nu forța.</p>', demo: demoStrum },
     { id: 'acordaj', title: 'Acordajul bozuk: La–Re–Sol', level: 1, minutes: 7,

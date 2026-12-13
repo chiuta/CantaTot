@@ -310,7 +310,6 @@
     { id: 'cascada', title: 'Cascadă de arpegii', level: 3, bpm: 84, note: 'Motiv original: arpegii urcătoare și coborâtoare pe două octave.',
       seq: [[0, .5], [1, .5], [2, .5], [3, .5], [4, .5], [5, .5], [6, .5], [7, .5], [8, 1], [7, .5], [6, .5], [5, .5], [4, .5], [3, .5], [2, .5], [1, .5], [0, 2]].map(([k, b]) => ({ k, b })) },
   ];
-  PIECES[3].seq.forEach((n) => { if (n.b === 0.5) n.b = 0.5; });
 
   /* ---------- widget: acordare după ureche (lecția despre punți) ---------- */
   function tuneDemo(host) {
