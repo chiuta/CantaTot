@@ -555,7 +555,7 @@
     { id: 'oda', title: 'Oda bucuriei (Beethoven, tema)', bpm: 84, note: 'Tot cântecul stă în poziția Do–Sol: degetul 1 pe Do, 5 pe Sol.',
       fingers: { C4: 1, D4: 2, E4: 3, F4: 4, G4: 5 },
       seq: 'E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2 E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:.5 C4:2' },
-    { id: 'maria', title: 'Mary Had a Little Lamb (tradițional)', bpm: 90, note: 'Trei note vecine, ideal pentru legato.',
+    { id: 'maria', title: 'Mary Had a Little Lamb (tradițional)', bpm: 90, note: 'Mai ales note vecine (Do–Re–Mi), cu un salt la Sol; ideal pentru legato.',
       seq: 'E4 D4 C4 D4 E4 E4 E4:2 D4 D4 D4:2 E4 G4 G4:2 E4 D4 C4 D4 E4 E4 E4 E4 D4 D4 E4 D4 C4:4' },
     { id: 'steluta', title: 'Twinkle, Twinkle (melodie tradițională franceză)', bpm: 84, note: 'Atenție la saltul de cvintă Do–Sol și la mutarea mâinii spre La.',
       seq: 'C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2 G4 G4 F4 F4 E4 E4 D4:2 G4 G4 F4 F4 E4 E4 D4:2 C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2' },
@@ -570,7 +570,7 @@
   }
 
   /* ---------- tab Game și acorduri ---------- */
-  function scaleSeq(toks) { const up = toks, down = toks.slice(0, -1).reverse(); return up.join(' ') + ' ' + down.join(' ') + ' ' + toks[0] + ':2'; }
+  function scaleSeq(toks) { const up = toks, down = toks.slice(0, -1).reverse(); return up.join(' ') + ' ' + down.slice(0, -1).join(' ') + ' ' + toks[0] + ':2'; }
   const SCALES = [
     { id: 'sc-do', title: 'Do major', toks: ['C4', 'D4', 'E4', 'F4', 'G4', 'A4', 'B4', 'C5'], fingers: { C4: 1, D4: 2, E4: 3, F4: 1, G4: 2, A4: 3, B4: 4, C5: 5 }, note: 'Fără alterații: doar clape albe. Cifrele sunt digitația de pian pentru mâna dreaptă, la urcare (adaptare, poți alege altă digitație comodă).' },
     { id: 'sc-sol', title: 'Sol major (un diez: Fa♯)', toks: ['G3', 'A3', 'B3', 'C4', 'D4', 'E4', 'F#4', 'G4'] },

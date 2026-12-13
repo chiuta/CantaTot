@@ -737,7 +737,7 @@
 <p><b>Numerotare:</b> de la stânga la dreapta, 1 și 2 în mâna stângă, 3 și 4 în mâna dreaptă. Baghetele 2 și 3 (din interior) cântă de obicei melodia.</p>
 <p><b>Prize:</b></p>
 <ul><li><b>Încrucișată tradițională</b> – cozile se încrucișează în palmă; simplă și robustă.</li>
-<li><b>Burton</b> – tot încrucișată, cu bagheta exterioară deasupra; foarte folosită la vibrafon.</li>
+<li><b>Burton</b> – variantă a prizei încrucișate; foarte folosită la vibrafon.</li>
 <li><b>Stevens</b> – cozile nu se ating; fiecare baghetă se mișcă independent; standard la marimba.</li></ul>
 <p><b>Tipuri de lovituri</b> (după Leigh Howard Stevens):</p>
 <ul><li><b>dublă verticală</b> – ambele baghete ale unei mâini lovesc deodată (acorduri);</li>

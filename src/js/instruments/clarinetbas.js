@@ -150,7 +150,7 @@
       h('div.row', { style: { justifyContent: 'space-between' } }, h('span.eyebrow', { style: { color: '#e0a443' } }, 'Clarinet bas în Si♭'), vibBtn),
       h('div.clarinetbas-body', diagBox, readout),
       h('div.scroll-x', row),
-      h('p.small.muted', 'Ține apăsat o clapă ca să cânți. Tastatură: A S D F G H J K L ; pentru notele din chalumeau și gât, Q W E R T Y pentru clarino. Notele din clarino au fundal mai deschis.'));
+      h('p.small.muted', 'Ține apăsat o clapă ca să cânți. Tastatură: A S D F G H J K L pentru notele din chalumeau și gât; ; Q W E R T pentru clarino. Notele din clarino au fundal mai deschis.'));
     el.append(stage, h('p.note', 'Notele sunt cele scrise în partitură; sunetul real e o nonă mare mai jos (de pildă, Do scris sună Si♭ mai grav). Aici ai doar notele cu digitații sigure; restul gamei (cu semitonuri) se învață cu profesorul și tabela producătorului.'));
   }
 

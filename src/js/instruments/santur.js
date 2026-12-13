@@ -295,7 +295,7 @@
     { id: 'oda', title: 'Prima melodie: Oda bucuriei', level: 1, minutes: 10,
       html: '<p>Melodia lui Beethoven (domeniu public) se cântă în Do major cu pași mici. Mai întâi o auzi, apoi o cânți încet, alternând mâinile. Folosește tabul „Piese” pentru modul ghidat.</p>', demo: (el) => demoSong(el, 'oda') },
     { id: 'sur', title: 'Motiv original în Șur', level: 3, minutes: 9,
-      html: '<p>Un motiv scurt, compus pentru această lecție (nu o melodie tradițională!), care folosește treapta a doua coborâtă (koron aproximativ). Urmărește cum trece tonica prin „Si♭” (treapta a șaptea coborâtă).</p>', demo: (el) => demoSong(el, 'orig') },
+      html: '<p>Un motiv scurt, compus pentru această lecție (nu o melodie tradițională!), care folosește treapta a doua coborâtă (koron aproximativ). Urmărește cum melodia coboară sub tonică, pe treapta a șaptea (de exemplu Do, când tonica este Re).</p>', demo: (el) => demoSong(el, 'orig') },
   ];
 
   /* ---------- tab Cântă ---------- */
