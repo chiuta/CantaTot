@@ -1,0 +1,152 @@
+/* Layout idea: a quiet method-book page (cool paper, ink) around one dark "stage" where the instrument lives. Brass is the only accent. */
+:root {
+  --paper: #eef1ee;
+  --surface: #fbfcfa;
+  --ink: #16211f;
+  --muted: #5b6a66;
+  --line: #cfd7d2;
+  --brass: #a9690a;
+  --brass-soft: #f3e3c4;
+  --spruce: #1f5d50;
+  --stage: #14201e;
+  --stage-ink: #e9efe9;
+  --stage-line: #33443f;
+  --good: #23794f;
+  --bad: #b3372c;
+  --font-display: "Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0f1716; --surface: #17211f; --ink: #e6ece7; --muted: #94a39e; --line: #2c3a36;
+    --brass: #e0a443; --brass-soft: #3a2e17; --spruce: #6fc3ac;
+    --stage: #0a100f; --stage-ink: #e9efe9; --stage-line: #2a3834; --good: #5fc391; --bad: #ef7d70;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0f1716; --surface: #17211f; --ink: #e6ece7; --muted: #94a39e; --line: #2c3a36;
+  --brass: #e0a443; --brass-soft: #3a2e17; --spruce: #6fc3ac;
+  --stage: #0a100f; --stage-ink: #e9efe9; --stage-line: #2a3834; --good: #5fc391; --bad: #ef7d70;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 16px/1.55 var(--font-body); -webkit-text-size-adjust: 100%; }
+h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.1; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2rem, 6vw, 3.6rem); font-weight: 800; }
+h2 { font-size: 1.6rem; font-weight: 800; }
+h3 { font-size: 1.15rem; font-weight: 600; }
+h4 { font-size: 1rem; font-weight: 600; }
+p { margin: 0; }
+a { color: var(--spruce); }
+img, svg, canvas { max-width: 100%; }
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; }
+button, input, select { font: inherit; color: inherit; }
+
+/* top bar */
+#topbar { display: flex; align-items: center; gap: 16px; padding: 10px 20px; border-bottom: 1px solid var(--line); background: var(--surface); position: sticky; top: 0; z-index: 20; }
+.brand { font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; color: var(--ink); text-decoration: none; display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+.brand-mark { width: 22px; height: 22px; border-radius: 50%; background: repeating-linear-gradient(0deg, var(--ink) 0 2px, transparent 2px 5px); border: 2px solid var(--ink); }
+#nav { display: flex; gap: 4px; overflow-x: auto; min-width: 0; scrollbar-width: none; }
+#nav a { padding: 6px 12px; border-radius: 999px; text-decoration: none; color: var(--muted); font-weight: 600; font-size: .92rem; white-space: nowrap; }
+#nav a:hover { color: var(--ink); background: var(--paper); }
+#nav a[aria-current="page"] { background: var(--ink); color: var(--surface); }
+#view { max-width: 1120px; margin: 0 auto; padding: 28px 20px 80px; display: flex; flex-direction: column; gap: 28px; }
+
+/* generic building blocks (use these in instrument modules) */
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.col { display: flex; flex-direction: column; gap: 12px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.muted { color: var(--muted); }
+.small { font-size: .88rem; }
+.eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--brass); }
+.btn { border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 8px 14px; border-radius: 8px; font-weight: 600; cursor: pointer; min-height: 40px; }
+.btn:hover { border-color: var(--ink); }
+.btn.primary { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.btn.primary:hover { background: var(--spruce); border-color: var(--spruce); }
+.btn[aria-pressed="true"], .btn.on { background: var(--brass-soft); border-color: var(--brass); }
+.btn:disabled { opacity: .5; cursor: default; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px; border-radius: 999px; background: var(--brass-soft); color: var(--ink); font-size: .8rem; font-weight: 600; }
+.field { display: flex; flex-direction: column; gap: 4px; font-size: .88rem; font-weight: 600; color: var(--muted); }
+.field input, .field select, select.input, input.input { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; min-height: 40px; color: var(--ink); }
+input[type="range"] { accent-color: var(--brass); }
+.note { border-left: 3px solid var(--brass); background: var(--brass-soft); padding: 10px 14px; border-radius: 0 8px 8px 0; }
+.good { color: var(--good); } .bad { color: var(--bad); }
+.num { font-variant-numeric: tabular-nums; }
+.scroll-x { overflow-x: auto; max-width: 100%; }
+.prose { max-width: 66ch; display: flex; flex-direction: column; gap: 12px; }
+.prose ul, .prose ol { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 6px; }
+.prose table { border-collapse: collapse; font-size: .92rem; }
+.prose th, .prose td { border-bottom: 1px solid var(--line); padding: 6px 12px 6px 0; text-align: left; }
+kbd { font: 600 .82rem var(--font-body); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; background: var(--surface); }
+
+/* the stage: dark panel that holds a playable instrument. Same in both themes. */
+.stage { background: var(--stage); color: var(--stage-ink); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.stage .muted { color: #9db0aa; }
+.stage .btn { background: transparent; color: var(--stage-ink); border-color: var(--stage-line); }
+.stage .btn:hover { border-color: var(--stage-ink); }
+.stage .btn.primary { background: #e0a443; border-color: #e0a443; color: #14201e; }
+.stage .btn[aria-pressed="true"], .stage .btn.on { background: #3a2e17; border-color: #e0a443; }
+.stage .field { color: #9db0aa; }
+.stage .field input, .stage .field select, .stage select.input { background: #1d2b28; border-color: var(--stage-line); color: var(--stage-ink); }
+
+/* instrument page */
+.inst-head { display: flex; flex-direction: column; gap: 8px; }
+.inst-head p { color: var(--muted); max-width: 60ch; }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+.tabs button { border: 0; background: none; padding: 10px 14px; font-weight: 700; color: var(--muted); cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--brass); }
+.tab-panel { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+
+/* lessons */
+.lessons { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 24px; align-items: start; }
+.lesson-list { display: flex; flex-direction: column; gap: 2px; list-style: none; margin: 0; padding: 0; counter-reset: l; }
+.lesson-list button { width: 100%; text-align: left; border: 0; background: none; padding: 9px 10px; border-radius: 8px; cursor: pointer; display: grid; grid-template-columns: 26px 1fr; gap: 8px; align-items: baseline; font-weight: 500; }
+.lesson-list button::before { counter-increment: l; content: counter(l); font: 600 .8rem var(--font-display); color: var(--muted); width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; }
+.lesson-list button.done::before { content: "✓"; background: var(--good); border-color: var(--good); color: var(--surface); }
+.lesson-list button[aria-current="true"] { background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); font-weight: 700; }
+.lesson-list button:hover { background: var(--surface); }
+.lesson-pane { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.lesson-meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.lesson-foot { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding-top: 14px; border-top: 1px solid var(--line); }
+.progress-bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.progress-bar > i { display: block; height: 100%; background: var(--good); }
+
+/* personal plan */
+.plan-steps { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 6px; }
+.plan-link { border: 0; background: none; padding: 4px 0; color: var(--spruce); font-weight: 600; cursor: pointer; text-align: left; text-decoration: underline; text-underline-offset: 3px; }
+.plan-card { border-left: 4px solid var(--brass); }
+.lesson-list .opt { font-style: normal; font-size: .75rem; color: var(--muted); font-weight: 500; }
+#nav { align-items: center; }
+#nav select { min-height: 34px; padding: 4px 8px; font-size: .9rem; flex: 0 0 auto; }
+
+/* metronome widget */
+.metro { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.metro-dots { display: flex; gap: 6px; }
+.metro-dots i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid currentColor; opacity: .45; }
+.metro-dots i.on { background: #e0a443; border-color: #e0a443; opacity: 1; }
+
+/* home */
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 28px; align-items: center; }
+.hero .col { gap: 16px; }
+.hero p { max-width: 46ch; font-size: 1.08rem; color: var(--muted); }
+.hero-strings { position: relative; height: 250px; touch-action: none; cursor: pointer; user-select: none; border-radius: 10px; }
+.hero-strings canvas { width: 100%; height: 100%; display: block; }
+.family { display: flex; flex-direction: column; gap: 12px; }
+.inst-card { text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
+.inst-card:hover { border-color: var(--ink); transform: translateY(-2px); }
+.inst-card.soon { opacity: .6; }
+
+@media (max-width: 800px) {
+  .hero, .lessons { grid-template-columns: minmax(0, 1fr); }
+  .lesson-list { flex-direction: row; overflow-x: auto; padding-bottom: 6px; }
+  .lesson-list li { flex: 0 0 auto; max-width: 230px; }
+  #topbar { padding: 8px 16px; }
+  #view { padding: 20px 16px 60px; }
+  .stage { padding: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
