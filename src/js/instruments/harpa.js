@@ -421,7 +421,7 @@
     },
     {
       label: '„Ah! vous dirai-je, maman” – melodie franceză (sec. XVIII)', bpm: 100,
-      note: 'Cunoscută la noi ca „Stea, steluță”. Degetul 4 pe Do, 2 pe Sol și 1 pe La se plasează împreună, ca într-un acord.',
+      note: 'Cunoscută și ca „Twinkle, Twinkle, Little Star”. Degetul 4 pe Do, 2 pe Sol și 1 pe La se plasează împreună, ca într-un acord.',
       steps: parse('C4:4 C4:4 G4:2 G4:2 A4:1 A4:1 G4:2:2 | F4:1 F4:1 E4:2 E4:2 D4:3 D4:3 C4:4:2 | G4:1 G4:1 F4:2 F4:2 E4:3 E4:3 D4:4:2 | G4:1 G4:1 F4:2 F4:2 E4:3 E4:3 D4:4:2 | C4:4 C4:4 G4:2 G4:2 A4:1 A4:1 G4:2:2 | F4:1 F4:1 E4:2 E4:2 D4:3 D4:3 C4:4:2'),
       bass: { every: 2, roots: ['C3', 'C3', 'F3', 'C3', 'F3', 'C3', 'G3', 'C3', 'C3', 'F3', 'C3', 'G3', 'C3', 'F3', 'C3', 'G3', 'C3', 'C3', 'F3', 'C3', 'F3', 'C3', 'G3', 'C3'] },
     },

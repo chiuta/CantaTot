@@ -307,7 +307,7 @@
       seq: [[2, 1], [3, 1], [4, 1], [3, 1], [2, 2], [1, 1], [2, 1], [3, 2], [4, 2], [5, 1], [4, 1], [3, 1], [2, 1], [1, 2], [0, 2]].map(([k, b]) => ({ k, b })).concat([{ k: 0, b: 2, gl: 5 }]) },
     { id: 'roua', title: 'Rouă și vânt', level: 2, bpm: 62, note: 'Motiv original: o notă apăsată (Re spre Mi) și un tremolo scurt.',
       seq: [{ k: 0, b: 1 }, { k: 1, b: 1 }, { k: 0, b: 2, c: 200 }, { k: 3, b: 1 }, { k: 2, b: 1 }, { k: 1, b: 2 }, { k: 3, b: 2, tr: 1 }, { k: 2, b: 1 }, { k: 1, b: 1 }, { k: 0, b: 4 }] },
-    { id: 'cascada', title: 'Cascadă de arpegii', level: 3, bpm: 84, note: 'Motiv original: arpegii urcătoare și coborâtoare pe două octave.',
+    { id: 'cascada', title: 'Cascadă de arpegii', level: 3, bpm: 84, note: 'Motiv original: o gamă pentatonică urcătoare și coborâtoare, pe aproape o octavă și jumătate.',
       seq: [[0, .5], [1, .5], [2, .5], [3, .5], [4, .5], [5, .5], [6, .5], [7, .5], [8, 1], [7, .5], [6, .5], [5, .5], [4, .5], [3, .5], [2, .5], [1, .5], [0, 2]].map(([k, b]) => ({ k, b })) },
   ];
 
@@ -422,7 +422,7 @@
 <p>În pentatonica majoră, treptele <b>1→2</b>, <b>2→3</b> și <b>5→6</b> sunt la un ton întreg (200 cenți) una de alta: bend-ul natural de la o treaptă la următoarea. Încearcă în exercițiul de mai jos să ajungi la țintă (±25 cenți).</p>`,
       demo(el) { css(); bendDemo(el); } },
     { id: 'arpegii', title: 'Arpegii și forme de acompaniament', level: 2, minutes: 9,
-      html: `<p>Mâna stângă a unui cântăreț poate ține linia melodică, iar mâna dreaptă poate cânta un arpegiu continuu. Un arpegiu simplu: <b>1-3-5-3</b> (adică Re, Fa♯, La, Fa♯ în acordajul standard) urcă și coboară peste două octave.</p>
+      html: `<p>Mâna stângă a unui cântăreț poate ține linia melodică, iar mâna dreaptă poate cânta un arpegiu continuu. Un arpegiu simplu: <b>1-3-5-3</b> (adică Re, Fa♯, La, Fa♯ în acordajul standard), pe care îl poți muta apoi pe treptele următoare și în octava de sus.</p>
 <p>Exersează două măsuri cu metronomul la 60 BPM, apoi adaugă octava de sus.</p>`,
       demo(el) { css(); el.append(S.ui.metronome({ bpm: 60, beats: 4 })); guide(el, [5, 7, 8, 7, 6, 8, 10, 8]); } },
     { id: 'prima', title: 'Prima piesă: „Lac liniștit”', level: 2, minutes: 10,

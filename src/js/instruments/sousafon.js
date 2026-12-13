@@ -399,7 +399,7 @@
   } };
 
   function trainer(el) {
-    el.append(h('p.muted', 'Două jocuri pe note din registrul sousafonului (Si1–Mi4 aproape). Scorurile se salvează pe acest dispozitiv.'));
+    el.append(h('p.muted', 'Două jocuri pe note din registrul sousafonului (La1–Mi♭4). Scorurile se salvează pe acest dispozitiv.'));
     const range = [];
     for (let m = 33; m <= 63; m++) range.push(m);
 

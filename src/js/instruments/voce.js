@@ -736,7 +736,7 @@
       m.bpm = st.bpm; m.start(); btn.textContent = 'Oprește'; btn.classList.remove('primary');
     } }, 'Pornește');
     const bpmEl = h('span.num', st.bpm + ' BPM');
-    const ref = h('button.btn', { type: 'button', 'aria-pressed': 'false' }, 'Ține tonica (Do)'); holdTone(() => KEYS[st.key].root, ref, ['Ține tonica', 'Oprește tonica']);
+    const ref = h('button.btn', { type: 'button', 'aria-pressed': 'false' }, 'Ține tonica'); holdTone(() => KEYS[st.key].root, ref, ['Ține tonica', 'Oprește tonica']);
     wrap.append(h('div.voce-ctl', field('Progresia', sel(Object.keys(PROGS).map((k) => [k, PROGS[k][0]]), st.prog, (v) => { st.prog = v; stop(); draw(); })), field('Tonalitatea', sel(Object.keys(KEYS).map((k) => [k, KEYS[k].n]), st.key, (v) => { st.key = v; stop(); draw(); })),
       h('label.field', 'Tempo', h('div.row', { style: { alignItems: 'center', gap: '8px' } }, h('input', { type: 'range', min: 50, max: 110, value: st.bpm, 'aria-label': 'Tempo', oninput: (e) => { st.bpm = +e.target.value; bpmEl.textContent = st.bpm + ' BPM'; if (m) m.bpm = st.bpm; } }), bpmEl))),
       cards, h('div.row', { style: { gap: '8px', alignItems: 'center', flexWrap: 'wrap' } }, btn, ref, h('label.small', { style: { display: 'flex', gap: '6px', alignItems: 'center' } }, h('input', { type: 'checkbox', checked: true, onchange: (e) => (bass.on = e.target.checked) }), 'Cu notă de bas')), info,
@@ -967,7 +967,7 @@
         P('Pornește progresia și ține tonica (Do) deasupra: observă cum se schimbă culoarea de la un acord la altul. Apoi alege câte o notă a acordului afișat și cânt-o lung.'),
       demo(el) { progression(el); } },
     { id: 'primul-cantec', title: 'Primul cântec: „Frate Ioane”', level: 2, minutes: 12,
-      html: P('„Frate Ioane” folosește doar note apropiate (Do–Sol), cu o structură simplă: patru fraze, fiecare repetată. E perfect pentru primul cântec.') +
+      html: P('„Frate Ioane” folosește doar note apropiate (în jur de Do–La), cu o structură simplă: patru fraze, fiecare repetată. E perfect pentru primul cântec.') +
         P('Pași: 1) ascultă ghidul vocal; 2) cântă cu el solfegiul (Do Re Mi Do); 3) adaugă versurile; 4) oprește ghidul și cântă tu, cu acompaniamentul; 5) încearcă canonul.'),
       demo(el) { songPlayer(el, 'frate'); } },
     { id: 'memorie', title: 'Memoria melodică și cântatul după ureche', level: 3, minutes: 10,

@@ -15,7 +15,7 @@
 
   /* Digitații verificate (note scrise). Clarino = aceeași digitație + clapa de registru (o duodecimă mai sus). */
   const BASE = {
-    55: 'T 1 2 3 4 5 6', 57: 'T 1 2 3 4 5', 59: 'T 1 2 3 4', 60: 'T 1 2 3', 62: 'T 1 2', 64: 'T 1', 65: 'T', 67: '', 69: 'A',
+    55: 'T 1 2 3 4 5 6', 57: 'T 1 2 3 4 5', 59: 'T 1 2 3 5', 60: 'T 1 2 3', 62: 'T 1 2', 64: 'T 1', 65: 'T', 67: '', 69: 'A',
   };
   const NOTES = [55, 57, 59, 60, 62, 64, 65, 67, 69, 74, 76, 79, 81, 83, 84];
   const fingerOf = (m) => (m >= 72 ? (BASE[m - 19] || '') + ' R' : BASE[m]).split(' ').filter(Boolean);
@@ -292,7 +292,7 @@
     html: '<p>Prima notă se face mai întâi doar cu <b>muștiucul și gâtul</b>, apoi cu instrumentul întreg. Cea mai ușoară notă e <b>Sol scris</b> (Sol4), fără niciun deget apăsat; pentru clarinetul bas, Sol4 scris sună Fa3.</p><ol><li>Pune ambușura, trage aer adânc.</li><li>Pronunță în gând „tu”, cu limba atingând vârful trestiei.</li><li>Ține nota 4 timpi, fără să strângi mușchii feței.</li></ol><p>Dacă sunetul „țipă” sau se aud ciripituri, ai prea multă presiune cu buza sau muștiucul e prea înăuntru.</p>',
     demo: tonesDemo([[67, 'Sol4 scris (Fa3)'], [60, 'Do4 scris (Si♭2)']]) });
   L.push({ id: 'chalumeau', title: 'Registrul chalumeau: Sol–Do', level: 1, minutes: 10,
-    html: '<p>Notele grave ale clarinetului se numesc <b>chalumeau</b> (după vechiul instrument cu același nume): grave, pline, calde. Se obțin acoperind orificiile treptat, de jos în sus: de la Sol3 (toate orificiile acoperite) până la Do4.</p><table><tr><th>Scris</th><th>Digitație</th></tr><tr><td>Sol3</td><td>T + 1 2 3 + 1 2 3 (dreapta)</td></tr><tr><td>La3</td><td>T + 1 2 3 + 1 2 (dreapta)</td></tr><tr><td>Si3</td><td>T + 1 2 3 + 1 (dreapta)</td></tr><tr><td>Do4</td><td>T + 1 2 3 (stânga)</td></tr></table><p>Pe măsură ce ridici degetele, sunetul urcă. Păstrează aerul constant, nu sufla mai tare la note mai grave.</p>',
+    html: '<p>Notele grave ale clarinetului se numesc <b>chalumeau</b> (după vechiul instrument cu același nume): grave, pline, calde. Se obțin acoperind orificiile treptat, de jos în sus: de la Sol3 (toate orificiile acoperite) până la Do4.</p><table><tr><th>Scris</th><th>Digitație</th></tr><tr><td>Sol3</td><td>T + 1 2 3 + 1 2 3 (dreapta)</td></tr><tr><td>La3</td><td>T + 1 2 3 + 1 2 (dreapta)</td></tr><tr><td>Si3</td><td>T + 1 2 3 + 2 (dreapta, doar mijlociul)</td></tr><tr><td>Do4</td><td>T + 1 2 3 (stânga)</td></tr></table><p>Pe măsură ce ridici degetele, sunetul urcă. Păstrează aerul constant, nu sufla mai tare la note mai grave.</p>',
     demo: tonesDemo([[55], [57], [59], [60]]) });
   L.push({ id: 'gama', title: 'Gama Do major în chalumeau', level: 2, minutes: 10,
     html: '<p>Continuăm: Do4, Re4, Mi4, Fa4 se obțin ridicând pe rând degetele de la mâna stângă (T 1 2 3 → T 1 2 → T 1 → T), apoi Sol4 este fără niciun deget. Cântă gama încet, cu note egale, apoi coboară.</p><ul><li>Atac moale cu „tu”, apoi legato.</li><li>Degetele merg pe orificii fără să bată tare.</li><li>Respiri după frază, nu în mijlocul gamei.</li></ul><p class="note">Sună o nonă mare mai jos: Do scris sună Si♭.</p>',

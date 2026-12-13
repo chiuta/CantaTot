@@ -158,7 +158,7 @@
   function demoBend(el) {
     let v = null;
     const sl = h('input', { type: 'range', min: 0, max: 200, value: 0, 'aria-label': 'ridicarea coardei în cenți' });
-    const out = h('div.pipa-big', 'La (A) · 0 cenți');
+    const out = h('div.pipa-big', 'Mi (E) · 0 cenți');
     const start = () => { if (v) v.stop(); v = bendVoice(STR[2].m); sl.value = 0; out.textContent = 'Mi (E) · 0 cenți'; };
     sl.addEventListener('input', () => { if (!v) start(); v.set(+sl.value); out.textContent = 'Mi (E) · +' + sl.value + ' cenți' + (+sl.value >= 190 ? ' = Fa♯ (F♯)' : ''); });
     S.onLeave(() => { if (v) v.stop(); });
@@ -207,7 +207,7 @@
     };
     const g1 = () => { const s = rnd([0, 1, 2, 3]); const cands = []; for (let f = 0; f < 11; f++) { const pc = (STR[s].m + f) % 12; const i = NAT.indexOf(pc); if (i >= 0) cands.push({ f, i }); } const c = rnd(cands); return { m: STR[s].m + c.f, id: NAMES[c.i], label: NAMES[c.i] }; };
     const g2 = () => { const s = rnd([0, 1, 2, 3]); return { m: STR[s].m, id: s, label: (s + 1) + '. ' + STR[s].nm }; };
-    el.appendChild(h('div.grid', mk('Ce notă aud?', 'note', g1, NAMES.map((x) => ({ id: x, label: x })), 'Ascultă o notă (octava nu contează) și alege-i numele. Ține minte: primele notări sunt La, Re, Mi.'),
+    el.appendChild(h('div.grid', mk('Ce notă aud?', 'note', g1, NAMES.map((x) => ({ id: x, label: x })), 'Ascultă o notă (octava nu contează) și alege-i numele. Ține minte coardele libere: La, Re, Mi, La.'),
       mk('Care coardă liberă?', 'coarda', g2, STR.map((s, i) => ({ id: i, label: (i + 1) + '. ' + s.nm })), 'Ascultă o coardă liberă și spune care e.')));
   }
 
@@ -233,7 +233,7 @@
     L('cum', 'Cum arată pipa', 1, 5, '<div class="prose"><p>Pipa este o lăută chinezească cu <b>patru coarde</b>, cu corp în formă de para și gât scurt cu <b>lunete</b> înalte pe care apeși coarda. Se ține aproape vertical, sprijinită pe picior, cu fața spre ascultător.</p><p>Mâna dreaptă ciupește, mâna stângă apasă coardele între lunete.</p></div>', demoStrings),
     L('acord', 'Acordajul La–Re–Mi–La', 1, 6, '<div class="prose"><p>Standardul: coarda 1 La2, coarda 2 Re3, coarda 3 Mi3, coarda 4 La3. Ascultă-le pe rând, apoi cântă-le de la grav la acut.</p><p>Verifică mereu acordajul cu un acordor înainte de a exersa.</p></div>', demoTune),
     L('ciupire', 'Ciupirea coardelor libere', 1, 8, '<div class="prose"><p>Ciupirea se face cu degetele mâinii drepte (de obicei cu unghii false sau plectre). Ciupește pe rând coardele libere, apoi piesa „Motiv 1”.</p><p class="note">Mișcarea exactă a degetelor (în ce sens ciupește fiecare deget) se învață cu un profesor.</p></div>', demoPiece),
-    L('pozitii', 'Pozițiile mâinii stângi', 1, 10, '<div class="prose"><p>Mâna stângă apasă coarda lângă lunetă. În tabloul de mai jos, fiecare poziție ridică nota cu un semiton (simplificare — pe pipa reală lunetele nu sunt egal distanțate). Încearcă ciupit, rulare și bend.</p></div>', demoFrets),
+    L('pozitii', 'Pozițiile mâinii stângi', 1, 10, '<div class="prose"><p>Mâna stângă apasă coarda lângă lunetă. În tabloul de mai jos, fiecare poziție ridică nota cu un semiton (simplificare — pe pipa reală pozițiile exacte ale lunetelor diferă de cele din această grilă). Încearcă ciupit, rulare și bend.</p></div>', demoFrets),
     L('penta', 'Gama pentatonică La minor', 2, 10, '<div class="prose"><p>Cinci note: La, Do, Re, Mi, Sol. Muzica tradițională chineză folosește mult scări pentatonice. Pe fiecare coardă notele pentatonice sunt marcate cu verde.</p></div>', demoPent),
     L('lun', 'Rularea (lun)', 2, 10, '<div class="prose"><p>Rularea repetă rapid aceeași notă ca un tremolo. Începe lent, cu mișcări egale, și crește treptat viteza. Calitatea contează mai mult decât viteza.</p></div>', demoLun),
     L('bend', 'Bend: ridicarea coardei', 2, 8, '<div class="prose"><p>Împingând coarda lateral peste lunetă, ridici nota. Aici ți-o arătăm ca glisare continuă: de la Mi către Fa♯.</p></div>', demoBend),
