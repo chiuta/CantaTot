@@ -86,7 +86,7 @@
   }
 
   /* ================= diagramă ================= */
-  const KEYPOS = { T: [16, 54, 9], L1: [44, 28, 9], L2: [66, 28, 9], L3: [88, 28, 9], G: [108, 17, 6], R1: [136, 28, 9], R2: [158, 28, 9], R3: [180, 28, 9], E: [204, 42, 7] };
+  const KEYPOS = { T: [32, 54, 9], L1: [44, 28, 9], L2: [66, 28, 9], L3: [88, 28, 9], G: [108, 17, 6], R1: [136, 28, 9], R2: [158, 28, 9], R3: [180, 28, 9], E: [204, 42, 7] };
   const SVGNS = 'http://www.w3.org/2000/svg';
   function keysOf(code) {
     const [l, r] = code.split('|'), s = new Set();
@@ -102,7 +102,7 @@
     const add = (tag, attrs, text) => { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text) e.textContent = text; svg.append(e); return e; };
     add('rect', { class: 'tube', x: 4, y: 19, width: 216, height: 18, rx: 9 });
     for (const k in KEYPOS) { const p = KEYPOS[k]; add('circle', { class: 'k' + (on.has(k) ? ' on' : ''), cx: p[0], cy: p[1], r: p[2] }); }
-    add('text', { x: 16, y: 72 }, 'deget mare');
+    add('text', { x: 32, y: 72 }, 'deget mare');
     add('text', { x: 76, y: 70 }, 'mâna stângă');
     add('text', { x: 170, y: 70 }, 'mâna dreaptă');
     add('text', { x: 108, y: 9 }, 'Sol♯');

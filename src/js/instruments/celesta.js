@@ -89,7 +89,7 @@
   /* ---------- claviatură ---------- */
   const CKEYS = { KeyA: 'C4', KeyW: 'C#4', KeyS: 'D4', KeyE: 'D#4', KeyD: 'E4', KeyF: 'F4', KeyT: 'F#4', KeyG: 'G4', KeyY: 'G#4', KeyH: 'A4', KeyU: 'A#4', KeyJ: 'B4', KeyK: 'C5', KeyO: 'C#5', KeyL: 'D5', KeyP: 'D#5', Semicolon: 'E5' };
   function keyboard(o) {
-    css();
+    css(); S.onLeave(silence);
     const from = W(o.from), to = W(o.to), kw = o.w || 44, bw = Math.round(kw * 0.62);
     const keys = new Map(), kb = h('div.celesta-kb', { role: 'group', 'aria-label': 'Claviatura celestei, de la ' + full(from) + ' la ' + full(to) });
     let nw = 0;
