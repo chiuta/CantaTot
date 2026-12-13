@@ -228,7 +228,7 @@
   const rootIdx = (d) => { let r = 7 + KEYS[keyIdx].ton + d; while (r >= 14) r -= 7; return r; };
   function chordName(r) {
     const a = midiOf(r), b = midiOf(r + 2), c = midiOf(r + 4), i1 = b - a, i2 = c - b;
-    const suf = i1 === 4 && i2 === 3 ? '' : i1 === 3 && i2 === 4 ? 'm' : i1 === 3 && i2 === 3 ? ' dim' : i1 === 4 && i2 === 4 ? ' aug' : '?';
+    const suf = i1 === 4 && i2 === 3 ? '' : i1 === 3 && i2 === 4 ? ' min' : i1 === 3 && i2 === 3 ? ' dim' : i1 === 4 && i2 === 4 ? ' aug' : '?';
     return M.ro(a) + suf;
   }
   const PATTERNS = [
