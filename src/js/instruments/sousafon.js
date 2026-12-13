@@ -151,8 +151,7 @@
       if (it.m == null) { out += `<rect class="sousafon-n" data-i="${i}" x="${cx - 7}" y="${top + 1.5 * sp}" width="14" height="5" fill="currentColor"/>`; ref[i] = i; x += dx * Math.max(1, Math.min(2, it.d)); return; }
       const d = dia(it.m), y = ys(it.m), up = d <= 22, hollow = it.d >= 2;
       let g = `<g class="sousafon-n" data-i="${i}">`;
-      for (let l = 24 - 0; l <= 40 && 26 + 2 * ((l - 24) / 2) <= 100; l += 2) { /* sus */ if (26 + (l - 24) < 28) continue; break; }
-      for (let l = 28; l <= d; l += 2) g += `<line x1="${cx - 11}" x2="${cx + 11}" y1="${ys(l * 0 + 0) * 0 + top + (26 - l) * sp / 2}" y2="${top + (26 - l) * sp / 2}" stroke="currentColor"/>`;
+      for (let l = 28; l <= d; l += 2) g += `<line x1="${cx - 11}" x2="${cx + 11}" y1="${top + (26 - l) * sp / 2}" y2="${top + (26 - l) * sp / 2}" stroke="currentColor"/>`;
       for (let l = 16; l >= d; l -= 2) g += `<line x1="${cx - 11}" x2="${cx + 11}" y1="${top + (26 - l) * sp / 2}" y2="${top + (26 - l) * sp / 2}" stroke="currentColor"/>`;
       if (FLAT[it.m % 12]) g += `<text x="${cx - 21}" y="${y + 5}" font-size="17" fill="currentColor">♭</text>`;
       g += `<ellipse cx="${cx}" cy="${y}" rx="6.6" ry="4.9" transform="rotate(-18 ${cx} ${y})" fill="${hollow ? 'none' : 'currentColor'}" stroke="currentColor" stroke-width="1.6"/>`;
@@ -347,7 +346,7 @@
   /* ---------- lecții ---------- */
   const L = [];
   L.push({ id: 'instrument', title: 'Instrumentul și cum îl porți', level: 1, minutes: 6,
-    html: `<p>Sousafonul este o tubă făcută pentru a fi purtată în marș: tubul se înfășoară în jurul corpului, se sprijină pe umărul stâng, iar pâlnia uriașă privește în față, deasupra capului. Numele vine de la compozitorul de marșuri John Philip Sousa, a cărui formație a popularizat modelul.</p>
+    html: `<p>Sousafonul este o tubă făcută pentru a fi purtată în marș: tubul se înfășoară în jurul corpului, se sprijină pe umărul stâng, iar pâlnia uriașă privește în față, deasupra capului. Numele vine de la compozitorul de marșuri John Philip Sousa, căruia i se atribuie ideea instrumentului.</p>
 <p>Există sousafoane în <b>Si♭ (BB♭)</b> și în <b>Mi♭ (E♭)</b>. În acest modul folosim <b>sousafonul în Mi♭</b>: seria lui deschisă pornește de la Mi♭ (nota fundamentală, foarte gravă), iar tonalitățile de marș frecvente (Mi♭, La♭, Si♭) sunt comode. Sousafonul în Si♭ este cu o cvartă mai jos și mai mare, dar digitațiile (ce valve apeși) sunt aceleași, doar numele notelor se schimbă. Partidele se scriu de obicei în <b>cheia Fa, la sunet real</b>, deci ce vezi pe portativ este ce auzi; excepții există (cu profesorul).</p>
 <p>Instrumentul are de obicei <b>3 valve (pistoane)</b>, apăsate cu degetele arătător, mijlociu și inelar ale mâinii drepte. Mâna stângă ajută la susținerea instrumentului. Pâlnia mare, gura de suflat largă și lungimea tubului cer mult aer și multă răbdare.</p>
 <ul><li>Spate drept, umeri relaxați; greutatea instrumentului stă pe umăr, nu în brațe.</li><li>Gura de suflat la înălțimea gurii tale; nu te apleci după ea, o aduci tu la nivel (reglajul se face cu profesorul).</li><li>Încheieturile mâinii drepte relaxate, degetele curbate pe capacele valvelor.</li></ul>`,
@@ -369,7 +368,7 @@
 <p class="small muted">Notă: pe instrumente reale, combinațiile cu valva 3 (1+3, 2+3, 1+2+3) ies puțin prea sus; cu timpul înveți să le corectezi din buze sau cu tubul de acordaj, ceea ce se învață cu profesorul.</p>`, demo: pistonDemo });
   L.push({ id: 'gama', title: 'Gama Mi♭ major', level: 1, minutes: 10,
     html: `<p>Gama Mi♭ major are trei bemoli (Si♭, Mi♭, La♭): Mi♭ – Fa – Sol – La♭ – Si♭ – Do – Re – Mi♭. Este prietena sousafonului: prima notă este armonica 2, deschisă.</p>
-<p>Digitații (valve): Mi♭2 = 0 · Fa2 = 1+2+3? <i>nu</i> – verifică în tabel, pentru că Fa2 se poate cânta pe armonica 3 (Si♭2) cu 1+3 (5 semitonuri). Folosește butoanele de mai jos: fiecare arată nota și valvele recomandate.</p>
+<p>Fiecare notă a gamei se obține din armonica potrivită, coborâtă cu valve: de exemplu Fa2 este Si♭2 (armonica 3) coborât cu 5 semitonuri, deci valvele 1+3. Butoanele de mai jos arată fiecare notă și valvele ei; apasă-le ca să le auzi.</p>
 <p>Cântă-o încet, un sunet lung pe fiecare notă, fără să te oprești să respiri între note în același tact.</p>`,
     demo(el) { const ms = SCALE_UP.map((s) => M.midi(s)); noteRow(ms, el, true); el.append(h('div.card', staff(ms.map((m) => ({ m, d: 1 })), { dx: 44, labels: true, aria: 'Gama Mi♭ major' }).el)); el.append(pieceCard(PIECES[0])); } });
   L.push({ id: 'articulatie', title: 'Articulația: note scurte, clare, de marș', level: 2, minutes: 8,
@@ -407,14 +406,11 @@
     // joc 1: nota -> valvele
     const s1 = { ok: 0, n: 0, streak: 0 }, g1 = h('div.stage'), fb1 = h('div.sousafon-fb'), sc1 = h('div.sousafon-score');
     const vv = [false, false, false]; let tgt = 0, done = false;
-    const ps1 = [0, 1, 2].map((i) => piston(i, { onChange: (on) => { if (!done) vv[i] = on; } }));
-    // pistoane „lipicioase” în joc: apăsarea comută
-    ps1.forEach((p, i) => { p.addEventListener('click', () => {}); });
     const tog1 = [0, 1, 2].map((i) => h('button.btn', { type: 'button', 'aria-pressed': 'false', style: { minHeight: '48px', minWidth: '64px' }, onclick: (e) => { if (done) return; vv[i] = !vv[i]; e.currentTarget.setAttribute('aria-pressed', vv[i]); e.currentTarget.classList.toggle('on', vv[i]); } }, 'Valva ' + (i + 1)));
     const stf1 = h('div'), q1 = h('div.sousafon-big');
     const draw1 = () => { sc1.replaceChildren(h('span', 'Corecte: ' + s1.ok + ' / ' + s1.n), h('span', 'Serie: ' + s1.streak), h('span', 'Record serie: ' + store('rec1', 0))); };
     const next1 = () => {
-      done = false; vv.fill(false); tog1.forEach((b) => { b.setAttribute('aria-pressed', 'false'); b.classList.remove('on'); });
+      done = false; chk1.textContent = 'Verifică'; vv.fill(false); tog1.forEach((b) => { b.setAttribute('aria-pressed', 'false'); b.classList.remove('on'); });
       let m; do { m = range[rnd(range.length)]; } while (m === tgt); tgt = m;
       q1.textContent = ro(m); stf1.replaceChildren(staff([{ m, d: 1 }], { dx: 52, aria: 'Nota ' + full(m) }).el);
       fb1.className = 'sousafon-fb'; fb1.textContent = 'Ce valve apeși pentru ' + full(m) + '?'; draw1();
@@ -426,8 +422,6 @@
       else { s1.streak = 0; fb1.className = 'sousafon-fb bad'; fb1.textContent = 'Nu. ' + full(tgt) + ' se cântă cu valvele ' + fl(f.v) + ' pe armonica ' + PARTIAL[f.h] + '.'; }
       A.ctx(); voice(tgt, { dur: 0.8 }); chk1.textContent = 'Următoarea'; draw1();
     } }, 'Verifică');
-    const origNext = next1; const nx = () => { chk1.textContent = 'Verifică'; origNext(); };
-    chk1.addEventListener('click', () => { if (chk1.textContent === 'Următoarea' && !done) nx(); });
     g1.append(h('div.row', { style: { justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' } }, q1, h('span.chip', 'Nota → valvele')), stf1, h('div.row', { style: { gap: '8px', flexWrap: 'wrap', justifyContent: 'center' } }, tog1), h('div.row', { style: { justifyContent: 'center' } }, chk1), fb1, sc1);
     el.append(h('h3', 'Joc 1 – Ce valve apeși?'), g1);
     next1();

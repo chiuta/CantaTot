@@ -32,7 +32,7 @@
     const ex = DEG.find((n) => n.f === f);
     if (ex) return { m: ex.m + (hi ? 12 : 0), exact: true, n: ex };
     const k = f.indexOf('o');
-    return { m: FIRSTOPEN[k < 0 ? 6 : k] + (hi ? 12 : 0) - (k < 0 ? 0 : 0), exact: false };
+    return { m: FIRSTOPEN[k < 0 ? 6 : k] + (hi ? 12 : 0), exact: false };
   }
 
   /* ================= sunet ================= */
@@ -325,7 +325,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
         const n = pick(NOTES.slice(0, 7)); q = n;
         const box = h('div.dizi-ladder');
         DEG.forEach((o) => { const b = h('button.btn', { type: 'button', onclick: () => answer(b, o.m === n.m, box, n) }, o.d); b.dataset.m = o.m; box.append(b); });
-        body.append(h('div.stage', h('p', 'Ascultă nota (octava de jos) și alege cifra.'), h('div.row', h('button.btn.primary', { type: 'button', onclick: () => blip(n.m, 1) }, 'Redă nota'), h('button.btn', { type: 'button', onclick: () => blip(5 && 67, 1) }, 'Referință: 5'))), box);
+        body.append(h('div.stage', h('p', 'Ascultă nota (octava de jos) și alege cifra.'), h('div.row', h('button.btn.primary', { type: 'button', onclick: () => blip(n.m, 1) }, 'Redă nota'), h('button.btn', { type: 'button', onclick: () => blip(67, 1) }, 'Referință: 5'))), box);
         setTimeout(() => { try { blip(n.m, 1); } catch (e) {} }, 0);
       }
     }
@@ -412,8 +412,8 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
     { id: 'gama', title: 'Gama de bază: 5 6 7 1 2 3 4', level: 1, minutes: 10,
       html: '<p>Deschide găurile pe rând, de la capăt spre gură: 5 = xxxxxx, 6 = xxxxxo, 7 = xxxxoo, 1 = xxxooo, 2 = xxoooo, 3 = xooooo, 4 = oooooo (x = acoperită). Este o gamă majoră (Do) începută de la a cincea treaptă. Ridică un deget la fiecare notă, fără să schimbi suflul.</p><p>Exercițiu: urcă și coboară de 5 ori, apoi cântă fiecare notă 4 timpi. Nota 4 (toate deschise) iese adesea puțin ridicată sau instabilă: asta este normal, cere profesorului ajustarea suflului.</p>',
       demo(el) {
-        css(); const d = ladderDemo(el, NOTES.slice(0, 7)); let p = null;
-        el.append(h('div.row', { style: { marginTop: '8px' } }, h('button.btn.primary', { type: 'button', onclick: () => { stopAll(); const ids = [0, 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1, 0]; const evs = ids.map((i) => ({ m: DEG[i].m, d: 1 })); p = seqPlay(evs, 80, { mode: 'tongue', onStep: (i) => { const n = DEG[ids[i]]; d.go && 0; document.activeElement; } }); } }, 'Ascultă gama (80 bpm)'), h('button.btn', { type: 'button', onclick: stopAll }, 'Oprește')));
+        css(); ladderDemo(el, NOTES.slice(0, 7)); let p = null;
+        el.append(h('div.row', { style: { marginTop: '8px' } }, h('button.btn.primary', { type: 'button', onclick: () => { stopAll(); const ids = [0, 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1, 0]; const evs = ids.map((i) => ({ m: DEG[i].m, d: 1 })); p = seqPlay(evs, 80, { mode: 'tongue' }); } }, 'Ascultă gama (80 bpm)'), h('button.btn', { type: 'button', onclick: stopAll }, 'Oprește')));
       } },
     { id: 'piesa', title: 'Prima piesă: Au clair de la lune', level: 1, minutes: 10,
       html: '<p>Cântec popular francez, din domeniul public. Folosește doar 1, 2 și 3 din octava de jos: 1 1 1 2 3 – 2 – | 1 3 2 2 1. Începe lent, cu „tu” la fiecare notă, apoi încearcă legato.</p>',
