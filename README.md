@@ -13,3 +13,6 @@ Deschide `index.html` într-un browser. Fără server, fără instalare, fără 
 
 ## Limite
 Toate sunetele sunt sintetizate (Web Audio), nu înregistrări. Nu există microfon, deci aplicația nu poate evalua ce cânți. Unele conținuturi sunt simplificări didactice, marcate ca atare în aplicație. Nu înlocuiește un profesor.
+
+## Licență
+Apache License 2.0 – vezi fișierul [LICENSE](LICENSE).
