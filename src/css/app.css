@@ -160,3 +160,4 @@ select, .input { max-width: 100%; }
 #langbar { margin-inline-start: auto; flex: 0 0 auto; }
 #langbar select { min-height: 34px; padding: 4px 8px; font-size: .9rem; max-width: 9.5rem; }
 [dir=rtl] .tabs, [dir=rtl] .lesson-foot { direction: rtl; }
+[dir=rtl] .prose { direction: ltr; text-align: left; }

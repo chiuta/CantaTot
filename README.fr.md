@@ -1,11 +1,15 @@
 # CantaTot
 
+<!-- langs -->
+**[Română](README.md)** · [English](README.en.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [中文](README.zh.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [اردو](README.ur.md) · [Bahasa Indonesia](README.id.md) · [Türkçe](README.tr.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Nederlands](README.nl.md) · [Ελληνικά](README.el.md) · [Čeština](README.cs.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [فارسی](README.fa.md)
+<!-- /langs -->
+
 Application web en roumain, dans un seul fichier HTML, qui t'apprend à jouer de 90 instruments : leçons progressives, instrument virtuel à l'écran, jeux d'entraînement et plan d'entraînement personnalisé (niveau, minutes par jour, objectif).
 
 ## Utilisation
 Ouvre `index.html` dans un navigateur. Sans serveur, sans installation, sans dépendances. La progression est enregistrée localement dans le navigateur (`localStorage`). Fonctionne 100 % hors ligne : aucune requête externe, aucune télémétrie, les polices sont celles du système.
 
-![CantaTot](screenshot.png)
+![CantaTot](screenshot-fr.png)
 
 ## Sans pistage (kit FFF)
 Le fichier inclut le kit « trade-free » FFF (`vendor/fff-kit-1.8.2.html`) : clique sur la ligne « Version » du pied de page pour ouvrir la boîte de dialogue de transparence (requêtes externes : 0, permissions, taille, SHA-256). La politique CSP est générée à la compilation avec un hachage pour chaque script en ligne, et le SHA-256 de `fff-info` peut être vérifié par rapport au fichier.
@@ -15,7 +19,7 @@ Le fichier inclut le kit « trade-free » FFF (`vendor/fff-kit-1.8.2.html`) : cl
 - `src/` – les sources : `css/app.css`, `js/core.js` (audio, routage, plan personnalisé) et un module par instrument dans `js/instruments/`.
 - `vendor/` – le kit FFF et le modèle du service worker, inclus à la compilation.
 - `manifest.webmanifest`, `sw.js`, `icon-*.png` – PWA (installable, fonctionne hors ligne après la première visite ; les icônes se régénèrent avec `node tools/make-icons.js`).
-- `screenshot.png` – l'image d'aperçu (Open Graph / Twitter), 1280×800.
+- `screenshot-fr.png` – l'image d'aperçu (Open Graph / Twitter), 1280×800.
 - `build-single.py` – reconstruit `index.html` à partir de `src/`, ajoute le kit, la CSP, les métadonnées et le hachage : `python3 build-single.py`.
 - `MODULE_API.md` – le contrat d'un module d'instrument ; `BRIEF_COMMON.md` – les exigences de contenu.
 

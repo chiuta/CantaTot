@@ -107,7 +107,8 @@ html = re.sub(r'<meta name="claude:search" content="[^"]*">', '<meta name="claud
 
 # fff-info: după kit, înainte de aplicație
 info = {
-    'schema': 1, 'slug': SLUG, 'name': TITLE, 'version': VERSION, 'updated': UPDATED, 'description': DESC,
+    'schema': 1, 'slug': SLUG, 'name': 'CantaTot — learn to play 90 instruments', 'version': VERSION, 'updated': UPDATED,
+    'description': 'Interactive music school: step-by-step lessons, virtual instruments you play in the page and a personal practice plan for 90 instruments. A single HTML file that works offline.',
     'egress': [], 'permissions': ['clipboard', 'serviceWorker', 'localStorage', 'Web Crypto', 'BroadcastChannel'],
     'storageKeys': ['scoala.'], 'sizeBytes': 0, 'sha256': '',
     'csp': {'present': True, 'directives': {}, 'scriptInline': 'hash', 'connect': "'self' data: blob:"},

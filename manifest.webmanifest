@@ -6,7 +6,7 @@
   "scope": "./",
   "display": "standalone",
   "lang": "ro",
-  "description": "Școală de muzică interactivă, în română: lecții pas cu pas, instrumente virtuale pe care le cânți în pagină și un plan de exersare personalizat, pentru 90 de instrumente. Un singur fișier HTML, funcționează offline.",
+  "description": "Școală de muzică interactivă: lecții pas cu pas, instrumente virtuale pe care le cânți în pagină și un plan de exersare personalizat, pentru 90 de instrumente. Un singur fișier HTML, funcționează offline.",
   "background_color": "#14201d",
   "theme_color": "#14201d",
   "categories": [

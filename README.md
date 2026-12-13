@@ -1,5 +1,9 @@
 # CantaTot
 
+<!-- langs -->
+**Română** · [English](README.en.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [中文](README.zh.md) · [हिन्दी](README.hi.md) · [العربية](README.ar.md) · [বাংলা](README.bn.md) · [Русский](README.ru.md) · [日本語](README.ja.md) · [اردو](README.ur.md) · [Bahasa Indonesia](README.id.md) · [Türkçe](README.tr.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Nederlands](README.nl.md) · [Ελληνικά](README.el.md) · [Čeština](README.cs.md) · [Svenska](README.sv.md) · [ไทย](README.th.md) · [فارسی](README.fa.md)
+<!-- /langs -->
+
 Aplicație web în limba română, într-un singur fișier HTML, care te învață să cânți la 90 de instrumente: lecții progresive, instrument virtual pe ecran, jocuri de antrenament și un plan de exersare personalizat (nivel, minute pe zi, scop).
 
 ## Folosire
