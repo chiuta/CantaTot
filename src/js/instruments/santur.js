@@ -320,7 +320,7 @@
     const best = () => S.store.get('santur.best', { ear: 0, rhy: 0 });
     function draw() {
       wrap.replaceChildren();
-      const b = board({ keys: false });
+      const b = board({ keys: false, names: false });
       let target = -1, score = 0, tries = 0, lock = false;
       const out = h('p.num', 'Apasă „Notă nouă” și găsește cursul auzit.');
       const sc = h('span.num', 'Scor: 0 / 0 · record ' + best().ear);

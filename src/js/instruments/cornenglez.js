@@ -140,9 +140,7 @@
       const pc = w % 12, b = holdBtn(w, [h('span', ro(w)), h('small', intl(w))], { opts: { get gain() { return gain; } }, onDown: show });
       b.className = 'btn cornenglez-key' + (ISSHARP[pc] ? ' sharp' : ''); btns[w] = b; grid.append(b);
     }
-    // gain dinamic: reconstruiește opts la fiecare apăsare
     const vol = h('input', { type: 'range', min: 8, max: 35, value: 20, 'aria-label': 'Intensitate', class: 'cornenglez-vol', oninput: (e) => { gain = e.target.value / 100; } });
-    Object.keys(btns).forEach((w) => { /* gain citit la apăsare prin getter */ });
     const down = new Map();
     const kd = (e) => {
       if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|SELECT|TEXTAREA)$/.test((e.target || {}).tagName || '')) return;
@@ -152,9 +150,10 @@
     const ku = (e) => { const n = down.get(e.key); if (!n) return; n.stop(); down.delete(e.key); Object.values(btns).forEach((b) => b.classList.remove('on')); };
     document.addEventListener('keydown', kd); document.addEventListener('keyup', ku);
     S.onLeave(() => { document.removeEventListener('keydown', kd); document.removeEventListener('keyup', ku); stopAll(); });
+    const lb = h('span.num', '0');
     const octRow = h('div.row', h('span.muted.small', 'Octava tastaturii:'),
-      h('button.btn', { type: 'button', onclick: () => { shift = Math.max(-12, shift - 12); lb.textContent = shift / 12; } }, '−'), lb_(), h('button.btn', { type: 'button', onclick: () => { shift = Math.min(12, shift + 12); lb.textContent = shift / 12; } }, '+'));
-    let lb; function lb_() { lb = h('span.num', '0'); return lb; }
+      h('button.btn', { type: 'button', 'aria-label': 'Octavă mai jos', onclick: () => { shift = Math.max(-12, shift - 12); lb.textContent = shift / 12; } }, '−'), lb,
+      h('button.btn', { type: 'button', 'aria-label': 'Octavă mai sus', onclick: () => { shift = Math.min(12, shift + 12); lb.textContent = shift / 12; } }, '+'));
     el.append(h('div.stage',
       h('div.row', { style: { justifyContent: 'space-between' } }, h('h3', 'Corn englez virtual'), toggles()),
       h('div.cornenglez-play', h('div.cornenglez-read', st.el, big, sub, real,
@@ -263,14 +262,14 @@
   const PIECES = [
     { id: 'oda', t: 'Oda bucuriei (Beethoven), tema', bpm: 84, s: 'Tema din finalul Simfoniei a IX-a, domeniu public. Scrisă în Do major pentru corn englez; sună în Fa major.',
       n: 'E4 1,E4 1,F4 1,G4 1,G4 1,F4 1,E4 1,D4 1,C4 1,C4 1,D4 1,E4 1,E4 1.5,D4 .5,D4 2,E4 1,E4 1,F4 1,G4 1,G4 1,F4 1,E4 1,D4 1,C4 1,C4 1,D4 1,E4 1,D4 1.5,C4 .5,C4 2' },
-    { id: 'ah', t: 'Ah! vous dirai-je, maman', bpm: 92, s: 'Melodie populară franceză veche (domeniu public); la noi se știe ca „Steluță”-tip cântec de leagăn. Notă cu notă, simplă.',
+    { id: 'ah', t: 'Ah! vous dirai-je, maman', bpm: 92, s: 'Melodie populară franceză veche (domeniu public); este aceeași melodie ca în „Twinkle, twinkle, little star”. Simplă, notă cu notă.',
       n: 'C4 1,C4 1,G4 1,G4 1,A4 1,A4 1,G4 2,F4 1,F4 1,E4 1,E4 1,D4 1,D4 1,C4 2,G4 1,G4 1,F4 1,F4 1,E4 1,E4 1,D4 2,G4 1,G4 1,F4 1,F4 1,E4 1,E4 1,D4 2,C4 1,C4 1,G4 1,G4 1,A4 1,A4 1,G4 2,F4 1,F4 1,E4 1,E4 1,D4 1,D4 1,C4 2' },
-    { id: 'seara', t: 'Cântec de seară (motiv original)', bpm: 60, s: 'Motiv ORIGINAL scris pentru această școală, lent și cantabil, în la minor; exersează legato și frazarea pe o singură respirație pe măsură.',
+    { id: 'seara', t: 'Cântec de seară (motiv original)', bpm: 60, s: 'Motiv ORIGINAL scris pentru această școală, lent și cantabil, în la minor; exersează legato și frazarea, cu respirație între fraze.',
       n: 'A4 2,C5 1,B4 1,A4 2,G4 1,E4 1,F4 1,E4 1,D4 2,E4 4,A4 2,C5 1,D5 1,E5 2,D5 1,C5 1,B4 1,A4 1,G4 2,A4 4' },
   ];
   const parse = (s) => s.split(',').map((x) => { const [n, b] = x.trim().split(' '); return [n, +b]; });
   function renderPieces(el) {
-    el.append(h('p.muted', 'Trei melodii. Prima respirație o iei la semnul de virgulă al frazei: nu cânta pe sufletul rămas.'));
+    el.append(h('p.muted', 'Trei melodii, notate cu notele scrise. Respiră între fraze, nu în mijlocul lor.'));
     PIECES.forEach((p) => el.append(h('div.card', h('div.eyebrow', 'Melodie'), h('h3', p.t), h('p.muted.small', p.s), piecePlayer(parse(p.n), { bpm: p.bpm }))));
   }
 
@@ -328,10 +327,8 @@
     const sel = h('select.input', { 'aria-label': 'Nota scrisă', onchange: () => upd() }, (() => { const o = []; for (let w = LOW; w <= M.midi('G5'); w++) if (NAT.includes(w % 12)) o.push(h('option', { value: w, selected: w === 67 }, lab(w) + ' (' + intl(w) + ')')); return o; })());
     const upd = () => { const w = +sel.value; st.set(w); out.textContent = 'Scris ' + lab(w) + '  →  sună ' + lab(w - SHIFT) + ' (' + intl(w - SHIFT) + ')'; };
     el.append(h('div.stage', h('div.cornenglez-wrap', st.el, h('div.col', h('label.field', 'Nota scrisă', sel), out,
-      h('div.row', holdBtn(0, 'x'))))));
-    // înlocuiește butonul fals cu butoane dinamice
-    const row = el.querySelector('.stage .col .row'); row.innerHTML = '';
-    row.append(h('button.btn', { type: 'button', onclick: () => playOnce(+sel.value, { written: true }) }, 'Ca scris'), h('button.btn.primary', { type: 'button', onclick: () => playOnce(+sel.value, { written: false }) }, 'Corn englez (sună real)'));
+      h('div.row', h('button.btn', { type: 'button', onclick: () => playOnce(+sel.value, { written: true }) }, 'Ca scris'),
+        h('button.btn.primary', { type: 'button', onclick: () => playOnce(+sel.value, { written: false }) }, 'Corn englez (sună real)'))))));
     upd();
   }
   function demoArt(el) {

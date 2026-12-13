@@ -113,6 +113,7 @@
 .lauta-tabc div { position: relative; font-variant-numeric: tabular-nums; font-weight: 700; }
 .lauta-tabc div::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--muted); opacity: .6; z-index: 0; }
 .lauta-tabc div span { position: relative; z-index: 1; background: var(--surface); padding: 0 3px; }
+.lauta-tabl .lauta-r { height: 18px; }
 .lauta-tabc .lauta-r { height: 18px; line-height: 18px; font-size: .62rem; color: var(--muted); font-weight: 400; }
 .lauta-tabc .lauta-r::before { display: none; }
 .lauta-tabc.cur { background: var(--brass-soft); }
@@ -254,7 +255,7 @@
     { id: 'dreapta', title: 'Mâna dreaptă: degetul mare și alternarea', level: 1, minutes: 8,
       html: '<p>Coardele se ciupesc cu degetele mâinii drepte, fără pană. În mare: <b>degetul mare</b> cântă de obicei cursurile grave, iar <b>arătătorul și mijlociul</b> cântă cursurile acute, alternând (p = mare, i = arătător, m = mijlociu).</p><p>Ciupește cu vârful degetului, cu mișcare mică, și lasă mâna să stea liniștită deasupra coardelor. Există mai multe școli de poziție a mâinii (de pildă unde se sprijină degetul mic sau cum stă degetul mare față de celelalte); alege împreună cu un profesor, iar aici reține principiul: mișcări mici, relaxate, alternare i–m.</p><p>Exercițiul de mai jos folosește degetele p–i–m–i pe cursurile 3, 2 și 1; încearcă să cânți și tu odată cu el, apoi singur.</p>',
       demo(el) {
-        const notes = [], pat = [[4, 0, 'p'], [2, 0, 'i'], [1, 0, 'm'], [2, 0, 'i']];
+        const notes = [], pat = [[2, 0, "p"], [1, 0, "i"], [0, 0, "m"], [1, 0, "i"]];
         let t = 0;
         for (let r = 0; r < 4; r++) pat.forEach(([i, f]) => { notes.push({ i, f, midi: OPEN[i] + f, t, d: 1 }); t += 1; });
         const lab = h('div.lauta-mono', 'Degete:  ' + [...Array(4)].map(() => 'p i m i').join('  '));
