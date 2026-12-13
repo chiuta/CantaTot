@@ -21,7 +21,7 @@
 .darbuka-zone.z-K { right: 3%; top: 28%; width: 20%; height: 44%; border-radius: 8px 40px 40px 8px; }
 .darbuka-log { display: flex; flex-wrap: wrap; gap: 4px; min-height: 36px; }
 .darbuka-log span { min-width: 34px; height: 34px; padding: 0 4px; border-radius: 6px; display: grid; place-items: center; font: 800 .85rem var(--font-body); color: #14201e; }
-.k-D { background: #e0a443; } .k-T { background: #8fc7b8; } .k-K { background: #ef8d6b; } .k-R { background: #c9b6e8; }
+.k-D, .darbuka-cell.k-D { background: #e0a443; } .k-T, .darbuka-cell.k-T { background: #8fc7b8; } .k-K, .darbuka-cell.k-K { background: #ef8d6b; } .k-R, .darbuka-cell.k-R { background: #c9b6e8; }
 .darbuka-grid { display: grid; gap: 3px; align-items: center; }
 .darbuka-cnt { text-align: center; font: 600 .72rem var(--font-body); color: #7f948d; }
 .darbuka-cnt.beat { color: #e9efe9; font-weight: 800; }

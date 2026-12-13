@@ -9,7 +9,7 @@
 
   /* ---------- model ---------- */
   const SW = [
-    { n: 'Sa', off: 0, w: 'Sa — tonica, „acasă”' }, { n: 'Re', off: 2, w: 'Re (Re bemol în raga Bhairav etc.; aici Re natural)' },
+    { n: 'Sa', off: 0, w: 'Sa — tonica, „acasă”' }, { n: 'Re', off: 2, w: 'Re' },
     { n: 'Ga', off: 4, w: 'Ga' }, { n: 'Ma', off: 5, w: 'Ma' }, { n: 'Pa', off: 7, w: 'Pa — cvinta, a doua notă fixă' },
     { n: 'Dha', off: 9, w: 'Dha' }, { n: 'Ni', off: 11, w: 'Ni' },
   ];
@@ -114,7 +114,7 @@
     window.addEventListener('keydown', kb); window.addEventListener('keyup', kbu);
     onLeave(() => { window.removeEventListener('keydown', kb); window.removeEventListener('keyup', kbu); if (dr) { dr.stop(); dr = null; } end(); });
     el.append(h('div.stage',
-      h('div.row', saSelect(() => { refresh(); if (dr) { dr.stop(); dr = h && drone(saMidi()); } }), octBtn, dBtn),
+      h('div.row', saSelect(() => { refresh(); if (dr) { dr.stop(); dr = drone(saMidi()); } }), octBtn, dBtn),
       readout,
       h('div.scroll-x', h('div.bansuri-flute', h('span.muted.small', { style: { marginRight: '8px' } }, 'gură'), tube)),
       keyRow,
@@ -188,12 +188,12 @@
       demo(el) { el.append(player(seqOf('0:2 1:2 2:2 3:2 4:2 5:2 6:2 7:4 6:2 5:2 4:2 3:2 2:2 1:2 0:4'), 60)); } },
     { id: 'octava', title: 'Octava de sus (Tar Saptak)', level: 2, minutes: 9,
       html: '<p>La bansuri, aceeași digitație poate da o octavă mai sus dacă <b>sufli mai tare și mai îngust</b>, cu buzele ușor mai strânse și jetul de aer puțin mai spre margine. În notație, octava de sus se scrie de obicei cu un punct deasupra notei; aici o marcăm <b>Sa·</b> (octavă de sus).</p><p>Mai întâi exersează <b>Sa → Sa·</b> pe aceeași digitație, apoi urcă scara până la Sa·. Atenție: octava de sus cere mai mult aer, iar intonația se verifică cu drone-ul.</p>',
-      demo(el) { el.append(player(seqOf('0:2 7:2 0:2 7:2 7 8 9 10 11 12 13 14:3'.replace(' 14:3', ' 7:3')), 60)); flute(el); } },
+      demo(el) { el.append(player(seqOf('0:2 7:2 0:2 7:2 0 1 2 3 4 5 6 7:3'), 60)); flute(el); } },
     { id: 'drone', title: 'Drone Sa–Pa și intonația', level: 2, minutes: 8,
       html: '<p>În muzica indiană melodia se cântă peste un <b>drone</b> continuu (tanpura): de obicei <b>Pa – Sa – Sa – Sa</b> (cvinta, apoi tonica). Drone-ul îți arată dacă nota ta e „în bătaia” lui: când ești corect, sunetul se contopește, iar când ești fals apar bătăi neplăcute.</p><p>Pornește drone-ul de mai jos, cântă Sa și apoi Pa lângă el și ascultă cum se potrivesc. Aici drone-ul este sintetizat; un tanpura real sună mai bogat.</p>',
       demo(el) { flute(el); } },
     { id: 'ritm', title: 'Ritm și prima melodie', level: 2, minutes: 10,
-      html: '<p>Prima piesă: <b>Oda bucuriei</b> (Beethoven, domeniu public), cu notele ei în sargam: <i>Ga Ga Ma Pa | Pa Ma Ga Re | Sa Sa Re Ga | Ga· Re Re</i>. Cântă încet și numără 1-2-3-4. Melodia e și un exercițiu de legato: aerul curge fără oprire între note.</p><p>Poți încerca și <b>Twinkle</b> (melodie tradițională, domeniu public): Sa Sa Pa Pa Dha Dha Pa, Ma Ma Ga Ga Re Re Sa.</p>',
+      html: '<p>Prima piesă: <b>Oda bucuriei</b> (Beethoven, domeniu public), cu notele ei în sargam: <i>Ga Ga Ma Pa | Pa Ma Ga Re | Sa Sa Re Ga | Ga(lung) Re Re</i>. Cântă încet și numără 1-2-3-4. Melodia e și un exercițiu de legato: aerul curge fără oprire între note.</p><p>Poți încerca și <b>Twinkle</b> (melodie tradițională, domeniu public): Sa Sa Pa Pa Dha Dha Pa, Ma Ma Ga Ga Re Re Sa.</p>',
       demo(el) { el.append(h('h3', 'Oda bucuriei'), player(seqOf(ODA), 80), h('h3', 'Twinkle'), player(seqOf(MELO_SRG), 90), S.ui.metronome({ bpm: 80, beats: 4 })); } },
     { id: 'bhoopali', title: 'Primul raga: Bhoopali', level: 2, minutes: 12,
       html: '<p>Un <b>raga</b> este o schemă melodică, mai mult decât o scară: are note permise, note-cheie și reguli de mișcare. <b>Bhoopali</b> este un raga pentatonic: <b>Sa Re Ga Pa Dha</b> (fără Ma și fără Ni), echivalent cu pentatonica majoră Do Re Mi Sol La. Se asociază de obicei cu seara.</p><p>Urcare: Sa Re Ga Pa Dha Sa·. Coborâre: Sa· Dha Pa Ga Re Sa. În interpretarea reală contează și frazele și ornamentele caracteristice; de aceea, mai jos ai o <b>frază originală de exercițiu</b>, nu o compoziție tradițională.</p>',
