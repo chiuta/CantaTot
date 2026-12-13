@@ -8,8 +8,51 @@
   const PLANNED = { chitara: 'Chitară', pian: 'Pian', tobe: 'Tobe', vioara: 'Vioară', ukulele: 'Ukulele', bas: 'Chitară bas', flaut: 'Flaut dulce', trompeta: 'Trompetă', saxofon: 'Saxofon', nai: 'Nai', fagot: 'Fagot', cimpoi: 'Cimpoi', caval: 'Caval', sitar: 'Sitar', oud: 'Oud', bouzouki: 'Bouzouki', balalaika: 'Balalaică', koto: 'Koto', voce: 'Voce', timpane: 'Timpane', conga: 'Conga', tabla: 'Tabla', steelpan: 'Steelpan', didgeridoo: 'Didgeridoo', theremin: 'Theremin', harmonium: 'Harmonium', flautpan: "Flaut de pan", oboidamore: "Oboi d'amore", kora: "Kora", erhu: "Erhu", shamisen: "Shamisen", cornet: "Cornet", eufoniu: "Eufoniu", vibrafon: "Vibrafon", saz: "Saz (bağlama)", santur: "Santur", guzheng: "Guzheng", pipa: "Pipa", charango: "Charango", dulcimer: "Dulcimer", lauta: "Lăută", harpaceltica: "Harpă celtică", titera: "Țiteră", clavecin: "Clavecin", celesta: "Celestă", melodica: "Melodică", sintetizator: "Sintetizator", tinwhistle: "Tin whistle", piccolo: "Piccolo", cornenglez: "Corn englez", shakuhachi: "Shakuhachi", dizi: "Dizi", duduk: "Duduk", bansuri: "Bansuri", flicorn: "Flicorn", clarinetbas: "Clarinet bas", sousafon: "Sousafon", marimba: "Marimba", glockenspiel: "Glockenspiel", handpan: "Handpan", bongo: "Bongo", darbuka: "Darbuka", bodhran: "Bodhrán", taiko: "Taiko", boluri: "Boluri tibetane", tamburina: "Tamburină", electrica: 'Chitară electrică', mandolina: 'Mandolină', banjo: 'Banjo', cobza: 'Cobză', viola: 'Violă', violoncel: 'Violoncel', contrabas: 'Contrabas', harpa: 'Harpă', tambal: 'Țambal', acordeon: 'Acordeon', orga: 'Orgă', traversier: 'Flaut traversier', clarinet: 'Clarinet', oboi: 'Oboi', trombon: 'Trombon', corn: 'Corn', tuba: 'Tubă', muzicuta: 'Muzicuță', fluier: 'Fluier', ocarina: 'Ocarină', xilofon: 'Xilofon', kalimba: 'Kalimba', cajon: 'Cajon', djembe: 'Djembe' };
   const registry = {};
 
+  /* ---------- i18n ---------- */
+  // Source language: Romanian. A pack maps the exact Romanian string -> translation; missing keys fall back to Romanian.
+  // Every text child and aria-label/title/placeholder/alt passed through h() is translated automatically.
+  const LANGS = [['ro', 'Română'], ['en', 'English'], ['fr', 'Français'], ['it', 'Italiano'], ['es', 'Español'], ['pt', 'Português'], ['de', 'Deutsch'], ['hu', 'Magyar'],
+    ['zh', '中文'], ['hi', 'हिन्दी'], ['ar', 'العربية'], ['bn', 'বাংলা'], ['ru', 'Русский'], ['ja', '日本語'], ['ur', 'اردو'], ['id', 'Bahasa Indonesia'], ['tr', 'Türkçe'],
+    ['ko', '한국어'], ['vi', 'Tiếng Việt'], ['pl', 'Polski'], ['uk', 'Українська'], ['nl', 'Nederlands'], ['el', 'Ελληνικά'], ['cs', 'Čeština'], ['sv', 'Svenska'], ['th', 'ไทย'], ['fa', 'فارسی']];
+  const RTL = ['ar', 'ur', 'fa'], packs = {};
+  let lang = 'ro', dict = null, rec = null;
+  const t = (str, vars) => {
+    if (rec && typeof str === 'string') rec.add(str);
+    let r = (dict && typeof str === 'string' && dict[str]) || str;
+    if (vars) r = String(r).replace(/\{(\w+)\}/g, (m, k) => (k in vars ? vars[k] : m));
+    return r;
+  };
+  function applyLang() {
+    document.documentElement.lang = lang; document.documentElement.dir = RTL.includes(lang) ? 'rtl' : 'ltr';
+    document.title = t('CantaTot — învață să cânți la 90 de instrumente');
+    const sf = document.getElementById('site-foot'); if (sf) sf.textContent = t('Apache-2.0 · 100% offline · fără telemetrie');
+    const br = document.querySelector('.brand'); if (br) br.setAttribute('aria-label', t('Acasă'));
+    const nv = document.getElementById('nav'); if (nv) nv.setAttribute('aria-label', t('Instrumente'));
+    const ls = document.getElementById('lang-select'); if (ls) { ls.value = lang; ls.setAttribute('aria-label', t('Limba')); }
+    const md = document.querySelector('meta[name="description"]');
+    if (md) { md.dataset.ro = md.dataset.ro || md.content; md.content = t(md.dataset.ro); }
+  }
+  S.i18n = {
+    LANGS, t, get lang() { return lang; },
+    add(code, map) { packs[code] = map; if (code === lang) { dict = map; } },
+    has(code) { return code === 'ro' || !!packs[code]; },
+    set(code, silent) {
+      if (!LANGS.some((l) => l[0] === code)) code = 'en';
+      lang = code; dict = code === 'ro' ? null : packs[code] || null; applyLang();
+      try { localStorage.setItem('scoala.lang', JSON.stringify(code)); } catch (e) {}
+      if (!silent && S.i18n.onchange) S.i18n.onchange();
+    },
+    record(set) { rec = set; },
+    detect() {
+      let c = null; try { c = JSON.parse(localStorage.getItem('scoala.lang')); } catch (e) {}
+      if (!c) { const n = (navigator.languages || [navigator.language || 'en']).map((x) => String(x).toLowerCase().split('-')[0]); c = n.find((x) => LANGS.some((l) => l[0] === x)) || 'en'; }
+      return c;
+    },
+  };
+
   /* ---------- DOM helper ---------- */
   // h('div.card.big', {onclick: fn, style: {...}, html: '<b>x</b>'}, child, 'text', [more])
+  const TR_ATTR = { 'aria-label': 1, title: 1, placeholder: 1, alt: 1, label: 1 };
   function h(spec, attrs, ...kids) {
     const parts = spec.split('.');
     const el = document.createElement(parts[0] || 'div');
@@ -22,9 +65,9 @@
       else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
       else if (k.startsWith('on') && typeof v === 'function') el.addEventListener(k.slice(2), v);
       else if (k in el && k !== 'list' && typeof v !== 'string') el[k] = v;
-      else el.setAttribute(k, v === true ? '' : v);
+      else el.setAttribute(k, v === true ? '' : (TR_ATTR[k] && typeof v === 'string' ? t(v) : v));
     }
-    const add = (c) => { if (c == null || c === false) return; if (Array.isArray(c)) c.forEach(add); else el.append(c.nodeType ? c : document.createTextNode(String(c))); };
+    const add = (c) => { if (c == null || c === false) return; if (Array.isArray(c)) c.forEach(add); else el.append(c.nodeType ? c : document.createTextNode(typeof c === 'string' ? t(c) : String(c))); };
     kids.forEach(add);
     return el;
   }
@@ -83,13 +126,13 @@
   function sessionCard(inst, compact) {
     const mod = registry[inst], s = S.plan.session(inst); if (!s) return null;
     const items = h('ol.plan-steps');
-    s.lessons.forEach((l) => items.append(h('li', h('button.plan-link', { type: 'button', onclick: () => S.go(inst, 'lectii', l.id) }, l.title), h('span.muted.small.num', ' ~' + (l.minutes || 5) + ' min'))));
-    if (s.tab && s.practiceMinutes > 0) items.append(h('li', h('button.plan-link', { type: 'button', onclick: () => S.go(inst, s.tab.id) }, s.tab.label + ': ' + s.goal.tip), h('span.muted.small.num', ' ~' + s.practiceMinutes + ' min')));
+    s.lessons.forEach((l) => items.append(h('li', h('button.plan-link', { type: 'button', onclick: () => S.go(inst, 'lectii', l.id) }, l.title), h('span.muted.small.num', t(' ~{n} min', { n: l.minutes || 5 })))));
+    if (s.tab && s.practiceMinutes > 0) items.append(h('li', h('button.plan-link', { type: 'button', onclick: () => S.go(inst, s.tab.id) }, t(s.tab.label) + ': ' + t(s.goal.tip)), h('span.muted.small.num', t(' ~{n} min', { n: s.practiceMinutes }))));
     return h('div.card.plan-card',
-      h('div.row', { style: { justifyContent: 'space-between' } }, h('h3', compact ? 'Sesiunea ta de azi' : mod.name), h('span.chip.num', s.total + ' min')),
+      h('div.row', { style: { justifyContent: 'space-between' } }, h('h3', compact ? 'Sesiunea ta de azi' : mod.name), h('span.chip.num', t('{n} min', { n: s.total }))),
       s.finished ? h('p.muted.small', 'Ai terminat toate lecțiile. Rămâi în formă cu exerciții și piese.') : null,
       items,
-      s.skipped ? h('p.muted.small', (s.skipped === 1 ? 'O lecție de bază este marcată opțională' : s.skipped + ' lecții de bază sunt marcate opționale') + ' pentru nivelul tău. Le găsești oricând în listă.') : null,
+      s.skipped ? h('p.muted.small', (s.skipped === 1 ? t('O lecție de bază este marcată opțională pentru nivelul tău. Le găsești oricând în listă.') : t('{n} lecții de bază sunt marcate opționale pentru nivelul tău. Le găsești oricând în listă.', { n: s.skipped }))) : null,
       !compact && h('div.row', h('button.btn.primary', { type: 'button', onclick: () => (s.lessons[0] ? S.go(inst, 'lectii', s.lessons[0].id) : S.go(inst, s.tab && s.tab.id)) }, 'Începe sesiunea')));
   }
   function choice(label, options, value, onpick, multi) {
@@ -111,7 +154,7 @@
         h('div.card', { style: { gap: '18px' } },
           choice('Ce instrumente vrei să înveți?', ORDER.filter((i) => registry[i]).map((i) => [i, registry[i].name]), d.instrumente, toggle, true),
           choice('Ce experiență ai?', Object.keys(LEVELS).map((k) => [+k, LEVELS[k]]), d.nivel, (v) => set('nivel', v)),
-          choice('Cât timp ai pe zi?', [10, 20, 30, 45, 60].map((m) => [m, m + ' min']), d.minute, (v) => set('minute', v)),
+          choice('Cât timp ai pe zi?', [10, 20, 30, 45, 60].map((m) => [m, t('{n} min', { n: m })]), d.minute, (v) => set('minute', v)),
           choice('Ce îți dorești cel mai mult?', Object.keys(GOALS).map((k) => [k, GOALS[k].label]), d.scop, (v) => set('scop', v)),
           h('div.row', h('button.btn.primary', { type: 'button', disabled: !d.instrumente.length, onclick: () => { S.plan.save({ nivel: d.nivel, minute: d.minute, scop: d.scop, instrumente: d.instrumente, niveluri: d.niveluri || {} }); S.store.set('profil.edit', false); S.store.set('profil.draft', {}); renderNav(null); rerender(); } }, p ? 'Salvează planul' : 'Fă-mi planul'),
             !d.instrumente.length && h('span.small.bad', 'Alege cel puțin un instrument.'),
@@ -122,8 +165,8 @@
     p.instrumente.filter((i) => registry[i]).forEach((i) => grid.append(sessionCard(i)));
     sec.append(h('div.row', { style: { justifyContent: 'space-between' } }, h('h2', 'Planul tău de azi'),
         h('button.btn', { type: 'button', onclick: () => { S.store.set('profil.edit', true); rerender(); } }, 'Schimbă planul')),
-      h('p.muted', LEVELS[p.nivel] + ' · ' + p.minute + ' min pe zi · ' + GOALS[p.scop].label.toLowerCase() + ' · ' +
-        (streak ? streak + (streak === 1 ? ' zi la rând' : ' zile la rând') : 'nicio zi la rând încă') + (S.plan.practicedToday() ? ', azi ai exersat' : '')),
+      h('p.muted', t(LEVELS[p.nivel]) + ' · ' + t('{n} min pe zi', { n: p.minute }) + ' · ' + t(GOALS[p.scop].label).toLowerCase() + ' · ' +
+        (streak ? (streak === 1 ? t('{n} zi la rând', { n: streak }) : t('{n} zile la rând', { n: streak })) : t('nicio zi la rând încă')) + (S.plan.practicedToday() ? t(', azi ai exersat') : '')),
       grid);
     return sec;
   }
@@ -280,7 +323,7 @@
         runLeave(); if (storeKey) S.store.set(storeKey, tab.id);
         [...bar.children].forEach((b) => b.setAttribute('aria-selected', b.dataset.id === tab.id));
         panel.replaceChildren();
-        try { tab.render(panel); } catch (e) { console.error(e); panel.append(h('p.bad', 'Această secțiune nu s-a putut încărca: ' + e.message)); }
+        try { tab.render(panel); } catch (e) { console.error(e); panel.append(h('p.bad', t('Această secțiune nu s-a putut încărca:') + ' ' + e.message)); }
       };
       tabs.forEach((t) => bar.append(h('button', { role: 'tab', type: 'button', 'data-id': t.id, onclick: () => show(t.id) }, t.label)));
       root.append(bar, panel);
@@ -300,14 +343,14 @@
         const body = h('div.prose', { html: L.html || '' });
         const demoBox = h('div.col');
         pane.replaceChildren(
-          h('div.lesson-meta', h('span.eyebrow', 'Lecția ' + (idx + 1) + ' din ' + lessons.length), L.level && h('span.chip', LEVEL[L.level] || ''), L.minutes && h('span.muted.small', '~' + L.minutes + ' min')),
+          h('div.lesson-meta', h('span.eyebrow', t('Lecția {i} din {n}', { i: idx + 1, n: lessons.length })), L.level && h('span.chip', LEVEL[L.level] || ''), L.minutes && h('span.muted.small', t('~{n} min', { n: L.minutes }))),
           h('h2', L.title), body, demoBox,
           h('div.lesson-foot',
             h('button.btn' + (done ? '.on' : '.primary'), { type: 'button', onclick: () => { S.progress.set(instId, L.id, !done); if (!done && lessons[idx + 1]) open(lessons[idx + 1].id); else open(L.id); } }, done ? '✓ Învățată (anulează)' : 'Am învățat lecția'),
             idx > 0 && h('button.btn', { type: 'button', onclick: () => open(lessons[idx - 1].id) }, '← Înapoi'),
             lessons[idx + 1] && h('button.btn', { type: 'button', onclick: () => open(lessons[idx + 1].id) }, 'Lecția următoare →'))
         );
-        if (L.demo) { try { L.demo(demoBox); } catch (e) { console.error(e); demoBox.append(h('p.bad', 'Exercițiul nu s-a putut încărca: ' + e.message)); } }
+        if (L.demo) { try { L.demo(demoBox); } catch (e) { console.error(e); demoBox.append(h('p.bad', t('Exercițiul nu s-a putut încărca:') + ' ' + e.message)); } }
       };
       lessons.forEach((L) => list.append(h('li', h('button', { type: 'button', onclick: () => { open(L.id); if (window.innerWidth < 800) pane.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }, h('span', L.title, (L.level || 1) < myLevel ? h('em.opt', ' opțional') : null)))));
       root.append(h('div.lessons', list, pane));
@@ -321,10 +364,10 @@
       const beats = opts.beats || 4, dots = h('div.metro-dots');
       for (let i = 0; i < beats; i++) dots.append(h('i'));
       const light = (s) => [...dots.children].forEach((d, i) => d.classList.toggle('on', i === s));
-      const m = S.metronome({ bpm: opts.bpm || 80, steps: beats, onStep: light, onStop: () => { light(-1); btn.textContent = 'Pornește metronomul'; btn.setAttribute('aria-pressed', 'false'); } });
-      const label = h('span.num', m.bpm + ' BPM');
-      const btn = h('button.btn', { type: 'button', 'aria-pressed': 'false', onclick: () => { const on = m.toggle(); if (on) { btn.textContent = 'Oprește metronomul'; btn.setAttribute('aria-pressed', 'true'); } } }, 'Pornește metronomul');
-      const range = h('input', { type: 'range', min: 40, max: 200, value: m.bpm, 'aria-label': 'Tempo', oninput: () => { m.bpm = +range.value; label.textContent = m.bpm + ' BPM'; } });
+      const m = S.metronome({ bpm: opts.bpm || 80, steps: beats, onStep: light, onStop: () => { light(-1); btn.textContent = t('Pornește metronomul'); btn.setAttribute('aria-pressed', 'false'); } });
+      const label = h('span.num', t('{n} BPM', { n: m.bpm }));
+      const btn = h('button.btn', { type: 'button', 'aria-pressed': 'false', onclick: () => { const on = m.toggle(); if (on) { btn.textContent = t('Oprește metronomul'); btn.setAttribute('aria-pressed', 'true'); } } }, 'Pornește metronomul');
+      const range = h('input', { type: 'range', min: 40, max: 200, value: m.bpm, 'aria-label': 'Tempo', oninput: () => { m.bpm = +range.value; label.textContent = t('{n} BPM', { n: m.bpm }); } });
       const el = h('div.metro', btn, range, label, dots); el.metronome = m; return el;
     },
     // Play a sequence: seq = [{t: beats from start, fn(time)}] at bpm. Returns total seconds.
@@ -356,14 +399,14 @@
     const [d, n] = S.progress.count(mod.id);
     v.append(h('div.inst-head', h('span.eyebrow', mod.family || ''), h('h1', mod.name), mod.intro && h('p', mod.intro)));
     const tabs = [];
-    if (mod.lessons.length) tabs.push({ id: 'lectii', label: 'Lecții (' + n + ')', render: (el) => S.ui.lessons(el, mod.id, mod.lessons) });
+    if (mod.lessons.length) tabs.push({ id: 'lectii', label: t('Lecții ({n})', { n }), render: (el) => S.ui.lessons(el, mod.id, mod.lessons) });
     mod.tabs.forEach((t) => tabs.push(t));
     const p = S.plan.profile();
     if (p) {
       const lv = h('select.input', { id: 'inst-level', 'aria-label': 'Nivelul tău la acest instrument', onchange: () => { p.niveluri = p.niveluri || {}; p.niveluri[mod.id] = +lv.value; S.plan.save(p); route(); } },
         Object.keys(LEVELS).map((k) => h('option', { value: k, selected: +k === S.plan.level(mod.id) }, LEVELS[k])));
       const card = sessionCard(mod.id, true);
-      card.append(h('label.field', { style: { maxWidth: '260px' } }, 'Nivelul tău la ' + mod.name.toLowerCase(), lv));
+      card.append(h('label.field', { style: { maxWidth: '260px' } }, t('Nivelul tău la {name}', { name: t(mod.name).toLowerCase() }), lv));
       v.append(card);
     }
     const box = h('div.col', { style: { gap: '20px' } }); v.append(box);
@@ -389,7 +432,7 @@
         const [d, n] = S.progress.count(id);
         grid.append(h('a.card.inst-card', { href: '#' + id }, h('h3', m.name), h('p.muted.small', m.tagline || ''),
           h('div.progress-bar', { style: { marginTop: 'auto' } }, h('i', { style: { width: (n ? (d / n) * 100 : 0) + '%' } })),
-          h('span.small.muted.num', d + ' din ' + n + ' lecții învățate')));
+          h('span.small.muted.num', t('{d} din {n} lecții învățate', { d, n }))));
       });
       v.append(h('section.family', h('h2', f), grid));
     });
@@ -436,5 +479,15 @@
     if (mod) renderInstrument(mod); else renderHome();
     window.scrollTo(0, 0);
   }
-  S.start = function () { window.addEventListener('hashchange', route); route(); };
+  S.start = function () {
+    S.i18n.set(S.i18n.detect(), true);
+    const bar = document.getElementById('langbar');
+    if (bar) {
+      const sel = h('select.input', { id: 'lang-select', 'aria-label': 'Limba', onchange: () => S.i18n.set(sel.value) });
+      LANGS.forEach(([c, n]) => sel.append(h('option', { value: c, selected: c === S.i18n.lang, lang: c }, n)));
+      bar.append(sel);
+    }
+    S.i18n.onchange = () => route();
+    window.addEventListener('hashchange', route); route();
+  };
 })();
