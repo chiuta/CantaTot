@@ -2463,7 +2463,7 @@ select, .input { max-width: 100%; }
     { id: 'oda', title: 'Prima piesă: „Odă bucuriei”', level: 2, minutes: 15, demo: (el) => songWidget(el, [SONGS[0]]), html: `
 <p>Tema din finalul Simfoniei a IX-a de Beethoven este piesa ideală de început: melodia merge aproape numai din clapă în clapă și stă în poziția de cinci degete în Do.</p>
 <ul>
-<li>Măsura este 4/4. Aproape toate notele sunt pătrimi; la sfârșitul fiecărei fraze apare ritmul <b>pătrime cu punct – optime – doime</b> (lung – scurt – lung).</li>
+<li>Măsura este 4/4. Aproape toate notele sunt pătrimi; la sfârșitul frazelor 1, 2 și 4 apare ritmul <b>pătrime cu punct – optime – doime</b> (lung – scurt – lung).</li>
 <li>Piesa are patru fraze. Prima, a doua și a patra sunt aproape identice; diferă doar ultima măsură.</li>
 <li>Începi pe <b>Mi</b>, cu degetul 3 al mâinii drepte.</li>
 <li>În fraza a treia apare un singur Sol grav, sub Do central. Îl cântă policele mâinii stângi, care stă pregătit pe clapă.</li>
@@ -4168,7 +4168,7 @@ ${pt(0, 12, 11)}${pt(1, 38, 53)}${pt(2, 66, 14)}${pt(3, 190, 20)}${pt(4, 190, 52
       tip: 'Aproape totul stă pe coarda Re; La apare ca o coardă liberă, iar la sfârșitul frazei a treia cobori pe coarda Sol pentru La grav (degetul 1). În fraza a treia, perechile de optimi se cântă cu arcuș scurt.',
       lines: ['D2 D2 D3 A0 A0 D3 D2 D1 D0 D0 D1 D2 D2:1.5 D1:0.5 D1:2', 'D2 D2 D3 A0 A0 D3 D2 D1 D0 D0 D1 D2 D1:1.5 D0:0.5 D0:2', 'D1 D1 D2 D0 D1 D2:0.5 D3:0.5 D2 D0 D1 D2:0.5 D3:0.5 D2 D1 D0 D1 G1:2', 'D2 D2 D3 A0 A0 D3 D2 D1 D0 D0 D1 D2 D1:1.5 D0:0.5 D0:2'] },
     { id: 'jacques', title: '„Frère Jacques” (Frate Ioane)', sub: 'canon tradițional francez · Re major · corzile Re, La și Sol', bpm: 100,
-      tip: 'Patru motive, fiecare repetat. La „Sună clopotul” (ultimul rând) treci de pe Re pe coarda Sol și înapoi: pregătește cotul drept din timp. Se poate cânta în canon, a doua voce intrând după primul rând.',
+      tip: 'Patru motive, fiecare repetat. La „Ding, dang, dong” (ultimul rând) treci de pe Re pe coarda Sol și înapoi: pregătește cotul drept din timp. Se poate cânta în canon, a doua voce intrând după primul rând.',
       lines: ['D0 D1 D2 D0 D0 D1 D2 D0', 'D2 D3 A0:2 D2 D3 A0:2', 'A0:0.5 A1:0.5 A0:0.5 D3:0.5 D2 D0 A0:0.5 A1:0.5 A0:0.5 D3:0.5 D2 D0', 'D0 G1 D0:2 D0 G1 D0:2'] },
   ];
 
@@ -5889,7 +5889,7 @@ ${pt(0, 12, 11)}${pt(1, 38, 53)}${pt(2, 66, 14)}${pt(3, 190, 20)}${pt(4, 190, 52
       bars: [['Do', 'A3 - - A3 A3 - - A2'], ['Sol', 'E3 - - E3 E3 - - -'], ['La m', 'E5 - - E5 E5 - E3 -'], ['Fa', 'E1 - - E1 E1 - E3 A2']] },
     { id: 'bossa', name: 'Bossa nova', key: 'Do major', bpm: 128, sub: 2, gate: 0.9,
       drums: { k: 'x..xx..x', r: 'x..x..x.', h: 'xxxxxxxx' },
-      about: 'Ritmul clasic de bossa: fundamentală lungă, apoi cvinta anticipată cu o optime. La Re m7 și Do maj7 cvinta e luată dedesubt. Cântă moale, aproape de grif, pentru un sunet cald.',
+      about: 'Ritmul clasic de bossa: fundamentală lungă, repetată anticipat cu o optime înainte de timpul 3, apoi cvinta, repetată și ea anticipat. La Re m7 și Do maj7 cvinta e luată dedesubt. Cântă moale, aproape de grif, pentru un sunet cald.',
       bars: [['La m7', 'E5 - - E5 A7 - - A7'], ['Re m7', 'A5 - - A5 E5 - - E5'], ['Sol7', 'E3 - - E3 A5 - - A5'], ['Do maj7', 'A3 - - A3 E3 - - E3']] },
   ];
   const lineById = (id) => LINES.find((l) => l.id === id);
@@ -6208,7 +6208,7 @@ ${pt(0, 12, 11)}${pt(1, 38, 53)}${pt(2, 66, 14)}${pt(3, 190, 20)}${pt(4, 190, 52
     const say = h('p.muted.small', { 'aria-live': 'polite' }, 'Notele de sus rămân aceleași: Do – Mi – Sol. Se schimbă doar basul.');
     const opts = [['Bas pe Do', 36, 'Cu Do în bas auzi un acord de Do major, stabil și luminos.'],
       ['Bas pe La', 33, 'Cu La în bas, aceleași note devin La minor cu septimă: mai trist, mai moale.'],
-      ['Bas pe Fa', 29, 'Cu Fa în bas, acordul se deschide și plutește (Fa major cu septimă și nonă).']];
+      ['Bas pe Fa', 29, 'Cu Fa în bas, acordul se deschide și plutește (Fa cu septimă mare și nonă, fără terță).']];
     const row = h('div.row');
     opts.forEach(([label, midi, text]) => row.append(h('button.btn', { type: 'button', onclick() {
       if (active && active.running) active.stop();
@@ -6317,7 +6317,7 @@ ${pt(0, 12, 11)}${pt(1, 38, 53)}${pt(2, 66, 14)}${pt(3, 190, 20)}${pt(4, 190, 52
       playerUI(L.octava, { title: 'Jos – sus – jos – sus', note: 'Arătătorul (i) cântă nota de jos, mijlociul (m) pe cea de sus. După fiecare notă ridică ușor degetul mâinii stângi, ca octavele să nu se suprapună.' }).el);
   }
   function demoEighths(el) {
-    el.append(playerUI(L.optimi, { title: 'La – Fa♯ m – Re – Mi pe optimi', alt: true, note: 'Numără cu voce tare „1 și 2 și 3 și 4 și”. Fusul bate și el optimi: fiecare notă a ta trebuie să cadă exact pe o lovitură de fus.' }).el);
+    el.append(playerUI(L.optimi, { title: 'La – Fa♯ m – Re – Mi pe optimi', alt: true, note: 'Numără cu voce tare „1 și 2 și 3 și 4 și”. Hi-hat-ul bate și el optimi: fiecare notă a ta trebuie să cadă exact pe o lovitură de hi-hat.' }).el);
   }
   function demoScales(el) { scaleExplorer(el, { pc: 0, type: 'major', types: ['major', 'pentm'] }); }
   function demoMute(el) {
@@ -6455,8 +6455,8 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
       <ul>
         <li>Ascultă întâi ritmul tobei mari și bate-l cu palma. Abia apoi pune note pe el.</li>
         <li>Nu trebuie să cânți pe fiecare lovitură, dar notele tale importante cad pe ea.</li>
-        <li><strong>Premierul</strong>, pe timpii 2 și 4, este locul în care notele de bas se termină des: o pauză pe premier face ritmul să respire.</li>
-        <li><strong>Fusul</strong> îți dă optimile: după el îți potrivești „și”-urile.</li>
+        <li><strong>Toba mică</strong>, pe timpii 2 și 4, este locul în care notele de bas se termină des: o pauză pe toba mică face ritmul să respire.</li>
+        <li><strong>Hi-hat-ul</strong> îți dă optimile: după el îți potrivești „și”-urile.</li>
       </ul>
       <p class="note">După această lecție, mergi în tabul „Antrenament”, la antrenorul de groove: îți măsoară în milisecunde cât de aproape de tobă cazi.</p>` },
     { id: 'walking', title: 'Prima piesă: blues în 12 măsuri cu walking bass', level: 3, minutes: 12, demo: demoWalk, html: `
@@ -9300,7 +9300,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
   const SONGS = [
     {
       id: 'oda', title: '„Odă bucuriei”', by: 'L. van Beethoven, tema din Simfonia a IX-a (domeniu public), în Sol major', bpm: 96,
-      tip: 'Merge numai treaptă cu treaptă, pe tuburi vecine, între Re și Re. Fără înclinare. Atacă fiecare notă cu „tu”.',
+      tip: 'Merge numai treaptă cu treaptă, pe tuburi vecine, între Sol și Re (cu un singur salt, spre Re grav). Fără înclinare. Atacă fiecare notă cu „tu”.',
       notes: n_('B4 B4 C5 D5 | D5 C5 B4 A4 | G4 G4 A4 B4 | B4:1.5 A4:.5 A4:2 | B4 B4 C5 D5 | D5 C5 B4 A4 | G4 G4 A4 B4 | A4:1.5 G4:.5 G4:2 | A4 A4 B4 G4 | A4 B4:.5 C5:.5 B4 G4 | A4 B4:.5 C5:.5 B4 A4 | G4 A4 D4:2 | B4 B4 C5 D5 | D5 C5 B4 A4 | G4 G4 A4 B4 | A4:1.5 G4:.5 G4:2'),
     },
     {
@@ -9464,7 +9464,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
     {
       id: 'salturi', title: 'Salturi și arpegii', level: 2, minutes: 8,
       html: `<p>Melodiile nu merg numai din tub în tub. Un <strong>salt</strong> înseamnă să treci peste unul sau mai multe tuburi fără să le faci să sune.</p>
-<ul><li><strong>Terța</strong> = sari un tub (Sol → Si). <strong>Cvinta</strong> = sari trei tuburi (Sol → Re). <strong>Octava</strong> = al optulea tub (Sol → Sol), adică sari șapte.</li>
+<ul><li><strong>Terța</strong> = sari un tub (Sol → Si). <strong>Cvinta</strong> = sari trei tuburi (Sol → Re). <strong>Octava</strong> = al optulea tub (Sol → Sol), adică sari șase.</li>
 <li>Oprește aerul cu limba chiar înainte de mișcare, mută naiul hotărât și atacă din nou cu „tu” când tubul e în dreptul buzelor.</li>
 <li>Învață distanțele „din mână”: nu te uita la tuburi, ascultă dacă ai nimerit.</li>
 <li>Pentru notele acute strânge puțin deschiderea buzelor și grăbește aerul; pentru cele grave relaxează și dă mai mult aer, mai lent.</li></ul>
@@ -10146,8 +10146,8 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
   const G = 'm6/0:2 m6/0:1 m6/0:1';
   const RIFFS = [
     makeRiff({ id: 'rock', title: 'Asfalt încins', style: 'Rock', bpm: 104, sound: 'crunch', drums: 'rock',
-      desc: 'Power chords pe coarda La (La5, Do5, Re5) cu lovituri înăbușite între ele, apoi o coborâre pe pentatonica de La minor.',
-      focus: 'Schimbul rapid între acorduri deschise și palm mute.',
+      desc: 'Power chords pe coarda La (La5, Do5, Re5) cu lovituri înăbușite între ele, apoi o frază scurtă pe pentatonica de La minor.',
+      focus: 'Alternarea rapidă între power chords deschise și palm mute.',
       tab: 'C5/0:2 mC5/0:1 mC5/0:1 C5/3:2 mC5/0:2 C5/5:3 C5/3:1 r:2 C5/0:2 | C5/0:2 mC5/0:1 mC5/0:1 C5/3:2 mC5/0:2 6/3:2 6/5:2 5/3:2 5/0:2' }),
     makeRiff({ id: 'ocoarda', title: 'Pe un singur fir', style: 'Rock pe o coardă', bpm: 112, sound: 'crunch', drums: 'drive',
       desc: 'Tot riff-ul stă pe coarda Mi groasă: coarda liberă ține pulsul, iar tastele 3, 5 și 7 (Sol, La, Si) desenează melodia.',
@@ -11094,7 +11094,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
     {
       id: 'parti', title: 'Părțile mandolinei și cum o ții', level: 1, minutes: 6,
       html: `<p>Mandolina este un instrument mic cu <strong>opt corzi de metal grupate câte două</strong>. Fiecare pereche se numește <strong>cor</strong>: cele două corzi sunt acordate la aceeași notă și se ating și se ciupesc împreună, ca o singură coardă. De aici vine sunetul ei luminos, ușor „tremurat”.</p>
-<p>Există mandoline cu spatele bombat (napolitane) și cu spatele plat (tip A sau F). Toate au aceleași părți și același acordaj.</p>
+<p>Există mandoline cu spatele bombat (napolitane) și cu spatele plat sau sculptat (tip A sau F). Toate au aceleași părți și același acordaj.</p>
 <h3>Cum o ții</h3>
 <ul>
 <li>Stai pe un scaun fără brațe, cu spatele drept. Corpul mandolinei se sprijină pe coapsa dreaptă și de abdomen; o curea ajută mult, mai ales la modelele cu spate bombat, care alunecă.</li>
@@ -12222,7 +12222,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
     },
     {
       id: 'piesa', title: 'Prima piesă: „Boil Them Cabbage Down”', level: 3, minutes: 15,
-      html: `<p>„Boil Them Cabbage Down” este un cântec tradițional american, de obicei prima piesă pe care o învață banjoiștii și violoniștii de bluegrass. Are opt măsuri și doar cele trei acorduri pe care le știi:</p>
+      html: `<p>„Boil Them Cabbage Down” este un cântec tradițional american, o piesă simplă, des întâlnită printre primele învățate la banjo și vioară în stilul bluegrass și old-time. Are opt măsuri și doar cele trei acorduri pe care le știi:</p>
 <table><tr><td>Sol</td><td>Do</td><td>Sol</td><td>Re7</td></tr><tr><td>Sol</td><td>Do</td><td>Sol · Re7</td><td>Sol</td></tr></table>
 <p>În stilul Scruggs, melodia nu se cântă separat: este <strong>ascunsă în rulou</strong>. Nota melodiei cade pe bătăile 1 și 3, iar restul optimilor sunt umplutură din acord și coarda 5.</p>
 <ol><li>Ascultă și fredonează melodia: Si Si · Do Do · Si Si · La La…</li>
@@ -14472,7 +14472,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
 <li><b>Policele</b> (P), îndoit spre exterior, se sprijină cu vârful în locul unde talonul întâlnește bagheta.</li>
 <li><b>Mijlociul</b> (2) stă în fața policelui, peste baghetă, atingând inelul metalic al talonului.</li>
 <li><b>Arătătorul</b> (1) se așază pe baghetă puțin mai departe, sprijinit între prima și a doua articulație; prin el transmiți greutatea.</li>
-<li><b>Inelarul</b> (3) coboară pe lateralul talonului, iar <b>degetul mic</b> (4) se așază tot peste baghetă, curbat și relaxat — la violoncel nu stă cocoțat deasupra, ca la vioară.</li></ol>
+<li><b>Inelarul</b> (3) coboară pe lateralul talonului, iar <b>degetul mic</b> (4) se așază tot peste baghetă, curbat și relaxat.</li></ol>
 <p class="note">Exersează întâi pe un creion: degete rotunde, police îndoit, încheietură moale. Apoi fă „ștergătorul de parbriz” cu arcușul în aer.</p>`,
       demo(el) {
         el.append(h('div.stage', h('span.eyebrow', { style: { color: '#e0a443' } }, 'Unde stau degetele'), h('div.scroll-x', { html: bowSVG() })));
@@ -14494,7 +14494,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
       html: `<p>Primul sunet se face pe corzi libere, fără mâna stângă. Așază arcușul la jumătatea distanței dintre <b>căluș</b> și capătul tastierei, perpendicular pe coardă.</p>
 <ul><li><b>Arcuș în jos</b> (semnul ⊓, „tras”): pornești de la talon și mergi spre vârf — brațul se deschide spre dreapta.</li>
 <li><b>Arcuș în sus</b> (semnul V, „împins”): de la vârf înapoi spre talon.</li>
-<li>Fiecare coardă are <b>nivelul ei de braț</b>: cotul e cel mai sus pe coarda Do și cel mai jos pe coarda La (invers decât la vioară).</li>
+<li>Fiecare coardă are <b>nivelul ei de braț</b>: brațul drept se ridică sau coboară ușor, după coarda pe care cânți.</li>
 <li>Sunetul plin vine din <b>greutatea brațului</b> și o viteză constantă, nu din apăsare. Corzile groase cer arcuș mai lent și mai greu.</li></ul>
 <p>Cântă întâi note de patru timpi cu tot arcușul, apoi de doi timpi, apoi de un timp cu jumătatea de sus a arcușului.</p>`,
       demo(el) {
@@ -14596,7 +14596,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
 <ul><li><b>Împarte arcușul</b>: două note legate = câte o jumătate de arcuș pentru fiecare; patru note = câte un sfert.</li>
 <li>Degetele cad ferm și la timp — ele articulează notele, nu arcușul.</li>
 <li>Viteza arcușului rămâne egală; nu „umfla” fiecare notă.</li></ul>
-<p><b>Schimbarea de coardă</b> o face <b>brațul întreg</b>, printr-o mișcare mică și rotundă: cotul urcă spre corzile groase și coboară spre coarda La. Pregătește mișcarea în timpul notei dinainte, ca trecerea să nu se audă. În legato peste două corzi, arcușul se apropie treptat de coarda nouă până le atinge o clipă pe amândouă.</p>`,
+<p><b>Schimbarea de coardă</b> o face <b>brațul întreg</b>, printr-o mișcare mică și rotundă: nivelul cotului se schimbă puțin de la o coardă la alta. Pregătește mișcarea în timpul notei dinainte, ca trecerea să nu se audă. În legato peste două corzi, arcușul se apropie treptat de coarda nouă până le atinge o clipă pe amândouă.</p>`,
       demo(el) {
         score(el, EX.legato1, { title: 'Legato pe o coardă: câte două, apoi câte patru note pe arcuș', key: 'D', bpm: 66, toggle: false });
         score(el, EX.legato2, { title: 'Schimbări de coardă: separat, apoi legat', bpm: 66, toggle: false });
@@ -15352,7 +15352,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
 <tr><td>Talonul</td><td>îngust, ca la violoncel</td><td>înalt și lat</td></tr>
 <tr><td>Priza</td><td>de deasupra, cu palma în jos</td><td>din lateral, cu palma spre interior, „ca o strângere de mână”</td></tr>
 <tr><td>Degetele</td><td>degetul mare îndoit, sprijinit lângă talon; celelalte degete atârnă peste baghetă</td><td>degetul mare deasupra baghetei, arătătorul și mijlociul pe lateral, degetul mic sub talon</td></tr></table>
-<p>Arcușul german este foarte răspândit în Germania, Austria și Europa Centrală și de Est; cel francez în Franța, Italia și Marea Britanie. Întreabă-ți profesorul ce arcuș se folosește la școala ta.</p>
+<p>Arcușul german este răspândit mai ales în Germania, Austria și Europa Centrală și de Est; cel francez în Franța, Marea Britanie și America. Întreabă-ți profesorul ce arcuș se folosește la școala ta.</p>
 <h4>Valabil pentru amândouă</h4>
 <ul><li>Strânge șurubul până când între păr și baghetă încape cam un creion; slăbește-l după ce termini de cântat.</li>
 <li>Dă părul cu <strong>sacâz</strong> de contrabas (mai moale și mai lipicios decât cel de vioară), cu mișcări rare.</li>
@@ -15708,7 +15708,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
       h('div.card', h('h3', 'Pozițiile după Simandl'),
         h('p.small.muted', 'Pentru fiecare coardă: notele de sub degetele 1 – 2 – 4. Poziția se numește după locul degetului 1; între 1 și 2 și între 2 și 4 este mereu câte un semiton.'),
         h('div.scroll-x', h('table.contrabas-table', { html: '<tr><th>Poziția</th>' + STR.map((s) => '<th>Coarda ' + s.ro + ' (' + s.roman + ')</th>').join('') + '</tr>' + rows })),
-        h('p.small.muted', 'Notele cu ♯ și ♭ au câte două nume (La♭ = Sol♯, Mi♭ = Re♯, Si♭ = La♯, Fa♯ = Sol♭, Do♯ = Re♭). Mai sus de poziția IV mâna ajunge la călcâiul gâtului, iar apoi începe poziția de police (cu degetul mare pe coardă).')),
+        h('p.small.muted', 'Notele cu ♯ și ♭ au câte două nume (La♭ = Sol♯, Mi♭ = Re♯, Si♭ = La♯, Fa♯ = Sol♭, Do♯ = Re♭). Mai sus, mâna ajunge la călcâiul gâtului, iar mai departe se trece la poziția de police (cu degetul mare pe coardă).')),
       h('div.card', h('div.row', { style: { justifyContent: 'space-between' } }, h('h3', 'Game pe o octavă'), seg([['fa', 'Fa major'], ['sib', 'Si♭ major'], ['sol', 'Sol major']], 'fa', showScale, 'Gama')), scaleBox),
       h('div.grid',
         h('div.card', h('h3', 'Acordaj'), h('p.small', { html: 'Mi – La – Re – Sol (E1 A1 D2 G2), în cvarte perfecte. Sună cu o octavă mai jos decât se scrie. Unele contrabasuri de orchestră au și o a cincea coardă, Si grav, sau o extensie care coboară coarda Mi până la Do.' })),
@@ -16160,7 +16160,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
     },
     {
       label: '„Ah! vous dirai-je, maman” – melodie franceză (sec. XVIII)', bpm: 100,
-      note: 'Cunoscută la noi ca „Stea, steluță”. Degetul 4 pe Do, 2 pe Sol și 1 pe La se plasează împreună, ca într-un acord.',
+      note: 'Cunoscută și ca „Twinkle, Twinkle, Little Star”. Degetul 4 pe Do, 2 pe Sol și 1 pe La se plasează împreună, ca într-un acord.',
       steps: parse('C4:4 C4:4 G4:2 G4:2 A4:1 A4:1 G4:2:2 | F4:1 F4:1 E4:2 E4:2 D4:3 D4:3 C4:4:2 | G4:1 G4:1 F4:2 F4:2 E4:3 E4:3 D4:4:2 | G4:1 G4:1 F4:2 F4:2 E4:3 E4:3 D4:4:2 | C4:4 C4:4 G4:2 G4:2 A4:1 A4:1 G4:2:2 | F4:1 F4:1 E4:2 E4:2 D4:3 D4:3 C4:4:2'),
       bass: { every: 2, roots: ['C3', 'C3', 'F3', 'C3', 'F3', 'C3', 'G3', 'C3', 'C3', 'F3', 'C3', 'G3', 'C3', 'F3', 'C3', 'G3', 'C3', 'C3', 'F3', 'C3', 'F3', 'C3', 'G3', 'C3'] },
     },
@@ -17426,7 +17426,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
 <ul>
 <li>Numără „<b>1</b>-la-li <b>2</b>-la-li”. Basul cade pe 1 și pe 2.</li>
 <li>Tiparul de mai jos: <i>bas – sus – sus</i>, de două ori pe măsură; primul bas este fundamentala, al doilea cvinta.</li>
-<li>Fiind șase lovituri pe măsură, alternarea S D S D S D se potrivește perfect și basul cade mereu pe aceeași mână.</li>
+<li>Fiind șase lovituri pe măsură, alternarea S D S D S D se potrivește perfect: fiecare măsură începe mereu cu stânga, primul bas cade pe S, iar al doilea pe D.</li>
 <li>Dificultatea este tempoul. Pornește la 80–90 BPM și urcă treptat spre 120–130, fără să pierzi egalitatea trioletelor.</li>
 </ul>
 <p>Încearcă și progresia cu Re minor și, când ești sigur pe tine, cântă notele acordului peste țiitură, direct pe tablă.</p>`,
@@ -18017,7 +18017,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
     const grid = stradella({ cols: [1, 2, 3, 4, 5, 6, 7, 8], onDown: (r, c) => { info.textContent = btnInfo(r, c); } });
     let lab = true;
     const tog = h('button.btn', { type: 'button', 'aria-pressed': 'false', onclick: () => { lab = !lab; grid.labels(lab); tog.setAttribute('aria-pressed', String(!lab)); } }, 'Ascunde numele (ca pe instrument)');
-    el.append(h('div.stage', h('span.small.muted', 'Rândul de sus e cel de lângă burduf. Butonul cu inel auriu este Do-ul marcat; Mi (și La♭, în afara imaginii) au de obicei un semn mai mic.'),
+    el.append(h('div.stage', h('span.small.muted', 'Rândul de sus e cel de lângă burduf. Butonul cu inel auriu este Do-ul marcat; Pe unele instrumente și Mi (sau La♭, în afara imaginii) au un semn mai mic.'),
       grid.el, info, h('div.row', tog)));
   }
 
@@ -18079,8 +18079,8 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
         '<ul><li><strong>Coloanele merg din cvintă în cvintă</strong>: … Si♭ – Fa – <strong>Do</strong> – Sol – Re – La – Mi … Urcând pe instrument (spre bărbie) mergi spre Sol, Re, La; coborând, spre Fa, Si♭, Mi♭.</li>' +
         '<li><strong>Fiecare coloană are aceleași rânduri</strong>, numărate de la burduf spre exterior:</li></ul>' +
         '<table><tr><th>Rând</th><th>Ce sună</th><th>Pe coloana Do</th></tr><tr><td>1. Contrabas</td><td>terța mare a fundamentalei</td><td>Mi</td></tr><tr><td>2. Bas fundamental</td><td>nota coloanei</td><td>Do</td></tr><tr><td>3. Major</td><td>acord major</td><td>Do – Mi – Sol</td></tr><tr><td>4. Minor</td><td>acord minor</td><td>Do – Mi♭ – Sol</td></tr><tr><td>5. Septimă</td><td>acord de septimă de dominantă</td><td>Do – Mi – Si♭</td></tr><tr><td>6. Micșorat</td><td>acord micșorat</td><td>Do – Mi♭ – La</td></tr></table>' +
-        '<p>Basul fundamental <strong>Do are un semn în relief</strong> (o adâncitură sau o piatră). Pe instrumentele mai mari sunt marcate și La♭ și Mi. Pune degetul <strong>4</strong> pe Do-ul marcat: de aici numeri restul.</p>' +
-        '<p class="small muted">Acordeoanele de 48 de bași au doar primele patru rânduri; cele de 72 au cinci.</p>',
+        '<p>Basul fundamental <strong>Do are un semn în relief</strong> (o adâncitură sau o piatră). Pe unele instrumente mai sunt marcate și alte butoane (de exemplu Mi și La♭). Pune degetul <strong>4</strong> pe Do-ul marcat: de aici numeri restul.</p>' +
+        '<p class="small muted">Instrumentele mici au mai puține coloane și uneori mai puține rânduri (de exemplu doar primele patru); cele mari le au pe toate șase.</p>',
       demo: demoOrient },
     { id: 'umpa', title: 'Bas–acord: „um-pa” în 2/4', level: 1, minutes: 10,
       html: '<p>Acompaniamentul de bază al acordeonului este <strong>bas – acord</strong>: „um” (basul, pe timpul 1) și „pa” (acordul, pe timpul 2).</p>' +
@@ -18126,7 +18126,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
       demo(el) { accomp(el, { pat: 'umpa', prog: ['Lam', 'Lam', 'Rem', 'Rem', 'Mi7', 'Mi7', 'Lam', 'Lam'], alt: true, cols: [4, 5, 6, 7, 8, 9], rows: [0, 1, 2, 3, 4], bpm: 92, pick: { pats: ['umpa', 'vals', 'hora'], progs: [{ n: 'La m – Re m – Mi7 – La m', ch: ['Lam', 'Lam', 'Rem', 'Rem', 'Mi7', 'Mi7', 'Lam', 'Lam'] }, { n: 'Do – Sol7 – Sol7 – Do', ch: ['Do', 'Do', 'Sol7', 'Sol7', 'Sol7', 'Sol7', 'Do', 'Do'] }, { n: 'La m – Mi7', ch: ['Lam', 'Lam', 'Mi7', 'Mi7', 'Mi7', 'Mi7', 'Lam', 'Lam'] }] } }); } },
     { id: 'piesa', title: 'Prima piesă: un vals cu um-pa-pa', level: 2, minutes: 20,
       html: '<p><strong>Clementine</strong> este un vals simplu, numai cu două acorduri: <strong>Do</strong> și <strong>Sol7</strong>. Melodia e scrisă aici în Do major, între Sol și Sol-ul de deasupra.</p>' +
-        '<ul><li><strong>Anacruza:</strong> primele două note („Oh, my…”) vin înaintea primei măsuri întregi; stânga intră abia pe timpul 1 următor.</li>' +
+        '<ul><li><strong>Anacruza:</strong> primele două note vin înaintea primei măsuri întregi; stânga intră abia pe timpul 1 următor.</li>' +
         '<li><strong>Dreapta:</strong> pornește cu degetul 2 pe Do, ca degetul 1 să ajungă ușor la Sol-ul de jos, iar 5 la Sol-ul de sus.</li>' +
         '<li><strong>Stânga:</strong> um-pa-pa. Unde același acord ține două măsuri, basul alternează cu cvinta (Do → Sol, Sol → Re).</li>' +
         '<li><strong>Burduful:</strong> schimbi la fiecare 4 măsuri, la capătul versului.</li></ul>' +
@@ -19134,7 +19134,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
     {
       id: 'cum-functioneaza', title: 'Cum funcționează orga', level: 1, minutes: 6,
       html: `<p>Orga cu tuburi este un instrument de suflat cântat de la clape. Un ventilator electric (pe vremuri foale acționate cu piciorul sau de un ajutor) împinge aer într-un rezervor, iar de acolo în <strong>sumiere</strong>, cutiile pe care stau tuburile. Când apeși o clapă se deschide o supapă și aerul intră în tub; când ridici degetul, supapa se închide și sunetul se oprește pe loc.</p>
-<ul><li><strong>Tuburile</strong> sunt de două feluri: <em>labiale</em> (funcționează ca un fluier) și <em>cu ancie</em> (o lamă de metal vibrează, ca la trompetă sau oboi). Fiecare tub dă o singură notă.</li>
+<ul><li><strong>Tuburile</strong> sunt de două feluri: <em>labiale</em> (funcționează ca un fluier) și <em>cu ancie</em> (o lamă de metal vibrează, ca ancia unui clarinet sau a unui oboi). Fiecare tub dă o singură notă.</li>
 <li><strong>Registrul</strong> este un rând întreg de tuburi cu același timbru, câte unul pentru fiecare clapă. Îl pornești trăgând un buton (manubriu) de lângă clape.</li>
 <li><strong>Manualele</strong> sunt claviaturile pentru mâini (de obicei 2–3, fiecare cu 56–61 de clape). Fiecare manual are registrele lui.</li>
 <li><strong>Pedalierul</strong> este o claviatură mare pentru picioare (30–32 de clape) pe care se cântă basul.</li>
@@ -19199,7 +19199,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
 <ul><li><strong>Legato</strong> – notele se ating. Obișnuit în muzica romantică și în corale lente.</li>
 <li><strong>Non-legato</strong> (atingerea „obișnuită” a barocului) – fiecare notă e puțin scurtată, ca silabele rostite limpede. Așa se cântă de regulă Bach și contemporanii lui, dacă nu scrie altceva.</li>
 <li><strong>Staccato</strong> – nota ține cam jumătate din valoare.</li>
-<li><strong>Nota repetată</strong> trebuie neapărat ridicată înainte de a fi apăsată din nou. O regulă practică, din școala franceză: prima notă pierde cam jumătate din valoare (la valori scurte) sau o pătrime (la valori lungi).</li>
+<li><strong>Nota repetată</strong> trebuie neapărat ridicată înainte de a fi apăsată din nou. O regulă practică: prima notă se scurtează puțin, cu atât mai mult cu cât valorile sunt mai scurte.</li>
 <li><strong>Accentul</strong> se obține ținând nota importantă mai mult și scurtând-o pe cea dinainte: mica pauză face ca nota următoare să pară mai puternică.</li></ul>
 <p>Ascultă aceeași frază în patru feluri și urmărește lungimea barelor.</p>`,
       demo: demoArtic,
@@ -19220,7 +19220,7 @@ coarda tonicii:             1 . . 4     (treptele 1, ♭3)</pre>
 <p>Fiecare picior are două „degete”: <strong>vârful</strong>, notat <strong>^</strong>, și <strong>călcâiul</strong>, notat <strong>o</strong> (în unele ediții ∪). Semnele scrise <em>deasupra</em> portativului sunt pentru piciorul drept, cele de <em>dedesubt</em> pentru stângul.</p>
 <ul><li>Genunchii stau apropiați, iar mișcarea vine din gleznă, nu din coapsă.</li>
 <li>Stângul cântă mai ales jumătatea de jos a pedalierului, dreptul pe cea de sus.</li>
-<li>Clapele negre se cântă numai cu vârful.</li>
+<li>Clapele negre se cântă, de regulă, cu vârful.</li>
 <li><strong>Vârfuri alternate</strong> (stâng–drept–stâng) este tehnica veche, potrivită pentru Bach și pentru salturi.</li>
 <li><strong>Vârf–călcâi</strong> cu același picior leagă două clape vecine: piciorul stâng pune de obicei vârful pe nota de jos și călcâiul pe cea de sus, dreptul invers.</li>
 <li>Nu te uita la picioare. Găsești notele pipăind golurile dintre grupurile de clape negre (între Mi–Fa și Si–Do), exact ca la manual.</li></ul>
@@ -20848,7 +20848,7 @@ ${[190, 230, 270, 372, 412, 452].map((x) => `<circle class="clarinet-ring" cx="$
     {
       id: 'gama-sol', title: 'Gama Sol major (scris)', level: 2, minutes: 10,
       html: `<p><strong>Sol3 – La3 – Si3 – Do4 – Re4 – Mi4 – Fa♯4 – Sol4</strong>, cu un diez la cheie: <strong>Fa♯</strong>. Două digitații noi cer atenție:</p>
-<ul><li><strong>Si3 natural</strong>: T 1 2 3 | – 2 – (doar mijlociul drept). De la La3 la Si3 ridici arătătorul și inelarul drept și lași mijlociul.</li>
+<ul><li><strong>Si3 natural</strong>: T 1 2 3 | – 2 – (doar mijlociul drept). De la La3 (1 2) la Si3 ridici arătătorul drept și lași doar mijlociul.</li>
 <li><strong>Fa♯4</strong>: doar arătătorul stâng pe orificiul 1, <em>fără degetul mare</em>. De la Mi4 (T 1) ridici degetul mare; apoi, pentru Sol4, ridici și arătătorul.</li></ul>
 <p>La Fa♯4 instrumentul e ținut doar de un deget, de degetul mare drept și de gură – ține-l stabil. Degetul mare stâng rămâne la câțiva milimetri de orificiul lui.</p>
 <p class="small muted">Sunet real: Fa major.</p>`,
@@ -21174,9 +21174,9 @@ ${[190, 230, 270, 372, 412, 452].map((x) => `<circle class="clarinet-ring" cx="$
     { m: 67, f: F('123', '') },
     { m: 68, f: F('123', '', 'gs') },
     { m: 69, f: F('12', '') },
-    { m: 70, f: F('12', '1') },
+    { m: 70, f: F('1', '1') },
     { m: 71, f: F('1', '') },
-    { m: 72, f: F('1', '1') },
+    { m: 72, f: F('2', '') },
     { m: 73, f: F('h23', '123', 'cs') },
     { m: 74, f: F('h23', '123') },
     { m: 75, f: F('h23', '123', 'eb') },
@@ -21186,9 +21186,9 @@ ${[190, 230, 270, 372, 412, 452].map((x) => `<circle class="clarinet-ring" cx="$
     { m: 79, f: F('123', '', 'o1') },
     { m: 80, f: F('123', '', 'gs', 'o1') },
     { m: 81, f: F('12', '', 'o2') },
-    { m: 82, f: F('12', '1', 'o2') },
+    { m: 82, f: F('1', '1', 'o2') },
     { m: 83, f: F('1', '', 'o2') },
-    { m: 84, f: F('1', '1', 'o2') },
+    { m: 84, f: F('2', '', 'o2') },
   ];
   const BY = {}; NOTES.forEach((n) => (BY[n.m] = n));
   const PLAYABLE = NOTES.filter((n) => n.f);
@@ -21609,8 +21609,8 @@ ${[190, 230, 270, 372, 412, 452].map((x) => `<circle class="clarinet-ring" cx="$
     { id: 'do', title: 'Do grav și Do mediu', level: 2, minutes: 10,
       html: `<p>Două Do-uri, două lumi diferite:</p>
 <ul><li><strong>Do4</strong> (Do central): toate cele șase degete <em>plus</em> <strong>clapa de Do</strong>, apăsată cu degetul mic drept. E una dintre cele mai grave note; cere aer cald, ambușură lejeră și degete care etanșează perfect.</li>
-<li><strong>Do5</strong>: doar <strong>arătătorul stâng și arătătorul drept</strong> – câte un deget la fiecare mână. Din Si (stânga 1) adaugi pur și simplu arătătorul drept.</li></ul>
-<p>Exersează trecerea Si4–Do5–Si4 (un singur deget se mișcă) și apoi Re4–Do4–Re4 (doar degetul mic). Degetul mic drept trebuie să rămână rotunjit, deasupra clapelor lui.</p>
+<li><strong>Do5</strong>: doar <strong>mijlociul stâng</strong> (degetul 2), mâna dreaptă liberă. Din Si (stânga 1) arătătorul se ridică și mijlociul coboară.</li></ul>
+<p>Exersează trecerea Si4–Do5–Si4 (arătătorul și mijlociul stâng își schimbă locul) și apoi Re4–Do4–Re4 (doar degetul mic). Degetul mic drept trebuie să rămână rotunjit, deasupra clapelor lui.</p>
 <p class="note">Lângă clapa de Do sunt clapele de Do♯ și Mi♭, tot pentru degetul mic drept. Le găsești în tabul „Digitații”.</p>`,
       demo(el) { noteStrip(el, [60, 62, 71, 72]); } },
     { id: 'fa', title: 'Fa: două digitații', level: 2, minutes: 10,
@@ -21644,7 +21644,7 @@ ${[190, 230, 270, 372, 412, 452].map((x) => `<circle class="clarinet-ring" cx="$
     { id: 'la-acord', title: 'La-ul de acord', level: 2, minutes: 8,
       html: `<p>Înaintea unui concert, <strong>oboiul dă La-ul</strong> după care se acordează toată orchestra. Motivele: sunetul lui pătrunzător se aude limpede prin tot ansamblul, iar înălțimea lui e stabilă – un oboi nu poate fi lungit sau scurtat ca alte instrumente, intonația ține mai ales de ancie.</p>
 <ul><li>Nota este <strong>La4</strong>: mâna stângă, degetele 1 2.</li>
-<li>Standardul internațional este <strong>La = 440 Hz</strong>; multe orchestre europene, inclusiv din România, acordează la <strong>442 Hz</strong>. Diferența e de numai 8 cenți, dar se aude.</li>
+<li>Standardul internațional este <strong>La = 440 Hz</strong>; multe orchestre europene acordează la <strong>442 Hz</strong> (sau puțin peste 440). Diferența e de numai 8 cenți, dar se aude.</li>
 <li>Oboistul verifică La-ul cu acordorul, apoi îl ține lung, drept, <strong>fără vibrato</strong> și fără să-l „împingă”.</li></ul>
 <p>Când două sunete sunt aproape la fel de înalte, se aud <strong>bătăi</strong> – o unduire a volumului. Cu cât bătăile sunt mai rare, cu atât ești mai aproape. Antrenează-ți urechea mai jos.</p>
 <p class="note">Dacă La-ul tău e mereu jos: ancia e prea veche sau prea trasă afară, ori aerul e prea leneș. Dacă e mereu sus: muști ancia sau ai prea multă trestie în gură.</p>`,
@@ -21659,7 +21659,7 @@ ${[190, 230, 270, 372, 412, 452].map((x) => `<circle class="clarinet-ring" cx="$
       demo(el) { seqPlayer(el, PIECES[0].s, { bpm: 84, title: 'Odă bucuriei – în Re major', hint: 'Atinge orice notă ca să-i vezi digitația. Alte piese găsești în tabul „Piese”.' }); } },
     { id: 'acut', title: 'Registrul acut: La5–Do6 și clapa II de octavă', level: 3, minutes: 12,
       html: `<p>De la <strong>La5</strong> în sus intră în joc <strong>clapa II de octavă</strong>, clapa laterală de pe corpul superior. O apeși cu <strong>marginea arătătorului stâng</strong>, aproape de încheietura degetului, printr-o mică rotire a mâinii – vârful arătătorului rămâne pe clapa lui.</p>
-<table><tr><th>Nota</th><th>Digitație</th></tr><tr><td>La5</td><td>clapa II + stânga 1 2</td></tr><tr><td>Si♭5</td><td>clapa II + stânga 1 2 | dreapta 1</td></tr><tr><td>Si5</td><td>clapa II + stânga 1</td></tr><tr><td>Do6</td><td>clapa II + stânga 1 | dreapta 1</td></tr></table>
+<table><tr><th>Nota</th><th>Digitație</th></tr><tr><td>La5</td><td>clapa II + stânga 1 2</td></tr><tr><td>Si♭5</td><td>clapa II + stânga 1 | dreapta 1</td></tr><tr><td>Si5</td><td>clapa II + stânga 1</td></tr><tr><td>Do6</td><td>clapa II + stânga 2</td></tr></table>
 <p>Sunt aceleași digitații ca la La4–Do5, cu clapa II. Pe oboaiele cu sistem semiautomat (cele mai multe) degetul mare poate rămâne pe clapa I când apeși clapa II.</p>
 <ul><li>Aerul devine <strong>mai rapid și mai concentrat</strong>, dar buzele nu strâng. Gândește vocala „i”.</li>
 <li>Trecerea <strong>Sol5 ↔ La5</strong> schimbă clapa de octavă: exerseaz-o legat, foarte rar.</li>
@@ -22012,7 +22012,7 @@ ${[190, 230, 270, 372, 412, 452].map((x) => `<circle class="clarinet-ring" cx="$
     { id: 'oda', title: 'Odă bucuriei', by: 'L. van Beethoven, Simfonia a 9-a (1824)', bpm: 96,
       txt: 'D3 D3 Eb3 F3 | F3 Eb3 D3 C3 | Bb2 Bb2 C3 D3 | D3:1.5 C3:.5 C3:2 | D3 D3 Eb3 F3 | F3 Eb3 D3 C3 | Bb2 Bb2 C3 D3 | C3:1.5 Bb2:.5 Bb2:2 | C3 C3 D3 Bb2 | C3 D3:.5 Eb3:.5 D3 Bb2 | C3 D3:.5 Eb3:.5 D3 C3 | Bb2 C3 F2:2 | D3 D3 Eb3 F3 | F3 Eb3 D3 C3 | Bb2 Bb2 C3 D3 | C3:1.5 Bb2:.5 Bb2:2',
       tip: 'Doar cinci note în registrul mediu, plus un Fa grav în poziția 6. Atenție la drumul lung 4 → 6 (Re → Do): mișcă repede culisa, dar suflă egal.' },
-    { id: 'frate', title: 'Frère Jacques (Frate Ioane)', by: 'canon tradițional francez', bpm: 100,
+    { id: 'frate', title: 'Frère Jacques (Frate Iacob)', by: 'canon tradițional francez', bpm: 100,
       txt: 'Bb2 C3 D3 Bb2 | Bb2 C3 D3 Bb2 | D3 Eb3 F3:2 | D3 Eb3 F3:2 | F3:.5 G3:.5 F3:.5 Eb3:.5 D3 Bb2 | F3:.5 G3:.5 F3:.5 Eb3:.5 D3 Bb2 | Bb2 F2 Bb2:2 | Bb2 F2 Bb2:2',
       tip: 'Optimile din măsurile 5–6 cer limbă ușoară („da-da-da-da”) și mișcări scurte: 1 – 4 – 1 – 3.' },
     { id: 'sfintii', title: 'Când sfinții mărșăluiesc', by: 'spiritual tradițional american', bpm: 132,
@@ -22163,7 +22163,7 @@ ${[190, 230, 270, 372, 412, 452].map((x) => `<circle class="clarinet-ring" cx="$
           h('p.muted.small', 'Imită sirena cu buzele tale: întâi fără muștiuc, apoi cu el.')));
       } },
     { id: 'prima-nota', title: 'Prima notă: Fa sau Si♭', level: 1, minutes: 8,
-      html: `<p>Cu culisa în <b>poziția 1</b> (închisă), trombonul dă de la sine mai multe note. Cele mai ușoare pentru început sunt <b>Fa (F3)</b> și <b>Si♭ (B♭2)</b>, aflat o cvintă mai jos. Oricare iese prima e bună.</p>
+      html: `<p>Cu culisa în <b>poziția 1</b> (închisă), trombonul dă de la sine mai multe note. Cele mai ușoare pentru început sunt <b>Fa (F3)</b> și <b>Si♭ (B♭2)</b>, aflat o cvartă mai jos. Oricare iese prima e bună.</p>
 <ol><li>Inspiră larg pe gură.</li><li>Pune buzele ca la buzz și spune în muștiuc „<b>taaa</b>”: vârful limbii atinge gingia din spatele dinților de sus și se retrage, dând drumul aerului.</li><li>Ține sunetul 4 timpi, drept, fără să tremure și fără să crească sau să scadă.</li></ol>
 <ul><li>Dacă a ieșit o notă mai gravă decât Fa, e Si♭: relaxezi mai puțin buzele și sufli aer mai rapid ca să urci la Fa.</li><li>Dacă a ieșit una mai înaltă (Si♭ de sus), lasă falca puțin mai jos și gândește „tooo”.</li><li>Sunetul se termină <b>cu aerul</b>, nu cu limba („taaa”, nu „taaat”).</li></ul>
 <p class="note">Țintă pentru prima săptămână: Fa și Si♭ ținute câte 8 secunde, cu același volum de la început până la sfârșit.</p>`,
@@ -22229,10 +22229,10 @@ ${posTable()}
       html: `<p>Si♭ major este gama „de acasă” a trombonului. Are doi bemoli: <b>Si♭ și Mi♭</b>. Pe o octavă, de la Si♭2 la Si♭3:</p>
 <div class="scroll-x"><table><thead><tr><th>Nota</th>${scaleNotes.map((m) => '<td>' + ro(m) + '</td>').join('')}</tr></thead><tbody><tr><th>Poziția</th>${scaleNotes.map((m) => '<td><b>' + primary(m).p + '</b></td>').join('')}</tr></tbody></table></div>
 <p>Ține minte șirul: <b>${scaleNotes.map((m) => primary(m).p).join(' – ')}</b>.</p>
-<ul><li>Drumul cel mai lung este de la Si♭ (1) la Do (6): mișcă brațul hotărât, dar fără să smucești instrumentul.</li><li>De la Re (4) la Mi♭ (3) și de la La (2) la Si♭ (1) culisa vine <b>spre tine</b> în timp ce sunetul urcă.</li><li>Între Mi♭ (3) → Fa (1) și Fa (1) → Sol (4) se schimbă și armonica: buzele se strâng puțin.</li><li>Cântă gama rar, cu note lungi, apoi cu „da” legat. Urcă și coboară dintr-o singură respirație abia când intonația e sigură.</li></ul>`,
+<ul><li>Drumul cel mai lung este de la Si♭ (1) la Do (6): mișcă brațul hotărât, dar fără să smucești instrumentul.</li><li>De la Re (4) la Mi♭ (3) și de la La (2) la Si♭ (1) culisa vine <b>spre tine</b> în timp ce sunetul urcă.</li><li>Între Si♭ (1) → Do (6) și Fa (1) → Sol (4) se schimbă și armonica: buzele se strâng puțin.</li><li>Cântă gama rar, cu note lungi, apoi cu „da” legat. Urcă și coboară dintr-o singură respirație abia când intonația e sigură.</li></ul>`,
       demo(el) { const c = h('div.card'); el.append(c); songView(c, SCALE, { names: true }); } },
     { id: 'glissando', title: 'Glissando', level: 2, minutes: 6,
-      html: `<p>Trombonul este singurul instrument de alamă care poate aluneca lin între note: culisa e continuă. Efectul se numește <b>glissando</b> și se notează cu o linie oblică între două note.</p>
+      html: `<p>Trombonul este singurul instrument de alamă din orchestră care poate aluneca lin între note: culisa e continuă. Efectul se numește <b>glissando</b> și se notează cu o linie oblică între două note.</p>
 <ul><li>Un glissando adevărat se poate face doar <b>pe aceeași armonică</b>, deci cel mult pe distanța dintre pozițiile 1 și 7: o cvartă mărită (șase semitonuri). Exemplu: Si♭3 (poziția 1) → Mi3 (poziția 7).</li><li>Aerul rămâne <b>plin și constant</b> tot drumul; limba atacă doar prima notă. Dacă aerul slăbește, sunetul „cade” pe armonica de dedesubt.</li><li>Culisa se mișcă <b>egal</b>, pe toată durata notei, nu doar la sfârșit.</li><li>În sus (culisa vine spre tine) e nevoie de puțin mai mult aer spre final.</li></ul>
 <p>Glissando-ul e și un exercițiu excelent de intonație: oprește-te din alunecare exact pe o poziție și verifică după acul de cenți.</p>`,
       demo(el) {
@@ -24698,7 +24698,7 @@ ${posTable()}
 <p>De ce? Notele importante cad pe <b>tras</b>, în găurile joase, unde sună gros și se pot îndoi (bend). Iar acordul de bază, -1234, e chiar Sol major.</p>
 <p>Gama de blues în Sol (Sol, Si♭, Do, Re♭, Re, Fa, Sol):</p>
 <p class="muzicuta-tabtxt">-2 -3' 4 -4' -4 -5 6</p>
-<p>Două note cer bend (-3' și -4'). Până le înveți, folosește varianta fără bend-uri, care sună deja a blues: <b>-2 -3 4 -4 -5 6</b>.</p>
+<p>Două note cer bend (-3' și -4'). Până le înveți, folosește varianta fără bend-uri: <b>-2 -3 4 -4 -5 6</b>. Ea are Si natural (-3) în loc de Si♭, deci sună mai degrabă a pentatonică majoră cu Do și Fa, dar merge bine peste acordul de Sol.</p>
 <div class="note">În poziția 1 nota de bază e suflată (4). În poziția a 2-a e trasă (-2). Aceeași notă Sol există și la 3 suflat – folosește-o când ai nevoie să scapi de aer.</div>`),
       demo(el) { tabPlayer(el, [
         { title: 'Fără bend-uri', tab: T('-2 -3 4 -4 -5 6:2 6 -5 -4 4 -3 -2:2'), bpm: 92 },
@@ -25094,7 +25094,7 @@ ${posTable()}
       src: "D5 D5 A5 A5 | B5 B5 A5:2 ' | G5 G5 F#5 F#5 | E5 E5 D5:2 ' | A5 A5 G5 G5 | F#5 F#5 E5:2 ' | A5 A5 G5 G5 | F#5 F#5 E5:2 ' | D5 D5 A5 A5 | B5 B5 A5:2 ' | G5 G5 F#5 F#5 | E5 E5 D5:2" },
     oda: { title: '„Odă bucuriei” (Beethoven)', bpm: 100, sub: 'Tema din Simfonia a IX-a de L. van Beethoven (1824, domeniu public) – primele două fraze. Re major, de la Re la La.',
       src: "F#5 F#5 G5 A5 | A5 G5 F#5 E5 | D5 D5 E5 F#5 | F#5:1.5 E5:.5 E5:2 ' | F#5 F#5 G5 A5 | A5 G5 F#5 E5 | D5 D5 E5 F#5 | E5:1.5 D5:.5 D5:2" },
-    frate: { title: '„Frère Jacques” (Frate Ioane)', bpm: 104, sub: 'Canon francez tradițional (domeniu public), în Sol major: folosește Do natural în furculiță și urcă în octava a doua.',
+    frate: { title: '„Frère Jacques” (Frate Iacob)', bpm: 104, sub: 'Canon francez tradițional (domeniu public), în Sol major: folosește Do natural în furculiță și urcă în octava a doua.',
       src: "G5 A5 B5 G5 | G5 A5 B5 G5 ' | B5 C6 D6:2 ' | B5 C6 D6:2 ' | D6:.5 E6:.5 D6:.5 C6:.5 B5 G5 | D6:.5 E6:.5 D6:.5 C6:.5 B5 G5 ' | G5 D5 G5:2 | G5 D5 G5:2" },
     doina: { title: 'Motiv original în stil de doină', bpm: 66, sub: 'Motiv ORIGINAL, scris pentru această lecție în stilul unei doine (nu este o melodie culeasă din folclor). Mod de Mi cu notele fluierului în Re; cântă-l liber, fără grabă, cu ornamente.',
       src: "B5:3:mord A5 G5 A5:1:cut B5:2 ' | D6:3 B5 A5:2:cut G5 F#5 ' | G5 A5 B5 A5:1:cut G5 F#5 E5:4:tril ' | E5 F#5:1:gl G5:2 F#5 E5:1:cut D5 E5:5" },
@@ -25210,7 +25210,7 @@ ${posTable()}
       '<h3>Familia fluierelor</h3><ul>' +
       '<li><strong>Fluier cu dop</strong> – cel din acest curs.</li>' +
       '<li><strong>Fluier fără dop</strong> – un tub deschis la ambele capete; sunetul se formează din buze, pe marginea tubului, ceea ce cere mai mult exercițiu.</li>' +
-      '<li><strong>Caval</strong> – fluier lung, cu sunet grav și cald, cu 5 găuri grupate 2 + 3.</li>' +
+      '<li><strong>Caval</strong> – fluier lung, fără dop, cu sunet grav și cald, suflat peste marginea tubului.</li>' +
       '<li><strong>Tilincă</strong> – tub fără nicio gaură pentru degete; melodia se face numai din armonice, schimbând tăria suflului și astupând sau lăsând liber capătul de jos.</li></ul>' +
       '<p class="note">Fluierul din lecții este <strong>în Re</strong>: cu toate găurile acoperite sună Re, iar ridicând degetele pe rând obții gama Re major. Există fluiere în multe tonalități (Do, Sol, La și altele) – mai lungi sună mai jos, mai scurte mai sus – dar <strong>digitațiile relative sunt aceleași</strong>, așa că tot ce înveți aici se mută pe orice fluier cu 6 găuri.</p>' },
     { id: 'tinuta', title: 'Cum ții fluierul', level: 1, minutes: 5, demo: demoHold, html:
@@ -25267,7 +25267,7 @@ ${posTable()}
       '<li>Sol, La, Si: suflu blând. Do: furculiță.</li>' +
       '<li>De la Re acut în sus: suflu tare, aceleași degete ca în octava de jos.</li>' +
       '<li>Trecerea Do → Re acut e comodă: din furculiță mai adaugi doar cele trei degete ale mâinii drepte.</li></ul>' +
-      '<p>Canonul „Frère Jacques” („Frate Ioane”) folosește exact aceste note, plus un Re grav la sfârșit.</p>' },
+      '<p>Canonul „Frère Jacques” („Frate Iacob”) folosește exact aceste note, plus un Re grav la sfârșit.</p>' },
     { id: 'respiratie', title: 'Respirația în frază', level: 2, minutes: 8, demo(el) { player(el, [T.frazare]); }, html:
       '<p>O melodie este alcătuită din fraze, la fel ca vorbirea. Respirația se face <strong>între fraze</strong>, nu la întâmplare și nu când rămâi fără aer.</p><ul>' +
       '<li>Inspiră <strong>pe gură</strong>, repede și fără zgomot, lăsând abdomenul să se umfle; umerii nu se ridică.</li>' +
@@ -25854,7 +25854,7 @@ ${posTable()}
   const SONGS = [
     { id: 'oda', title: 'Odă bucuriei', by: 'Ludwig van Beethoven, tema din Simfonia a IX-a (1824)', bpm: 100, range: 'Do5–Sol5, numai mâna dreaptă se mișcă',
       notes: parse('E5 E5 F5 G5 |G5 F5 E5 D5 |C5 C5 D5 E5 |E5:1.5 D5:.5 D5:2 |E5 E5 F5 G5 |G5 F5 E5 D5 |C5 C5 D5 E5 |D5:1.5 C5:.5 C5:2') },
-    { id: 'frate', title: 'Frate Ioane (Frère Jacques)', by: 'canon tradițional francez, în Sol major', bpm: 104, range: 'Re5–Mi6, cu degetele mari la Re6 și Mi6',
+    { id: 'frate', title: 'Frate Iacob (Frère Jacques)', by: 'canon tradițional francez, în Sol major', bpm: 104, range: 'Re5–Mi6, cu degetele mari la Re6 și Mi6',
       notes: parse('G5 A5 B5 G5 |G5 A5 B5 G5 |B5 C6 D6:2 |B5 C6 D6:2 |D6:.5 E6:.5 D6:.5 C6:.5 B5 G5 |D6:.5 E6:.5 D6:.5 C6:.5 B5 G5 |G5 D5 G5:2 |G5 D5 G5:2') },
     { id: 'grace', title: 'Amazing Grace', by: 'melodie tradițională („New Britain”, 1829), în Fa major, măsura de 3/4', bpm: 92, range: 'Do5–Do6, fără Si♭',
       notes: parse('C5 |F5:2 A5:.5 F5:.5 |A5:2 G5 |F5:2 D5 |C5:2 C5 |F5:2 A5:.5 F5:.5 |A5:2 G5 |C6:3 |C6:2 A5 |C6:1.5 A5:.5 C6:.5 A5:.5 |F5:2 C5 |D5:1.5 F5:.5 F5:.5 D5:.5 |C5:2 C5 |F5:2 A5:.5 F5:.5 |A5:2 G5 |F5:3') },
@@ -26113,7 +26113,7 @@ ${posTable()}
 <li><strong>Fa6</strong>: și degetul mic stâng – toate găurile sunt deschise.</li></ul>
 <h3>Cine mai ține instrumentul?</h3>
 <p>La Fa6 nicio gaură nu mai e acoperită, deci ocarina trebuie prinsă în <strong>puncte de sprijin</strong> pregătite din timp:</p>
-<ol><li><strong>Degetul mic drept</strong> se așază pe coadă, dincolo de gaura lui, imediat ce a devenit liber (practic de la Sol5 în sus).</li>
+<ol><li><strong>Degetul mic drept</strong> se așază pe coadă, dincolo de gaura lui, imediat ce a devenit liber (practic de la Re5 în sus).</li>
 <li><strong>Arătătorul stâng</strong>, după ce se ridică pentru Do6, se sprijină pe corp, lângă gaura lui.</li>
 <li><strong>Degetele mari</strong> nu pleacă în aer: se rostogolesc sau alunecă de pe gaură și rămân lipite de corp, dedesubt.</li>
 <li>Muștiucul rămâne rezemat pe buza de jos.</li></ol>
@@ -26136,7 +26136,7 @@ ${posTable()}
 <table><thead><tr><th>Notă</th><th>Digitație</th></tr></thead><tbody>
 <tr><td><strong>Fa♯5</strong> (F♯5) = Sol♭5</td><td>ca Sol5, dar cu <em>mijlociul drept</em> pus la loc (arătătorul drept rămâne ridicat)</td></tr>
 <tr><td><strong>Si♭5</strong> (B♭5) = La♯5</td><td>ca Si5, dar cu <em>inelarul stâng</em> pus la loc (mijlociul stâng rămâne ridicat)</td></tr></tbody></table>
-<p>Cu Fa♯ poți cânta în Sol major și Re major; cu Si♭, în Fa major. Găurile nu au aceeași mărime, așa că o digitație încrucișată nimerește rareori perfect: <strong>corectează din suflu</strong>, cu acordorul în față.</p>
+<p>Cu Fa♯ poți cânta în Sol major; cu Si♭, în Fa major. Găurile nu au aceeași mărime, așa că o digitație încrucișată nimerește rareori perfect: <strong>corectează din suflu</strong>, cu acordorul în față.</p>
 <p class="note">Celelalte alterații (Do♯, Re♯/Mi♭, Sol♯/La♭ și cele din registrul acut) diferă mai mult de la un producător la altul. Pentru ele, ia digitațiile din fișa instrumentului tău.</p>`,
       demo(el) { explorer(el, [77, 78, 79, 81, 82, 83], { start: 79, seq: [79, 78, 79, 78, 77, 78, 79, 83, 82, 83, 82, 81, 82, 83], seqLabel: 'Redă Sol–Fa♯ și Si–Si♭', bpm: 76 }); } },
     { id: 'piesa', title: 'Prima piesă: Odă bucuriei', level: 2, minutes: 12,
@@ -26964,7 +26964,7 @@ ${posTable()}
 <p><b>Numerotare:</b> de la stânga la dreapta, 1 și 2 în mâna stângă, 3 și 4 în mâna dreaptă. Baghetele 2 și 3 (din interior) cântă de obicei melodia.</p>
 <p><b>Prize:</b></p>
 <ul><li><b>Încrucișată tradițională</b> – cozile se încrucișează în palmă; simplă și robustă.</li>
-<li><b>Burton</b> – tot încrucișată, cu bagheta exterioară deasupra; foarte folosită la vibrafon.</li>
+<li><b>Burton</b> – variantă a prizei încrucișate; foarte folosită la vibrafon.</li>
 <li><b>Stevens</b> – cozile nu se ating; fiecare baghetă se mișcă independent; standard la marimba.</li></ul>
 <p><b>Tipuri de lovituri</b> (după Leigh Howard Stevens):</p>
 <ul><li><b>dublă verticală</b> – ambele baghete ale unei mâini lovesc deodată (acorduri);</li>
@@ -28026,7 +28026,7 @@ button.cajon-c.hand { height: 30px; }
     P('sais', 'Șaisprezecimi cu note fantomă', 'BtttStttBtBtSttt', { bpm: 72, desc: 'Mâinile alternează fără oprire D S D S. Doar basul și slap-ul se aud tare; restul sunt tip-uri abia atinse.' }),
     P('balada', 'Baladă (half-time)', 'B.t.t.t.S.t.t.B.', { bpm: 70, desc: 'Un singur slap pe măsură, pe timpul 3. Ritmul pare de două ori mai lent, deși tempoul e același.' }),
     P('funk', 'Groove sincopat', 'B.tBS.tt.BB.S.tB', { bpm: 84, desc: 'Basuri pe șaisprezecimi neaccentuate; slap-ul pe 2 și 4 ține ritmul la locul lui. Exersează întâi rar.' }),
-    P('tangos', 'Tangos flamenco (simplificat)', 't.B.S.t.B.B.S.t.', { bpm: 90, desc: 'Compas de 4 timpi în care timpul 1 e slab (aici doar un tip), iar greutatea cade pe 2, 3 și 4. O formă de bază; cajoneros folosesc multe variante.' }),
+    P('tangos', 'Tangos flamenco (simplificat)', 't.B.S.t.B.B.S.t.', { bpm: 90, desc: 'Compas de 4 timpi, simplificat: pe 1 doar un tip, basuri pe „1 și” și pe 3 (plus „3 și”), slap pe 2 și 4. O formă de bază; cajoneros folosesc multe variante.' }),
     P('rumba', 'Rumba flamenca (simplificat)', 'B.tS.tB.B.t.S.t.', { bpm: 96, desc: 'Prima jumătate grupează șaisprezecimile 3 + 3 + 2 (accente pe 1, pe „a”-ul lui 1 și pe „2 și”), ca mâna dreaptă a chitaristului de rumba. O formă de bază, nu singura.' }),
     P('sase', 'Ritm în 6/8', 'BttSttBtBStt', { spb: 3, bpm: 60, unit: 'BPM (pătrime cu punct)', desc: 'Două măsuri de 6/8, câte șase optimi fiecare, simțite în doi timpi mari: bas pe 1, slap pe 4. În a doua măsură apare un bas în plus pe 3.' }),
     P('buleria', 'Bulería – compasul de 12 (concept)', 'SttSttStStSt', { spb: 1, bpm: 170, block: 6, bar: 12, unit: 'numărători/min', labels: ['12', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11'],
@@ -28492,7 +28492,7 @@ button.cajon-c.hand { height: 30px; }
     { id: 'bas', title: 'Basul (B)', level: 1, minutes: 8, html: `
 <p><strong>Basul</strong> este sunetul grav al cajonului și ține locul tobei mari. Îl notăm cu <strong>B</strong>.</p>
 <ul>
-<li><strong>Unde:</strong> în partea de sus a tapei, pe mijloc, cam la 10–15 cm sub marginea de sus. Nu în centrul geometric al feței – acolo ar trebui să te apleci, iar sunetul nu e mai bun.</li>
+<li><strong>Unde:</strong> în partea de sus a tapei, pe mijloc, cam la 10–15 cm sub marginea de sus. Adică puțin deasupra centrului feței, unde mâna ajunge natural fără să te apleci.</li>
 <li><strong>Cu ce:</strong> cu toată palma și cu degetele apropiate, mâna plată.</li>
 <li><strong>Cum:</strong> mișcarea pornește din antebraț; mâna lovește și se retrage imediat, ca tapa să vibreze liber. Dacă rămâi pe lemn, basul iese scurt și mort.</li>
 </ul>
@@ -28605,7 +28605,7 @@ button.cajon-c.hand { height: 30px; }
     { id: 'flamenco', title: 'Flamenco în 4 timpi: tangos și rumba', level: 3, minutes: 12, html: `
 <p>Flamencoul este organizat în <em>palos</em> (stiluri), fiecare cu ciclul lui ritmic, numit <strong>compás</strong>. Două dintre ele sunt în patru timpi și sunt cele mai accesibile pentru început.</p>
 <h3>Tangos</h3>
-<p><em>Tangos flamencos</em> (fără legătură cu tangoul argentinian) au un compás de 4 timpi în care <strong>timpul 1 este slab sau tăcut</strong>, iar greutatea cade pe 2, 3 și 4. Palmele bat adesea „(pauză) – 2 – 3 – 4”. În tiparul de aici, pe 1 este doar un tip, basul intră pe „1 și” și pe 3, iar slap-ul pe 2 și 4.</p>
+<p><em>Tangos flamencos</em> (diferite de tangoul argentinian) au un compás de 4 timpi, într-un mers viu și săltat. Accentele diferă mult după cântăreț, dansator și chitarist. În tiparul de aici, pe 1 este doar un tip, basul intră pe „1 și” și pe 3, iar slap-ul pe 2 și 4.</p>
 <h3>Rumba flamenca</h3>
 <p>Rumba este veselă, dansantă și tot în 4/4. Farmecul ei vine din gruparea <strong>3 + 3 + 2</strong> a celor opt optimi ale măsurii (sau a șaisprezecimilor dintr-o jumătate de măsură), aceeași pe care o bate chitara de rumba. În tiparul nostru accentele cad pe 1, pe „a”-ul lui 1 și pe „2 și”, apoi a doua jumătate e mai simplă: bas pe 3, slap pe 4.</p>
 <div class="note">Ambele tipare sunt forme de bază, simplificate. Cajoneros de flamenco le variază continuu și urmăresc chitara, cântul și dansul. Scopul tău acum este să simți unde cad accentele și să le poți bate curat, în buclă.</div>
@@ -28619,7 +28619,7 @@ button.cajon-c.hand { height: 30px; }
 <ol>
 <li>Numără cu voce tare de la 12 la 11 și bate din palme doar pe accente.</li>
 <li>Cântă scheletul pe cajon, rar (120–140 numărători pe minut).</li>
-<li>Ascultă înregistrări de bulerías și încearcă să găsești accentul de pe 12 și pe cel de pe 10, după care urmează de obicei o scurtă respirație.</li>
+<li>Ascultă înregistrări de bulerías și încearcă să găsești accentele de pe 12, 3, 6, 8 și 10.</li>
 </ol>
 <div class="note">Bulería adevărată are multe variante de accentuare, contratimpi și semnale între muzicieni; se învață ascultând și cântând cu alții. Ia tiparul de mai jos drept o hartă, nu drept regulă.</div>`,
       demo: demoPat([byId('buleria')], { title: 'Scheletul compasului de 12' }) },
@@ -29180,7 +29180,7 @@ ${pat('1 e și a 2 e și a\nS .  . S S .  T T\nd      s d    d s')}
 <li><strong>În mijloc:</strong> chemarea poate anunța și o schimbare – alt pas de dans, o pauză comună, o parte nouă.</li>
 </ul>
 <p>O formă de chemare în 4/4, des predată începătorilor:</p>
-${pat('1 e și a 2 e și a 3 e și a 4 e și a\nfT . T T . T  . T T .  . . . .  . .')}
+${pat('1 e și a 2 e și a 3 e și a 4 e și a\nfT . T T . T  . T T .  . . . .  . . .')}
 <p><strong>fT</strong> înseamnă ton cu apogiatură (<em>flam</em>): cele două mâini lovesc aproape în același timp, una cu o clipă înaintea celeilalte – „tra”. Restul măsurii este liniște: în ea respiri și te pregătești să intri.</p>
 <p>În demonstrație: „Pornește cu chemare” cântă chemarea, apoi intră acompaniamentul. Cât merge ritmul, „Oprește cu chemare” o cântă din nou la începutul măsurii următoare, iar ritmul se încheie pe timpul 1.</p>
 <p class="note">Versiune de învățare simplificată: chemarea diferă de la ritm la ritm și de la un profesor la altul. Important este mecanismul – asculți semnalul și reacționezi la el fără să te oprești din numărat.</p>`,
@@ -29192,10 +29192,10 @@ ${pat('1 e și a 2 e și a 3 e și a 4 e și a\nfT . T T . T  . T T .  . . . .  
 <p>Farmecul muzicii de djembe vine din <strong>suprapunere</strong>: două tipare simple, cântate deodată, dau o melodie pe care niciunul nu o cântă singur.</p>
 <p>Al doilea acompaniament de învățat:</p>
 ${pat('1 e și a 2 e și a\nT .  T T S .  . S\nd    d s d      s')}
-<p>Cu vocea: <em>„go · go do pa · · ta”</em>. Observă că este rudă cu primul: aceleași două celule, în ordine inversă.</p>
+<p>Cu vocea: <em>„go · go do pa · · ta”</em>. Observă că este rudă cu primul: celule asemănătoare (slap – pauză – pauză – slap și o grupare de tonuri), în ordine inversă.</p>
 <p>Puse unul peste altul:</p>
 ${pat('Djembe 1   S . . S S . T T\nDjembe 2   T . T T S . . S')}
-<p>Tonurile unuia cad în golurile celuilalt, iar slap-urile se întâlnesc pe timpul 2 și pe ultimul pas. Ascultă „melodia” de tonuri care trece de la o tobă la alta.</p>
+<p>Tonurile unuia cad în golurile celuilalt, iar slap-urile se întâlnesc pe timpul 2. Ascultă „melodia” de tonuri care trece de la o tobă la alta.</p>
 <p>Exercițiu în trei pași, cu grila de mai jos:</p>
 <ol>
 <li>Lasă ambele voci active și doar ascultă. Cântă cu vocea când una, când cealaltă.</li>
@@ -30060,7 +30060,7 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
   }
 
   function fingerTab(el) {
-    el.append(h('div.prose', { html: '<h3>Principiul digitației</h3><p>Fagotul are un tub conic foarte lung, îndoit în două. Notele se schimbă acoperind <b>șapte orificii</b> cu degetele și apăsând <b>clape</b>. Spre deosebire de multe alte instrumente, se folosesc <b>ambele degete mari</b>: degetul mare stâng are multe clape, cel drept are și el clape. Cu cât mai multe orificii sunt acoperite, cu atât sunetul coboară.</p>' }));
+    el.append(h('div.prose', { html: '<h3>Principiul digitației</h3><p>Fagotul are un tub conic foarte lung, îndoit în două. Notele se schimbă acoperind <b>orificii</b> cu degetele și apăsând <b>clape</b>. Spre deosebire de multe alte instrumente, se folosesc <b>ambele degete mari</b>: degetul mare stâng are multe clape, cel drept are și el clape. Cu cât mai multe orificii sunt acoperite, cu atât sunetul coboară.</p>' }));
     holesDemo(el);
     el.append(h('div.note', { html: '<b>Despre digitațiile reale.</b> Aici nu desenăm clapele, pentru că digitațiile complete ale fagotului sunt numeroase și depind de modelul instrumentului. Folosește o fișă de digitații oficială și un profesor.' }));
     el.append(h('div.prose', { html: '<h3>Note de pornire</h3><p>Mulți profesori încep cu note din registrul mediu-grav, la care sunt acoperite mai multe degete, de exemplu <b>Do3</b> sau <b>Fa3</b>. Metodele diferă: alege nota cu care începe profesorul tău. Notele mai sus și mai jos de ele apar treptat, prin alte combinații de degete și clape, pe care le înveți din fișă, cu instrumentul în mână.</p>' }));
@@ -30096,9 +30096,9 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
     { id: 'note-lungi', title: 'Note lungi cu cronometru', level: 1, minutes: 8,
       html: '<p>Nota lungă este exercițiul de bază: sunet egal, fără tremur. Ține apăsat butonul pentru a auzi nota și cronometrează-ți suflul. Scopul nu e să bați recorduri cu orice preț, ci să ții un sunet egal fără încordare.</p>', demo: holdTimer },
     { id: 'digitatii', title: 'Digitația: principiul', level: 1, minutes: 7,
-      html: '<p>Fagotul se cântă cu <b>șapte orificii acoperite</b> și mai multe <b>clape</b>, folosind ambele degete mari. Iată o ilustrare simplificată a principiului „mai multe orificii acoperite = sunet mai grav”. Este doar o schemă didactică: digitațiile reale se învață din fișa oficială și de la profesor, <b>nu</b> din această ilustrare.</p>', demo: holesDemo },
+      html: '<p>Fagotul se cântă acoperind <b>orificii</b> cu degetele și acționând multe <b>clape</b>, folosind ambele degete mari. Iată o ilustrare simplificată a principiului „mai multe orificii acoperite = sunet mai grav”. Este doar o schemă didactică: digitațiile reale se învață din fișa oficială și de la profesor, <b>nu</b> din această ilustrare.</p>', demo: holesDemo },
     { id: 'registre', title: 'Registrele fagotului', level: 2, minutes: 7,
-      html: '<p>Fagotul acoperă peste patru octave. Registrul <b>grav</b> are un sunet profund, <b>mijlocul</b> este cald și cântabil, iar <b>registrul acut</b> este mai subțire și mai intens. Ascultă diferențele; limitele exacte diferă între metode.</p>', demo: registerDemo },
+      html: '<p>Fagotul acoperă aproape patru octave (de la Si♭1 la Mi5 sunt trei octave și o cvintă). Registrul <b>grav</b> are un sunet profund, <b>mijlocul</b> este cald și cântabil, iar <b>registrul acut</b> este mai subțire și mai intens. Ascultă diferențele; limitele exacte diferă între metode.</p>', demo: registerDemo },
     { id: 'chei', title: 'Cheia Fa, cheia Do pe linia 4 și cheia Sol', level: 2, minutes: 10,
       html: '<p>Fagotul folosește mai multe chei ca să evite prea multe linii ajutătoare: <b>cheia Fa</b> pentru grav și mediu; <b>cheia Do pe linia a 4-a</b> (cheia de tenor) pentru registrul mediu-acut; <b>cheia Sol</b> pentru registrul acut, mai rar. În portativele din aplicație, cheile sunt stilizate ca litere (F, C, G), de la care provin simbolurile clasice. Culoarea, forma sau poziția lor te ajută să le recunoști: cheia Do arată linia pe care stă Do-ul central.</p><p>Aceeași notă poate fi scrisă diferit în fiecare cheie. Alege una și compară.</p>', demo: clefsDemo },
     { id: 'citire', title: 'Joc de citire în chei', level: 2, minutes: 10,
@@ -31065,7 +31065,7 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
   const lessons = [
     {
       id: 'ce-este', title: 'Ce este cavalul', level: 1, minutes: 5,
-      html: `<p>Cavalul este un <b>flaut de capăt, fără dop</b>: un tub lung (în jur de 60–70 cm la un caval în Re), de obicei din lemn, deschis la ambele capete, cu <b>cinci găuri pentru degete</b>. Unele variante au și o gaură în plus; aici folosim modelul simplu cu cinci.</p>
+      html: `<p>Cavalul este un <b>flaut de capăt, fără dop</b>: un tub lung (de ordinul a 60 cm la un caval în Re; lungimea variază), de obicei din lemn, deschis la ambele capete, cu <b>cinci găuri pentru degete</b>. Unele variante au și o gaură în plus; aici folosim modelul simplu cu cinci.</p>
 <p>Se ține <b>oblic</b> și se suflă <b>peste muchia</b> capătului de sus, ca la un flaut de capăt: jetul de aer se rupe de muchie și pune coloana de aer din tub în vibrație.</p>
 <ul><li><b>Fluierul</b> are un dop (canal de aer) care îndreaptă jetul spre muchie; cavalul nu are, așa că tu trebuie să dirijezi aerul cu buzele.</li><li><b>Naiul</b> are mai multe tuburi, închise jos, fiecare cu o singură notă; cavalul are un singur tub deschis, iar notele se schimbă din degete.</li></ul>
 <p>Există cavale în multe tonalități. În aplicație folosim un <b>caval în Re</b>: Re este nota cu toate găurile acoperite. Digitațiile sunt un <b>model didactic</b>; la instrumentul tău ele pot diferi, așa că verifică-le cu profesorul sau cu meșterul care l-a făcut. În muzica populară din Balcani cavalul apare mai ales în melodii cântate liber, cu mult ornament.</p>`,
@@ -31693,7 +31693,7 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
       pardas: ['Pardas (tastele)', 'Taste mobile și curbate, din metal, legate de gât cu ață; se mută ca să se potrivească raga.'],
       jawari: ['Jawari (podețul)', 'Podul coardelor, cu suprafața ușor curbată; face coardele să „bâzâie” ușor, sunetul caracteristic.'],
       tarab: ['Tarab (coarde simpatice)', 'Coarde care nu se ciupesc: stau sub taste și vibrează de la sine când se cântă note înrudite.'],
-      chikari: ['Chikari', 'Câteva coarde laterale, mai groase, ciupite cu degetul mic al mâinii drepte pentru ritm și ca drone.'],
+      chikari: ['Chikari', 'Câteva coarde laterale (de obicei acordate la Sa și Pa), ciupite cu degetul mic al mâinii drepte pentru ritm și ca drone.'],
       mizrab: ['Mizrab', 'Plectrul de sârmă purtat pe arătătorul mâinii drepte. Nu e desenat aici.'],
     };
     const svg = sv('svg', { viewBox: '0 0 600 150', width: '100%', role: 'img', 'aria-label': 'Schemă simplificată de sitar' }); svg.style.maxWidth = '720px';
@@ -32497,7 +32497,7 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
       id: 'grif', title: 'Gâtul fără taste: intonație și repere în cenți', level: 1, minutes: 9,
       html: P('Pe un oud nu există taste: poziția degetului decide cât de înalt sună nota. Distanțele se măsoară în <b>cenți</b>: 100 cenți = un semiton temperat, 200 = un ton, 1200 = o octavă, iar 50 cenți = un sfert de ton.') +
         P('Repere utile: jumătatea lungimii vibrante dă octava. Pe măsură ce urci, distanțele dintre note scad (de aceea pozițiile nu sunt egal depărtate). Tot ce faci aici este „după ureche”: compară mereu cu o coardă liberă sau cu o dronă.') +
-        '<ul><li>Pe o coardă, 700 cenți (cvinta) sunt cam la o treime din lungimea vibrantă.</li><li>Dacă nota sună prea joasă, mută degetul puțin spre pod; dacă sună prea înaltă, spre prag.</li><li>Un ajutor: ascultă „bătăile” cu coarda liberă vecină când vrei un unison sau o cvartă.</li></ul>',
+        '<ul><li>Pe o coardă, 700 cenți (cvinta) cad cam la o treime din lungimea vibrantă, măsurată de la prag.</li><li>Dacă nota sună prea joasă, mută degetul puțin spre pod; dacă sună prea înaltă, spre prag.</li><li>Un ajutor: ascultă „bătăile” cu coarda liberă vecină când vrei un unison sau o cvartă.</li></ul>',
       demo(el) {
         let ci = 3, c = 0, tone = null;
         const out = h('div.oud-read'), r = rng(0, 700, 0, 1, 'Poziția degetului în cenți', (v) => { c = v; upd(); });
@@ -32678,11 +32678,11 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
   ];
 
   /* ------------------------------------------------------------------ sunet */
-  // Corurile 1–2 au o coardă în octavă, deci sună dublat; corurile 3–4 sunt în unison.
+  // Corurile 1–2 au o coardă în octavă superioară, deci sună dublat; corurile 3–4 sunt în unison.
   function pn(ci, fret, when, gain, dur) {
     const m = OPEN[ci] + fret, d = dur || 1.6, g = gain == null ? 0.4 : gain;
     A.pluck(M.freq(m), { when: when, dur: d, bright: 0.9, gain: g });
-    if (ci < 2) A.pluck(M.freq(m - 12), { when: when, dur: d, bright: 0.8, gain: g * 0.7 });
+    if (ci < 2) A.pluck(M.freq(m + 12), { when: when, dur: d, bright: 0.8, gain: g * 0.7 });
     else A.pluck(M.freq(m) * 1.002, { when: when, dur: d, bright: 0.85, gain: g * 0.45 });
   }
   function pnMidi(midi, ci, when, gain, dur) { pn(ci, midi - OPEN[ci], when, gain, dur); }
@@ -33044,7 +33044,7 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
   }
   function demoTuning(el) {
     const info = h('p.small', 'Apasă un cor ca să-l auzi (cele două corzi împreună).');
-    const row = h('div.row', CN.map((n, i) => h('button.btn', { type: 'button', style: { minWidth: '88px', minHeight: '56px', flexDirection: 'column' }, onclick: () => { pn(i, 0, A.now(), 0.55, 2); info.textContent = 'Corul ' + (i + 1) + ': ' + n + ' (' + CI[i] + (i < 2 ? ') + octava inferioară' : ') + coardă în unison') + '.'; } }, h('b', n), h('small.muted', CI[i]))));
+    const row = h('div.row', CN.map((n, i) => h('button.btn', { type: 'button', style: { minWidth: '88px', minHeight: '56px', flexDirection: 'column' }, onclick: () => { pn(i, 0, A.now(), 0.55, 2); info.textContent = 'Corul ' + (i + 1) + ': ' + n + ' (' + CI[i] + (i < 2 ? ') + octava superioară' : ') + coardă în unison') + '.'; } }, h('b', n), h('small.muted', CI[i]))));
     const rel = [[0, 5, 1, 'Corul 1, tasta 5 = Fa = corul 2 liber'], [1, 4, 2, 'Corul 2, tasta 4 = La = corul 3 liber'], [2, 5, 3, 'Corul 3, tasta 5 = Re = corul 4 liber']];
     el.append(h('div.card', h('h4', 'Corurile libere'), row, info),
       h('div.card', h('h4', 'Verifică acordajul „5 – 4 – 5”'), h('p.muted.small', 'Apasă un buton: auzi nota de pe tastă, apoi corul următor liber. Trebuie să sune identic.'),
@@ -33091,7 +33091,7 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
   const LESSONS = [
     {
       id: 'instrument', title: 'Bouzouki: instrumentul și părțile lui', level: 1, minutes: 6,
-      html: '<p>Bouzouki-ul este o lăută cu gât lung și taste, cu cutia de rezonanță <b>bombată</b>. Se cântă cu o pană (plectru) și este asociat în special cu muzica populară greacă.</p><p>Varianta modernă are <b>opt corzi grupate în patru coruri duble</b> (tetrachordo). Există și bouzouki tradițional cu <b>trei coruri</b> (trihordo), acordat Re–La–Re. În acest curs folosim varianta cu patru coruri, în acordajul <b>Do–Fa–La–Re</b>, ca la o chitară în care ai folosi doar primele patru coarde. Dacă profesorul tău folosește alt acordaj, schimbă-l: diagramele de aici nu mai sunt valabile.</p><p>Numerotăm corurile de la cel mai grav (Do) la cel mai subțire (Re): <b>cor 1 = Do, cor 2 = Fa, cor 3 = La, cor 4 = Re</b>.</p>',
+      html: '<p>Bouzouki-ul este o lăută cu gât lung și taste, cu cutia de rezonanță <b>bombată</b>. Se cântă cu o pană (plectru) și este asociat în special cu muzica populară greacă.</p><p>Varianta modernă are <b>opt corzi grupate în patru coruri duble</b> (tetrachordo). Există și bouzouki tradițional cu <b>trei coruri</b> (trihordo), acordat Re–La–Re. În acest curs folosim varianta cu patru coruri, în acordajul <b>Do–Fa–La–Re</b>, ca pe cele patru coarde subțiri ale chitarei (Re–Sol–Si–Mi), ca tipar de intervale. Dacă profesorul tău folosește alt acordaj, schimbă-l: diagramele de aici nu mai sunt valabile.</p><p>Numerotăm corurile de la cel mai grav (Do) la cel mai subțire (Re): <b>cor 1 = Do, cor 2 = Fa, cor 3 = La, cor 4 = Re</b>.</p>',
       demo: partsDemo,
     },
     {
@@ -33101,7 +33101,7 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
     },
     {
       id: 'acordare', title: 'Acordarea: Do–Fa–La–Re', level: 1, minutes: 7,
-      html: '<p>Acordajul ales: <b>Do (C4) – Fa (F4) – La (A4) – Re (D5)</b>. Intervalele dintre coruri: cvartă – terță – cvartă (la fel ca primele patru coarde ale unei chitare). La corurile 1 și 2 a doua coardă este acordată în <b>octavă</b> mai jos; la 3 și 4 ambele corzi sunt în unison.</p><p>Aceasta este o simplificare practică: există variante (de exemplu trihordo Re–La–Re) și alți profesori preferă altă înălțime absolută. Important este să păstrezi intervalele.</p><p>Verificare: tasta 5 de pe un cor = coarda liberă a corului următor, cu o singură excepție: între corul 2 și 3 este tasta 4. De aceea spunem „5 – 4 – 5”.</p>',
+      html: '<p>Acordajul ales: <b>Do (C4) – Fa (F4) – La (A4) – Re (D5)</b>. Intervalele dintre coruri: cvartă – terță – cvartă (la fel ca la cele patru coarde subțiri ale chitarei: Re–Sol–Si–Mi). La corurile 1 și 2 a doua coardă (subțire) este acordată în <b>octavă</b> mai sus; la 3 și 4 ambele corzi sunt în unison. Notele sunt scrise aici cu o octavă mai sus decât sună de obicei pe instrumentul real (Do3 Fa3 La3 Re4).</p><p>Aceasta este o simplificare practică: există variante (de exemplu trihordo Re–La–Re) și alți profesori preferă altă înălțime absolută. Important este să păstrezi intervalele.</p><p>Verificare: tasta 5 de pe un cor = coarda liberă a corului următor, cu o singură excepție: între corul 2 și 3 este tasta 4. De aceea spunem „5 – 4 – 5”.</p>',
       demo: demoTuning,
     },
     {
@@ -33811,7 +33811,7 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
     {
       id: 'strum', title: 'Strumming cu un deget: jos și sus', level: 1, minutes: 8,
       html: '<p>Balalaica se cântă des cu un singur deget, <b>arătătorul</b>. <b>Jos</b> (↓): unghia sau vârful degetului trece peste toate cele 3 corzi, de la 1 la 3. <b>Sus</b> (↑): înapoi, de obicei mai încet, mai ușor, pe corzile 3→1.</p>' +
-        '<p>În limbajul tradițional lovitura puternică se numește adesea „rasgueado”, iar alternanța „bubnenie” e o variantă ritmică cu degetul; numele și tehnicile exacte variază după școală. Lucrează cu un profesor pentru detalii.</p>' +
+        '<p>Terminologia tradițională rusă (de exemplu „бряцание”, strumming) și tehnicile exacte variază după școală. Lucrează cu un profesor pentru detalii.</p>' +
         '<p>Pornește metronomul. Începe cu „doar jos pe timpi”, apoi „jos-sus pe optimi”. Numără „1 și 2 și 3 și 4 și”.</p>',
       demo(el) { injectCss(); strumTrainer(el, { chord: OPEN_CH }); },
     },
@@ -35157,7 +35157,7 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
       m.bpm = st.bpm; m.start(); btn.textContent = 'Oprește'; btn.classList.remove('primary');
     } }, 'Pornește');
     const bpmEl = h('span.num', st.bpm + ' BPM');
-    const ref = h('button.btn', { type: 'button', 'aria-pressed': 'false' }, 'Ține tonica (Do)'); holdTone(() => KEYS[st.key].root, ref, ['Ține tonica', 'Oprește tonica']);
+    const ref = h('button.btn', { type: 'button', 'aria-pressed': 'false' }, 'Ține tonica'); holdTone(() => KEYS[st.key].root, ref, ['Ține tonica', 'Oprește tonica']);
     wrap.append(h('div.voce-ctl', field('Progresia', sel(Object.keys(PROGS).map((k) => [k, PROGS[k][0]]), st.prog, (v) => { st.prog = v; stop(); draw(); })), field('Tonalitatea', sel(Object.keys(KEYS).map((k) => [k, KEYS[k].n]), st.key, (v) => { st.key = v; stop(); draw(); })),
       h('label.field', 'Tempo', h('div.row', { style: { alignItems: 'center', gap: '8px' } }, h('input', { type: 'range', min: 50, max: 110, value: st.bpm, 'aria-label': 'Tempo', oninput: (e) => { st.bpm = +e.target.value; bpmEl.textContent = st.bpm + ' BPM'; if (m) m.bpm = st.bpm; } }), bpmEl))),
       cards, h('div.row', { style: { gap: '8px', alignItems: 'center', flexWrap: 'wrap' } }, btn, ref, h('label.small', { style: { display: 'flex', gap: '6px', alignItems: 'center' } }, h('input', { type: 'checkbox', checked: true, onchange: (e) => (bass.on = e.target.checked) }), 'Cu notă de bas')), info,
@@ -35388,7 +35388,7 @@ ${pat('1 și a 2 și a 3 și a 4 și a\n×  . × .  × × .  × . ×  . ×')}
         P('Pornește progresia și ține tonica (Do) deasupra: observă cum se schimbă culoarea de la un acord la altul. Apoi alege câte o notă a acordului afișat și cânt-o lung.'),
       demo(el) { progression(el); } },
     { id: 'primul-cantec', title: 'Primul cântec: „Frate Ioane”', level: 2, minutes: 12,
-      html: P('„Frate Ioane” folosește doar note apropiate (Do–Sol), cu o structură simplă: patru fraze, fiecare repetată. E perfect pentru primul cântec.') +
+      html: P('„Frate Ioane” folosește doar note apropiate (în jur de Do–La), cu o structură simplă: patru fraze, fiecare repetată. E perfect pentru primul cântec.') +
         P('Pași: 1) ascultă ghidul vocal; 2) cântă cu el solfegiul (Do Re Mi Do); 3) adaugă versurile; 4) oprește ghidul și cântă tu, cu acompaniamentul; 5) încearcă canonul.'),
       demo(el) { songPlayer(el, 'frate'); } },
     { id: 'memorie', title: 'Memoria melodică și cântatul după ureche', level: 3, minutes: 10,
@@ -36798,7 +36798,7 @@ button.conga-cell { cursor: pointer; }
       h('div.row', seg([[1, 'Ușor (pe timpi)'], [2, 'Mediu (optimi)']], level, (v) => { level = v; S.store.set('conga.eco.lvl', v); }, 'Dificultate'), speed),
       h('div.row', h('button.btn.primary', { type: 'button', onclick: start }, 'Ascultă și repetă')), tapB,
       h('div.conga-head', 'Modelul'), modelRow, h('div.conga-head', 'Tu'), youRow, status, stats,
-      h('p.muted.small', 'Prima măsură: modelul cântat de aplicație, cu pulsul marcat. A doua: repetă-l. Toleranța este de circa ±120 ms.')));
+      h('p.muted.small', 'Prima măsură: modelul cântat de aplicație, cu pulsul marcat. A doua: repetă-l. Toleranța este de circa ±140 ms.')));
     showStats();
   }
 
@@ -37013,7 +37013,7 @@ button.conga-cell { cursor: pointer; }
     },
     dadra: {
       name: 'Dadra', beats: 6, groups: [3, 3], marks: ['x', '', '', '0', '', ''],
-      bols: ['Dha', 'Dhi', 'Na', 'Dha', 'Tu', 'Na'],
+      bols: ['Dha', 'Dhi', 'Na', 'Na', 'Tu', 'Na'],
       info: '6 bătăi, 3 + 3. Sam pe 1, khali pe 4.',
     },
     keherwa: {
@@ -37271,7 +37271,7 @@ button.conga-cell { cursor: pointer; }
       id: 'laya', title: 'Tempo (laya) și alte tala', level: 2, minutes: 8,
       html: `<p><b>Laya</b> înseamnă tempo. În mod obișnuit se vorbește de trei trepte: <b>vilambit</b> (lent), <b>madhya</b> (mediu) și <b>drut</b> (rapid). Nu există cifre fixe; mulți începători exersează lent și cresc treptat.</p>
 <p>Alte tala utile, aici cu grafia lor uzuală (grafiile variază):</p>
-<ul><li><b>Dadra</b> (6): Dha Dhi Na | Dha Tu Na</li><li><b>Keherwa</b> (8): Dha Ge Na Ti | Na Ka Dhi Na</li></ul>
+<ul><li><b>Dadra</b> (6): Dha Dhi Na | Na Tu Na</li><li><b>Keherwa</b> (8): Dha Ge Na Ti | Na Ka Dhi Na</li></ul>
 <p>Alege-le din tabul „Theka”.</p>`,
       demo(el) { cyclePlayer(el, spec(TALA.keherwa), { bpm: 70 }); },
     },
@@ -37796,7 +37796,7 @@ button.conga-cell { cursor: pointer; }
   const PRESETS = [
     { id: 'calypso', name: 'Calypso simplificat', note: 'Tipar ORIGINAL, simplificat: doar sugerează balansul sincopat, fără a reproduce vreun ritm anume.', rows: [[0, 6, 8, 14], [3, 7, 11, 15], [2, 5, 10, 13]] },
     { id: 'puls', name: 'Pulsație simplă', note: 'Tipar original: bas pe fiecare bătaie, acord pe contratimp.', rows: [[0, 4, 8, 12], [2, 6, 10, 14], []] },
-    { id: 'balans', name: 'Balans 3+3+2', note: 'Tipar original: grupare 3+3+2 a celor opt optimi, repetată de două ori.', rows: [[0, 3, 6, 8, 11, 14], [4, 12], [0, 3, 6, 8, 11, 14]] },
+    { id: 'balans', name: 'Balans 3+3+2', note: 'Tipar original: grupare 3+3+2 de șaisprezecimi (opt șaisprezecimi = două bătăi), repetată de două ori într-o măsură.', rows: [[0, 3, 6, 8, 11, 14], [4, 12], [0, 3, 6, 8, 11, 14]] },
     { id: 'ecou', name: 'Ecou', note: 'Tipar original: melodia răspunde basului ca un ecou.', rows: [[0, 8], [4, 12], [0, 2, 8, 10]] },
   ];
   function renderRhythm(el) {
@@ -39976,7 +39976,7 @@ button.conga-cell { cursor: pointer; }
       L('pozitie', 'Poziția șezut', 1, 5, '<p>Harmoniumul portabil se cântă de obicei <b>șezut</b>. Mulți muzicieni stau pe podea cu instrumentul în față; poți sta și pe scaun, cu instrumentul pe o masă la înălțimea potrivită. Alege varianta în care spatele rămâne drept și umerii liberi.</p><ul><li>Instrumentul stă stabil — nu trebuie să-l ții cu mâna dreaptă.</li><li>Mâna dreaptă cade natural pe clape, încheietura relaxată.</li><li>Mâna stângă ajunge la burduf fără să ridice umărul.</li></ul><p>Detaliile (cum se așază instrumentul, înălțimea) variază după școală și după modelul instrumentului; întreabă un profesor dacă ai ocazia.</p>', demoPosture),
       L('burduf', 'Burduful: pompare și presiune constantă', 1, 10, '<p>Prima abilitate a harmoniumistului nu e la clape, ci la burduf. Cu mâna stângă pompezi aer; sunetul e <b>constant</b> doar dacă presiunea e constantă.</p><ul><li>Pompează <b>mic și des</b>, în loc de mișcări rare și mari — presiunea rămâne în zona verde.</li><li>Pompează și când ții o notă lungă: sunetul se stinge treptat dacă lași burduful să se golească.</li><li>Nu opri pomparea când schimbi nota; ritmul pompării e independent de ritmul melodiei.</li><li>Prea multă presiune = sunet forțat și mai strident; prea puțină = sunet slab și instabil.</li></ul><p>Mișcarea exactă a mâinii diferă puțin între modele; important e rezultatul: aer egal.</p>', demoBellows),
       L('orientare', 'Orientarea pe clape: Sa = Do', 1, 8, '<p>În muzica indiană, <b>Sa</b> este tonica aleasă de cântăreț — nu o notă fixă. Pe claviatură o citim aici ca <b>Do</b> (clapa albă din stânga grupului de două clape negre). Solfegiul indian (sargam) se potrivește cu notele naturale astfel:</p><table class="harm-tbl"><tr><th>Sa</th><th>Re</th><th>Ga</th><th>Ma</th><th>Pa</th><th>Dha</th><th>Ni</th></tr><tr><td>Do</td><td>Re</td><td>Mi</td><td>Fa</td><td>Sol</td><td>La</td><td>Si</td></tr></table><p>Notele <i>komal</i> sunt coborâte cu un semiton (Re, Ga, Dha, Ni), iar <i>tivra</i> Ma este Ma ridicat cu un semiton. Sa și Pa nu se modifică. Pe clapele negre: Do♯ = Re komal, Mi♭ = Ga komal, Fa♯ = Ma tivra, La♭ = Dha komal, Si♭ = Ni komal.</p><p>Înainte să continui, apasă fiecare clapă și citește eticheta ei.</p>', demoOrient),
-      L('gama', 'Gama majoră și Raga Bilawal', 1, 9, '<p>Gama majoră are tiparul de tonuri și semitonuri <b>T T S T T T S</b>: Do Re Mi Fa Sol La Si Do. Toate notele sunt „albe”.</p><p>În muzica hindustani, grupul de note natural (shuddha) pe Sa se numește <b>thaat Bilawal</b>, iar notele lui coincid cu cele ale gamei majore. Ragele reale au reguli în plus (ce note se accentuează, cum se urcă și se coboară, fraze caracteristice) — le înveți cu un profesor; aici folosim doar gama.</p><ul><li><b>Aroha</b> = urcarea: Sa Re Ga Ma Pa Dha Ni Sa.</li><li><b>Avaroha</b> = coborârea.</li></ul>', demoScale),
+      L('gama', 'Gama majoră și thaat-ul Bilawal', 1, 9, '<p>Gama majoră are tiparul de tonuri și semitonuri <b>T T S T T T S</b>: Do Re Mi Fa Sol La Si Do. Toate notele sunt „albe”.</p><p>În muzica hindustani, grupul de note natural (shuddha) pe Sa se numește <b>thaat Bilawal</b>, iar notele lui coincid cu cele ale gamei majore. Ragele reale au reguli în plus (ce note se accentuează, cum se urcă și se coboară, fraze caracteristice) — le înveți cu un profesor; aici folosim doar gama.</p><ul><li><b>Aroha</b> = urcarea: Sa Re Ga Ma Pa Dha Ni Sa.</li><li><b>Avaroha</b> = coborârea.</li></ul>', demoScale),
       L('drona', 'Drona pe Sa și tonica', 2, 7, '<p>Drona este o notă ținută continuu, ca reper de înălțime. Aici ține <b>Sa</b>. Peste ea, fiecare notă capătă un caracter: Pa (cvinta) sună foarte stabil, Ga și Dha sună „dulce”, iar Re și Ni cer să se rezolve spre Sa.</p><p>Pe harmoniumul real poți ține apăsată clapa Sa; unele modele au un opritor de dronă care face acest lucru. Aici butonul „Dronă” îl simulează. Atenție: drona consumă aer, deci pompezi mai des.</p>', demoDrone),
       L('acorduri', 'Acorduri simple pe mâna dreaptă', 2, 10, '<p>Harmoniumul poate acompania și cu acorduri. Cu mâna dreaptă, cu degetele 1-3-5 (1 = degetul mare):</p><ul><li><b>Do</b>: Do – Mi – Sol</li><li><b>Fa</b>: Fa – La – Do</li><li><b>Sol</b>: Sol – Si – Re</li><li><b>La minor</b>: La – Do – Mi</li></ul><p>Ține acordurile apăsate cât durează fraza și păstrează aerul constant. În muzica tradițională indiană accentul cade pe melodie și dronă; acordurile sunt o adaptare folosită în unele stiluri și în acompaniamentul de cântece simple.</p>', demoChords),
       L('acompaniament', 'Acompaniament de cântec simplu', 2, 12, '<p>Un acompaniament simplu pentru un cântec devoțional sau de grup (în stilul generic bhajan/kirtan, în care adesea un solist cheamă și grupul răspunde):</p><ol><li>Pornește drona pe Sa.</li><li>Cântă acorduri lungi, câte patru bătăi: Do – La minor – Fa – Sol.</li><li>Pompează constant, fără să grăbești sau să încetinești tempoul.</li><li>Dacă îți cântă cineva melodia, nu o acoperi: ține volumul (aerul) moderat.</li></ol><p>Progresia de mai jos este un model original, nu un cântec anume.</p>', demoAccomp),
@@ -40425,7 +40425,7 @@ button.conga-cell { cursor: pointer; }
       } },
     { id: 'salturi', title: 'Salturi, note repetate, glissando', level: 2, minutes: 8,
       html: '<p>Pe flautul de pan treci de la un tub la altul <b>mutând instrumentul (sau capul) în lateral</b>, fără să oprești aerul dacă vrei legato. La salturi (de ex. Do → Sol) țintește de dinainte tubul, cu privirea.</p><ul><li>Note repetate: pornește fiecare cu „tu” scurt.</li><li>Glissando: poți trage degetul peste tuburi în demo ca să auzi scara completă.</li></ul><p>Cântă exercițiul Do-Mi-Sol-Mi-Do (arpegiu de Do major) de 5 ori, în tempo lent.</p>',
-      demo(el) { const f = miniFlute(el, 0, 7); el.append(h('button.btn', { type: 'button', style: { marginTop: '8px' }, onclick: () => [0, 2, 4, 2, 0, 4, 7].forEach((k, n) => later(() => f.play(k, 400), 100 + n * 520)) }, 'Ascultă arpegiul')); } },
+      demo(el) { const f = miniFlute(el, 0, 7); el.append(h('button.btn', { type: 'button', style: { marginTop: '8px' }, onclick: () => [0, 2, 4, 2, 0].forEach((k, n) => later(() => f.play(k, 400), 100 + n * 520)) }, 'Ascultă arpegiul')); } },
     { id: 'articulare', title: 'Articulare și respirație', level: 2, minutes: 8,
       html: '<p>Articularea se face cu limba, ca pronunțând silabe: <b>tu</b> (clar, cu un mic „pocnet” de aer), <b>du</b> (mai moale), <b>hu</b> (fără atac, foarte lin). Respirația: inspiri pe nas și gură, jos, în abdomen, la sfârșitul unei fraze muzicale, nu în mijloc.</p><p>Alege atacul și cântă aceeași notă de câteva ori.</p>',
       demo(el) {
@@ -41733,11 +41733,11 @@ button.conga-cell { cursor: pointer; }
 
   /* ---------- melodii originale ---------- */
   const PIECES = [
-    { id: 'parau', title: 'Pârâu (motiv original)', bpm: 80, note: 'Pe coarda joasă, trepte apropiate, arcuș lung.',
+    { id: 'parau', title: 'Pârâu (motiv original)', bpm: 80, note: 'Mai ales pe coarda joasă, trepte apropiate, arcuș lung; La (treapta 5) este coarda înaltă liberă.',
       seq: [[0, 1], [1, 1], [2, 1], [1, 1], [0, 1], [1, 1], [2, 2], [3, 1], [2, 1], [1, 1], [0, 1], [1, 1], [0, 3]] },
     { id: 'amurg', title: 'Glissando în amurg (motiv original)', bpm: 66, note: 'Notele legate cu „~” se leagă printr-un glissando, fără a opri arcușul.',
       seq: [[2, 2], [3, 2, 1], [4, 2], [5, 2, 1], [4, 1], [3, 1], [2, 2], [0, 4, 1]] },
-    { id: 'dans', title: 'Dans pe două coarde (motiv original)', bpm: 96, note: 'Ritm mai vioi; treapta 6 și mai sus se cântă pe coarda înaltă.',
+    { id: 'dans', title: 'Dans pe două coarde (motiv original)', bpm: 96, note: 'Ritm mai vioi; treapta 5 (La) și mai sus se cântă pe coarda înaltă.',
       seq: [[0, 0.5], [2, 0.5], [3, 1], [3, 0.5], [2, 0.5], [0, 1], [1, 0.5], [3, 0.5], [4, 1], [4, 0.5], [3, 0.5], [1, 1], [0, 2]] },
   ];
   const degName = (d) => M.ro(62 + semis(d));
@@ -41857,7 +41857,7 @@ button.conga-cell { cursor: pointer; }
         range.oninput = upd;
         S.onLeave(stop);
         el.append(h('div.erhu-ctl', btn, h('button.btn', { type: 'button', onclick: () => { range.value = (Math.random() * 60 - 30).toFixed(1); upd(); } }, 'Dezacordează')), range, meter, rd,
-          h('p.muted.small', 'Reperul este cvinta curată 3:2 (cu 2 cenți sub cvinta temperată).'));
+          h('p.muted.small', 'Reperul este cvinta curată 3:2 (cu 2 cenți peste cvinta temperată).'));
         upd();
       } },
     { id: 'intonatie', title: 'Fără tastieră: intonația', level: 1, minutes: 8,
@@ -41939,7 +41939,7 @@ button.conga-cell { cursor: pointer; }
         el.append(h('p.small.muted', 'Alege o notă de final; se redă cu un burdon.'), row, msg); draw();
       } },
     { id: 'prima-melodie', title: 'Prima melodie: Pârâu', level: 2, minutes: 10,
-      html: '<p>Un motiv original, scurt, în Re pentatonic, ca să pui totul cap la cap: arcuș lung, intonație curată, trepte apropiate. Parcurge-l în trei pași: (1) ascultă; (2) cântă-l încet, fără vibrato; (3) adaugă vibrato doar pe notele lungi. Cântă pe coarda joasă. Dacă o notă iese falsă, oprește-te și caut-o cu nota liberă alături.</p>',
+      html: '<p>Un motiv original, scurt, în Re pentatonic, ca să pui totul cap la cap: arcuș lung, intonație curată, trepte apropiate. Parcurge-l în trei pași: (1) ascultă; (2) cântă-l încet, fără vibrato; (3) adaugă vibrato doar pe notele lungi. Cântă mai ales pe coarda joasă (La este coarda înaltă liberă). Dacă o notă iese falsă, oprește-te și caut-o cu nota liberă alături.</p>',
       demo(el) { el.append(pieceView(PIECES[0], true)); } },
     { id: 'intonatie-fina', title: 'Intonația fină: temperat și natural', level: 3, minutes: 8,
       html: '<p>Pianul e temperat: terța mare are 400 de cenți. Raportul simplu 5:4 dă ≈ 386 cenți, mai jos cu aproape 14. Pe un instrument fără taste poți alege. Cvinta se aude cel mai bine curată (3:2), pe când terța curată sună mai „liniștită”.</p>' +
@@ -42614,14 +42614,14 @@ button.conga-cell { cursor: pointer; }
   }
   const SONGS = [
     { id: 'hot', title: 'Hot Cross Buns (cântec popular englez)', amb: 'Mi4–Do4', bpm: 80, tip: 'Trei note: 1-2, 1-3 și 0. Perfect pentru primele schimbări de piston.',
-      s: 'E4 D4 C4:2 | E4 D4 C4:2 | C4 C4 C4 C4 D4 D4 D4 D4 | E4 D4 C4:2' },
+      s: 'E4 D4 C4:2 | E4 D4 C4:2 | C4:.5 C4:.5 C4:.5 C4:.5 D4:.5 D4:.5 D4:.5 D4:.5 | E4 D4 C4:2' },
     { id: 'stea', title: 'Stea, steluță (melodie franceză, sec. XVIII)', amb: 'Do4–La4', bpm: 92, tip: 'Salturi de cvintă (Do–Sol) pe armonicele 2 și 3, apoi La cu 1-2.',
       s: 'C4 C4 G4 G4 | A4 A4 G4:2 | F4 F4 E4 E4 | D4 D4 C4:2 | G4 G4 F4 F4 | E4 E4 D4:2 | G4 G4 F4 F4 | E4 E4 D4:2 | C4 C4 G4 G4 | A4 A4 G4:2 | F4 F4 E4 E4 | D4 D4 C4:2' },
     { id: 'jacques', title: 'Frère Jacques (cântec popular francez)', amb: 'Sol3–Sol4', bpm: 92, tip: 'Începe cu Do, urcă la Sol. Fiecare frază se repetă: bun pentru legătura dintre note.',
       s: 'C4 D4 E4 C4 | C4 D4 E4 C4 | E4 F4 G4:2 | E4 F4 G4:2 | G4:.5 A4:.5 G4:.5 F4:.5 E4 C4 | G4:.5 A4:.5 G4:.5 F4:.5 E4 C4 | C4 G3 C4:2 | C4 G3 C4:2' },
     { id: 'oda', title: 'Odă bucuriei (L. van Beethoven, Simfonia a IX-a, 1824)', amb: 'Do4–Sol4', bpm: 96, tip: 'Pași apropiați Do–Re–Mi–Fa–Sol. Ritm punctat în măsurile 4 și 8.',
       s: 'E4 E4 F4 G4 | G4 F4 E4 D4 | C4 C4 D4 E4 | E4:1.5 D4:.5 D4:2 | E4 E4 F4 G4 | G4 F4 E4 D4 | C4 C4 D4 E4 | D4:1.5 C4:.5 C4:2' },
-    { id: 'fanfara', title: 'Fanfară originală pe armonice (compusă pentru această școală)', amb: 'Do4–Do5', bpm: 88, tip: 'Doar piston-uri libere: Do–Sol–Do–Mi–Sol. Schimbi doar poziția buzelor, ca într-un semnal de fanfară.',
+    { id: 'fanfara', title: 'Fanfară originală pe armonice (compusă pentru această școală)', amb: 'Do4–Sol5', bpm: 88, tip: 'Doar piston-uri libere: Do–Sol–Do–Mi–Sol. Schimbi doar poziția buzelor, ca într-un semnal de fanfară.',
       s: 'C4 C4 G4:2 | C5 C5 G4:2 | C4 G4 C5 E5 | G5:2 E5:2 | C5 G4 C4:4' },
   ];
   SONGS.forEach((x) => { x.notes = parse(x.s); });
@@ -42775,7 +42775,7 @@ button.conga-cell { cursor: pointer; }
       html: `<p>Trei note, Mi–Re–Do, coboară pe trepte (1-2, 1-3 și 0), apoi ritmuri de optimi. Cântă încet, cu sunet plin.</p><p>Respiră la sfârșitul fiecărei fraze. Atacă clar cu „ta”.</p>`,
       demo: songDemo('hot') },
     { id: 'gama', title: 'Gama Do major pe o octavă', level: 2, minutes: 9,
-      html: `<p>Gama Do major scrisă: Do–Re–Mi–Fa–Sol–La–Si–Do. Digitații: <b>0 – 1-3 – 1-2 – 1 – 0 – 1-2 – 2 – 0</b>. Observă că Sol (sus și jos) și Do (sus și jos) sunt pe armonici diferite.</p><p>Cântă gama în valori egale, cu metronomul, pe un singur aer în sus și în jos. La sunetul real, aceasta este gama de Si♭ major.</p>`,
+      html: `<p>Gama Do major scrisă: Do–Re–Mi–Fa–Sol–La–Si–Do. Digitații: <b>0 – 1-3 – 1-2 – 1 – 0 – 1-2 – 2 – 0</b>. Observă că Do-ul de jos și cel de sus sunt pe armonici diferite (2 și 4).</p><p>Cântă gama în valori egale, cu metronomul, pe un singur aer în sus și în jos. La sunetul real, aceasta este gama de Si♭ major.</p>`,
       demo: demoScale },
     { id: 'lip-slur', title: 'Legato de buze (lip slurs)', level: 2, minutes: 8,
       html: `<p>Un <b>lip slur</b> trece de la o armonică la alta (Do–Sol–Do) fără a mișca piston-urile și fără atac nou: se schimbă doar tensiunea buzelor și viteza aerului.</p><p>Exercițiu: Do4–Sol4–Do5–Sol4–Do4, câte 2 timpi. Mai întâi cu „ta” la fiecare notă, apoi legat cu „du-ee-oo”. Nu tensiona buzele în sus; gândește aerul „în sus” și spațiul din gură „mai mic”.</p>`,
@@ -43994,7 +43994,7 @@ button.conga-cell { cursor: pointer; }
     },
     {
       id: 'pedala', title: 'Pedala de sustain', level: 1, minutes: 8,
-      html: `<p>Pedala controlează <b>amortizoarele</b>: cât timp e <b>ridicată</b> (piciorul nu apasă), o bară de fetru stă pe lamele și sunetul se stinge repede. Când <b>apeși</b> pedala, bara se ridică și lamelele sună lung, cu zeci de secunde de rezonanță în registrele grave.</p>
+      html: `<p>Pedala controlează <b>amortizoarele</b>: cât timp e <b>ridicată</b> (piciorul nu apasă), o bară de fetru stă pe lamele și sunetul se stinge repede. Când <b>apeși</b> pedala, bara se ridică și lamelele sună lung, cu multe secunde de rezonanță, mai ales în registrele grave.</p>
 <ul><li>Pentru note legate, <b>schimbă pedala</b> odată cu schimbarea acordului sau a armoniei: ridic-o, apoi o apeși din nou imediat după lovitura nouă.</li><li>Dacă o ții apăsată prea mult, notele vechi se amestecă cu cele noi și sună „murdar”.</li><li>În melodiile rapide pedala de obicei rămâne sus.</li></ul>
 <p class="note">Ascultă mai jos două acorduri Do – Fa: o dată cu pedala ținută tot timpul (se amestecă), apoi cu pedala schimbată corect.</p>`,
       demo(el) {
@@ -44059,7 +44059,7 @@ button.conga-cell { cursor: pointer; }
       html: `<p>Vibrafonul este foarte folosit în <b>jazz</b>. Când acompaniezi, ai rolul unui pian: cânți acorduri scurte, pe ritm sincopat, în loc să cânți o melodie.</p>
 <ul><li>În <b>swing</b>, optimile nu sunt egale: prima e mai lungă, a doua mai scurtă, apropiat de un triolet (lung–scurt). Se simte ca un legănat.</li>
 <li>O progresie foarte frecventă este <b>ii–V–I</b>: în Do major, Re minor 7 – Sol 7 – Do major 7.</li>
-<li>Tipar de bază: acordul se lovește pe prima bătaie și apoi pe „și-ul” bătăii a doua.</li></ul>
+<li>Tipar de bază: acordul se lovește pe prima bătaie și apoi pe „și-ul” bătăii a treia.</li></ul>
 <p class="note">Acompaniamentul de mai jos este un exemplu original, cu acordurile Dm7 – G7 – Cmaj7 – Cmaj7. Pornește-l, apoi încearcă să cânți la unison pe lamele cu gama Do major.</p>`,
       demo(el) {
         const bag = mkBag(); S.onLeave(bag.clear);
@@ -44082,7 +44082,7 @@ button.conga-cell { cursor: pointer; }
     },
     {
       id: 'piesa', title: 'Prima piesă: „Oda bucuriei”', level: 2, minutes: 10,
-      html: `<p>Tema „Odei bucuriei” (Beethoven, Simfonia a IX-a) merge în mare parte pe trepte. O cânți cu două ciocane, mâinile alternând, în octava Do4–Re5.</p>
+      html: `<p>Tema „Odei bucuriei” (Beethoven, Simfonia a IX-a) merge în mare parte pe trepte. O cânți cu două ciocane, mâinile alternând, în ambitusul Do4–Sol4.</p>
 <ol><li>Învață fraza întâi la tempo mic (60–70 BPM).</li><li>Cântă cu <b>pedala ridicată</b>: fiecare notă trebuie să se stingă înainte de următoarea.</li><li>Apoi încearcă cu pedala schimbată la fiecare măsură, ca să leagi frazele.</li><li>Pornește motorul lent; auzi cum melodia capătă căldură.</li></ol>
 <p class="note">Mai multe melodii găsești în tabul „Piese”.</p>`,
       demo(el) { songWidget(el, [songBy('oda')], { hands: false }); },
@@ -44918,7 +44918,7 @@ button.conga-cell { cursor: pointer; }
     { id: 'oda', title: 'Prima melodie: Oda bucuriei', level: 1, minutes: 10,
       html: '<p>Melodia lui Beethoven (domeniu public) se cântă în Do major cu pași mici. Mai întâi o auzi, apoi o cânți încet, alternând mâinile. Folosește tabul „Piese” pentru modul ghidat.</p>', demo: (el) => demoSong(el, 'oda') },
     { id: 'sur', title: 'Motiv original în Șur', level: 3, minutes: 9,
-      html: '<p>Un motiv scurt, compus pentru această lecție (nu o melodie tradițională!), care folosește treapta a doua coborâtă (koron aproximativ). Urmărește cum trece tonica prin „Si♭” (treapta a șaptea coborâtă).</p>', demo: (el) => demoSong(el, 'orig') },
+      html: '<p>Un motiv scurt, compus pentru această lecție (nu o melodie tradițională!), care folosește treapta a doua coborâtă (koron aproximativ). Urmărește cum melodia coboară sub tonică, pe treapta a șaptea (de exemplu Do, când tonica este Re).</p>', demo: (el) => demoSong(el, 'orig') },
   ];
 
   /* ---------- tab Cântă ---------- */
@@ -45373,7 +45373,7 @@ button.conga-cell { cursor: pointer; }
       seq: [[2, 1], [3, 1], [4, 1], [3, 1], [2, 2], [1, 1], [2, 1], [3, 2], [4, 2], [5, 1], [4, 1], [3, 1], [2, 1], [1, 2], [0, 2]].map(([k, b]) => ({ k, b })).concat([{ k: 0, b: 2, gl: 5 }]) },
     { id: 'roua', title: 'Rouă și vânt', level: 2, bpm: 62, note: 'Motiv original: o notă apăsată (Re spre Mi) și un tremolo scurt.',
       seq: [{ k: 0, b: 1 }, { k: 1, b: 1 }, { k: 0, b: 2, c: 200 }, { k: 3, b: 1 }, { k: 2, b: 1 }, { k: 1, b: 2 }, { k: 3, b: 2, tr: 1 }, { k: 2, b: 1 }, { k: 1, b: 1 }, { k: 0, b: 4 }] },
-    { id: 'cascada', title: 'Cascadă de arpegii', level: 3, bpm: 84, note: 'Motiv original: arpegii urcătoare și coborâtoare pe două octave.',
+    { id: 'cascada', title: 'Cascadă de arpegii', level: 3, bpm: 84, note: 'Motiv original: o gamă pentatonică urcătoare și coborâtoare, pe aproape o octavă și jumătate.',
       seq: [[0, .5], [1, .5], [2, .5], [3, .5], [4, .5], [5, .5], [6, .5], [7, .5], [8, 1], [7, .5], [6, .5], [5, .5], [4, .5], [3, .5], [2, .5], [1, .5], [0, 2]].map(([k, b]) => ({ k, b })) },
   ];
 
@@ -45488,7 +45488,7 @@ button.conga-cell { cursor: pointer; }
 <p>În pentatonica majoră, treptele <b>1→2</b>, <b>2→3</b> și <b>5→6</b> sunt la un ton întreg (200 cenți) una de alta: bend-ul natural de la o treaptă la următoarea. Încearcă în exercițiul de mai jos să ajungi la țintă (±25 cenți).</p>`,
       demo(el) { css(); bendDemo(el); } },
     { id: 'arpegii', title: 'Arpegii și forme de acompaniament', level: 2, minutes: 9,
-      html: `<p>Mâna stângă a unui cântăreț poate ține linia melodică, iar mâna dreaptă poate cânta un arpegiu continuu. Un arpegiu simplu: <b>1-3-5-3</b> (adică Re, Fa♯, La, Fa♯ în acordajul standard) urcă și coboară peste două octave.</p>
+      html: `<p>Mâna stângă a unui cântăreț poate ține linia melodică, iar mâna dreaptă poate cânta un arpegiu continuu. Un arpegiu simplu: <b>1-3-5-3</b> (adică Re, Fa♯, La, Fa♯ în acordajul standard), pe care îl poți muta apoi pe treptele următoare și în octava de sus.</p>
 <p>Exersează două măsuri cu metronomul la 60 BPM, apoi adaugă octava de sus.</p>`,
       demo(el) { css(); el.append(S.ui.metronome({ bpm: 60, beats: 4 })); guide(el, [5, 7, 8, 7, 6, 8, 10, 8]); } },
     { id: 'prima', title: 'Prima piesă: „Lac liniștit”', level: 2, minutes: 10,
@@ -45789,7 +45789,7 @@ button.conga-cell { cursor: pointer; }
   function demoBend(el) {
     let v = null;
     const sl = h('input', { type: 'range', min: 0, max: 200, value: 0, 'aria-label': 'ridicarea coardei în cenți' });
-    const out = h('div.pipa-big', 'La (A) · 0 cenți');
+    const out = h('div.pipa-big', 'Mi (E) · 0 cenți');
     const start = () => { if (v) v.stop(); v = bendVoice(STR[2].m); sl.value = 0; out.textContent = 'Mi (E) · 0 cenți'; };
     sl.addEventListener('input', () => { if (!v) start(); v.set(+sl.value); out.textContent = 'Mi (E) · +' + sl.value + ' cenți' + (+sl.value >= 190 ? ' = Fa♯ (F♯)' : ''); });
     S.onLeave(() => { if (v) v.stop(); });
@@ -45838,7 +45838,7 @@ button.conga-cell { cursor: pointer; }
     };
     const g1 = () => { const s = rnd([0, 1, 2, 3]); const cands = []; for (let f = 0; f < 11; f++) { const pc = (STR[s].m + f) % 12; const i = NAT.indexOf(pc); if (i >= 0) cands.push({ f, i }); } const c = rnd(cands); return { m: STR[s].m + c.f, id: NAMES[c.i], label: NAMES[c.i] }; };
     const g2 = () => { const s = rnd([0, 1, 2, 3]); return { m: STR[s].m, id: s, label: (s + 1) + '. ' + STR[s].nm }; };
-    el.appendChild(h('div.grid', mk('Ce notă aud?', 'note', g1, NAMES.map((x) => ({ id: x, label: x })), 'Ascultă o notă (octava nu contează) și alege-i numele. Ține minte: primele notări sunt La, Re, Mi.'),
+    el.appendChild(h('div.grid', mk('Ce notă aud?', 'note', g1, NAMES.map((x) => ({ id: x, label: x })), 'Ascultă o notă (octava nu contează) și alege-i numele. Ține minte coardele libere: La, Re, Mi, La.'),
       mk('Care coardă liberă?', 'coarda', g2, STR.map((s, i) => ({ id: i, label: (i + 1) + '. ' + s.nm })), 'Ascultă o coardă liberă și spune care e.')));
   }
 
@@ -45864,7 +45864,7 @@ button.conga-cell { cursor: pointer; }
     L('cum', 'Cum arată pipa', 1, 5, '<div class="prose"><p>Pipa este o lăută chinezească cu <b>patru coarde</b>, cu corp în formă de para și gât scurt cu <b>lunete</b> înalte pe care apeși coarda. Se ține aproape vertical, sprijinită pe picior, cu fața spre ascultător.</p><p>Mâna dreaptă ciupește, mâna stângă apasă coardele între lunete.</p></div>', demoStrings),
     L('acord', 'Acordajul La–Re–Mi–La', 1, 6, '<div class="prose"><p>Standardul: coarda 1 La2, coarda 2 Re3, coarda 3 Mi3, coarda 4 La3. Ascultă-le pe rând, apoi cântă-le de la grav la acut.</p><p>Verifică mereu acordajul cu un acordor înainte de a exersa.</p></div>', demoTune),
     L('ciupire', 'Ciupirea coardelor libere', 1, 8, '<div class="prose"><p>Ciupirea se face cu degetele mâinii drepte (de obicei cu unghii false sau plectre). Ciupește pe rând coardele libere, apoi piesa „Motiv 1”.</p><p class="note">Mișcarea exactă a degetelor (în ce sens ciupește fiecare deget) se învață cu un profesor.</p></div>', demoPiece),
-    L('pozitii', 'Pozițiile mâinii stângi', 1, 10, '<div class="prose"><p>Mâna stângă apasă coarda lângă lunetă. În tabloul de mai jos, fiecare poziție ridică nota cu un semiton (simplificare — pe pipa reală lunetele nu sunt egal distanțate). Încearcă ciupit, rulare și bend.</p></div>', demoFrets),
+    L('pozitii', 'Pozițiile mâinii stângi', 1, 10, '<div class="prose"><p>Mâna stângă apasă coarda lângă lunetă. În tabloul de mai jos, fiecare poziție ridică nota cu un semiton (simplificare — pe pipa reală pozițiile exacte ale lunetelor diferă de cele din această grilă). Încearcă ciupit, rulare și bend.</p></div>', demoFrets),
     L('penta', 'Gama pentatonică La minor', 2, 10, '<div class="prose"><p>Cinci note: La, Do, Re, Mi, Sol. Muzica tradițională chineză folosește mult scări pentatonice. Pe fiecare coardă notele pentatonice sunt marcate cu verde.</p></div>', demoPent),
     L('lun', 'Rularea (lun)', 2, 10, '<div class="prose"><p>Rularea repetă rapid aceeași notă ca un tremolo. Începe lent, cu mișcări egale, și crește treptat viteza. Calitatea contează mai mult decât viteza.</p></div>', demoLun),
     L('bend', 'Bend: ridicarea coardei', 2, 8, '<div class="prose"><p>Împingând coarda lateral peste lunetă, ridici nota. Aici ți-o arătăm ca glisare continuă: de la Mi către Fa♯.</p></div>', demoBend),
@@ -45936,7 +45936,7 @@ button.conga-cell { cursor: pointer; }
            '3.0 3.0 3.1 3.3 3.3 3.1 3.0 2.2 2.0 2.0 2.2 3.0 2.2:1.5 2.0:.5 2.0:2' },
     { id: 'frere', title: 'Frère Jacques (Frate Ioane)', by: 'canon tradițional francez, în Do major', bpm: 100, beats: 4,
       src: '2.0 2.2 3.0 2.0 2.0 2.2 3.0 2.0 3.0 3.1 3.3:2 3.0 3.1 3.3:2 ' +
-           '3.3:.5 3.4:.5 3.3:.5 3.1:.5 3.0 2.0 3.3:.5 3.4:.5 3.3:.5 3.1:.5 3.0 2.0 2.0 1.0 2.0:2 2.0 1.0 2.0:2' },
+           '3.3:.5 3.5:.5 3.3:.5 3.1:.5 3.0 2.0 3.3:.5 3.5:.5 3.3:.5 3.1:.5 3.0 2.0 2.0 1.0 2.0:2 2.0 1.0 2.0:2' },
     { id: 'clair', title: 'Au clair de la lune', by: 'cântec tradițional francez, în Do major (primele două fraze)', bpm: 96, beats: 4,
       src: '2.0 2.0 2.0 2.2 3.0:2 2.2:2 2.0 3.0 2.2 2.2 2.0:4 2.0 2.0 2.0 2.2 3.0:2 2.2:2 2.0 3.0 2.2 2.2 2.0:4' },
     { id: 'motiv', title: 'Motiv în La minor (original)', by: 'motiv ORIGINAL pentru exercițiu, în spirit andin, simplificat; nu e o piesă tradițională', bpm: 84, beats: 4,
@@ -46431,7 +46431,7 @@ button.conga-cell { cursor: pointer; }
     OPEN.forEach((m, i) => { const d = h('div', { style: { height: (30 + (m - lo) / (hi - lo) * 80) + 'px' } }, CN[i]); els.push(d); bars.append(d); });
     const tm = [];
     const playAll = () => { const w = A.now() + 0.05; OPEN.forEach((m, i) => { playMidi(m, { when: w + i * 0.55 }); tm.push(setTimeout(() => els.forEach((d, k) => d.classList.toggle('on', k === i)), i * 550)); }); tm.push(setTimeout(() => els.forEach((d) => d.classList.remove('on')), 5 * 550)); S.onLeave(stopAll); S.onLeave(() => tm.forEach(clearTimeout)); };
-    el.append(h('div.col', h('p.muted', 'Înălțimea fiecărei perechi (mai înalt = mai înalt sunetul). Observă: perechea 4 (La) e mai joasă decât perechile 2, 3 și 5.'), bars,
+    el.append(h('div.col', h('p.muted', 'Înălțimea fiecărei perechi (bară mai înaltă = sunet mai acut). Observă: perechea 4 (La) e mai joasă decât perechile 2, 3 și 5.'), bars,
       h('div.row', h('button.btn.primary', { type: 'button', onclick: playAll }, '▶ Ascultă acordajul în ordine')),
       h('h4', 'Sunete de referință'), refTones()));
   }
@@ -47376,7 +47376,7 @@ button.conga-cell { cursor: pointer; }
         el.append(h('div.col', { style: { gap: '10px' } }, row, out));
       } },
     { id: 'acordaj', title: 'Acordajul în Sol', level: 1, minutes: 8,
-      html: '<p>Lăuta renascentistă cu 6 cursuri se acordă adesea „în Sol”. De la cursul cel mai grav la cel mai acut: <b>Sol – Do – Fa – La – Re – Sol</b> (G2 C3 F3 A3 D4 G4).</p><p>Între cursurile vecine sunt cvarte (patru trepte), cu o singură excepție: între cursul 4 (Fa) și cursul 3 (La) este o <b>terță mare</b>. Aceeași schemă o are și vihuela și, aproximativ, patru dintre corzile chitarei.</p><p>Înălțimea absolută nu era fixă în epocă; Sol este doar un punct de pornire comod. Verifică acordajul prin tastă: pe cursurile de jos, tasta 5 sună ca și cursul liber următor, iar între cursul 4 și 3 tasta 4 sună ca și La-ul liber.</p>',
+      html: '<p>Lăuta renascentistă cu 6 cursuri se acordă adesea „în Sol”. De la cursul cel mai grav la cel mai acut: <b>Sol – Do – Fa – La – Re – Sol</b> (G2 C3 F3 A3 D4 G4).</p><p>Între cursurile vecine sunt cvarte (patru trepte), cu o singură excepție: între cursul 4 (Fa) și cursul 3 (La) este o <b>terță mare</b>. Aceeași schemă o are și vihuela; chitara are o schemă asemănătoare (cvarte și o singură terță mare, dar între alte coarde).</p><p>Înălțimea absolută nu era fixă în epocă; Sol este doar un punct de pornire comod. Verifică acordajul prin tastă: pe cursurile de jos, tasta 5 sună ca și cursul liber următor, iar între cursul 4 și 3 tasta 4 sună ca și La-ul liber.</p>',
       demo(el) {
         const rows = h('div.col', { style: { gap: '8px' } });
         for (let i = 5; i >= 0; i--) {
@@ -47533,7 +47533,7 @@ button.conga-cell { cursor: pointer; }
         h('div.row', { style: { marginTop: '6px' } }, h('button.btn', { type: 'button', onclick: () => strum(c.frets, false) }, 'Împreună'), h('button.btn', { type: 'button', onclick: () => strum(c.frets, true) }, 'Arpegiu'))));
     });
     el.append(h('div.col', { style: { gap: '16px' } },
-      h('div', h('h3', 'Acordajul în Sol'), h('div.scroll-x', tuning), h('p.note', 'Intervale de la cursul 6 la cursul 1: cvartă, cvartă, cvartă, terță mare, cvartă. Terța mare este între cursul 4 (Fa) și cursul 3 (La). Înălțimea absolută a variat în epocă; aici, Sol3 = Sol (G) de lângă Do central.')),
+      h('div', h('h3', 'Acordajul în Sol'), h('div.scroll-x', tuning), h('p.note', 'Intervale de la cursul 6 la cursul 1: cvartă, cvartă, cvartă, terță mare, cvartă. Terța mare este între cursul 4 (Fa) și cursul 3 (La). Înălțimea absolută a variat în epocă; aici, cursul 1 este Sol4, Sol-ul de deasupra lui Do central (Do4).')),
       h('div', h('h3', 'Acorduri simple'), h('p.muted.small', 'Cursul 1 este în stânga numărătorii; x = cursul nu se cântă. Digitațiile sunt cele mai simple posibile, nu singurele.'), grid),
       h('div', h('h3', 'Glosar'), h('ul', h('li', h('b', 'Curs: '), 'pereche de coarde cântate ca una.'), h('li', h('b', 'Tabulatură: '), 'notație care arată unde pui degetul, nu ce notă sună.'), h('li', h('b', 'Cuierar: '), 'partea gâtului unde sunt cheile.'), h('li', h('b', 'Rozetă: '), 'orificiul decorativ din față.'), h('li', h('b', 'Cântarea: '), 'cursul cel mai acut.')))));
   }
@@ -48462,7 +48462,7 @@ button.conga-cell { cursor: pointer; }
       html: `<p>„Frère Jacques” (Frate Ioane) se potrivește perfect: începe pe Do4 (pe coarda Sol, luneta 5) și coboară la <strong>Sol3</strong>, care este chiar coarda Sol liberă. Cântă-o încet și egal, fără să te grăbești la notele de optime.</p>`,
       demo(el) { demoSong(el, SONGS[1]); } },
     { id: 'acorduri', title: 'Coarde libere: bas și acorduri', level: 2, minutes: 10,
-      html: `<p>Acompaniamentul se face cu coardele libere: un <strong>bas</strong> (nota fundamentală a acordului, grav) și un <strong>acord</strong> (treimea, cvinta etc., mai sus). Aici acordurile sunt generate simplificat din note, nu reproduc aranjamentul real al coardelor unei țitere, dar îți arată armonia.</p>
+      html: `<p>Acompaniamentul se face cu coardele libere: un <strong>bas</strong> (nota fundamentală a acordului, grav) și un <strong>acord</strong> (terța, cvinta etc., mai sus). Aici acordurile sunt generate simplificat din note, nu reproduc aranjamentul real al coardelor unei țitere, dar îți arată armonia.</p>
 <p>Începe cu <strong>Do – Fa – Sol7 – Do</strong>, trei acorduri care acompaniază multe melodii simple.</p>`,
       demo(el) { el.append(stage(chordPanel('C'))); } },
     { id: 'vals', title: 'Vals alpin: bas – acord – acord', level: 2, minutes: 10,
@@ -48470,7 +48470,7 @@ button.conga-cell { cursor: pointer; }
       demo(el) { demoLoop(el, ['C', 'G7', 'C', 'G7'], 'vals', 84); } },
     { id: 'impreuna', title: 'Melodie și acompaniament împreună', level: 3, minutes: 12,
       html: `<p>Pasul final: mâna dreaptă cântă melodia cu inelul, iar acompaniamentul vine din bucla de mai jos. Aici melodia este <strong>Vals alpin</strong>, un motiv original scris pentru această școală, în 3/4. Mai întâi o asculți cu acompaniament, apoi o încerci pas cu pas, ascultând acompaniamentul separat.</p>`,
-      demo(el) { demoSong(el, SONGS[4]); } },
+      demo(el) { demoSong(el, SONGS[3]); } },
   ];
 
   /* ================= taburi ================= */
@@ -48795,10 +48795,10 @@ button.conga-cell { cursor: pointer; }
     ['E4', 1], ['G4', 1], ['C5', 1], ['D5', 1, 'm'], ['E5', 1], ['C5', 1], ['A4', 1], ['B4', 1], ['G4', 1], ['C5', 3, 't'],
   ]);
   const PIECES = [
-    { id: 'ode', title: 'Odă bucuriei (Beethoven, tema, domeniu public)', seq: ODE, bpm: 96, lo: 60, hi: 76, note: 'Doar mâna dreaptă, în Do major, pe pozițiile Mi–Sol. Fiecare notă = o bătaie, în afară de cele marcate cu punct.' },
+    { id: 'ode', title: 'Odă bucuriei (Beethoven, tema, domeniu public)', seq: ODE, bpm: 96, lo: 60, hi: 76, note: 'Doar mâna dreaptă, în Do major, pe pozițiile Do–Sol. Fiecare notă = o bătaie, în afară de cele marcate cu punct.' },
     { id: 'prel', title: 'Preludiul în Do (J. S. Bach, BWV 846), primele trei măsuri', seq: PRELUDIU, bpm: 84, lo: 59, hi: 77, note: 'Doar tiparul de arpegii din primele măsuri (în partitura completă, mâna stângă ține și bas). Finalul pe Do este adăugat de curs.' },
     { id: 'bas', title: 'Bas și acorduri (progresie de tip „Canon”, domeniu public)', seq: CONTINUO, bpm: 60, lo: 40, hi: 69, note: 'Do – Sol – La minor – Mi minor – Fa – Do – Fa – Sol: o progresie clasică, aici în versiune simplificată de basso continuo (bas + triadă).' },
-    { id: 'dans', title: 'Dans mic cu mordent și tril (motiv ORIGINAL)', seq: DANS, bpm: 108, lo: 64, hi: 77, note: 'Compus pentru curs, în 3/4. Mordent pe Re din măsura 3 și tril lung pe ultimul Do.' },
+    { id: 'dans', title: 'Dans mic cu mordent și tril (motiv ORIGINAL)', seq: DANS, bpm: 108, lo: 64, hi: 77, note: 'Compus pentru curs, în 3/4. Mordent pe Re din măsura 5 și tril lung pe ultimul Do.' },
   ];
 
   /* ---------- widgeturi reutilizabile ---------- */
@@ -48839,7 +48839,7 @@ button.conga-cell { cursor: pointer; }
         el.append(h('div.row', h('button.btn', { type: 'button', onclick() { voice(67); } }, 'Apăs încet (Sol)'), h('button.btn', { type: 'button', onclick() { voice(67); } }, 'Apăs tare (Sol)')));
       } },
     { id: 'postura', title: 'Postura și mâna', level: 1, minutes: 5,
-      html: `<p>Stai la mijlocul claviaturii, cu coatele aproximativ la înălțimea clapelor. Încheietura rămâne dreaptă, degetele ușor curbate, ca și cum ai ține o minge mică. Pe clavecin clapele sunt ușoare și mai înguste decât la pian: degetul apasă din vârf, fără greutatea brațului.</p>
+      html: `<p>Stai la mijlocul claviaturii, cu coatele aproximativ la înălțimea clapelor. Încheietura rămâne dreaptă, degetele ușor curbate, ca și cum ai ține o minge mică. Pe clavecin clapele sunt mai ușoare decât la pian: degetul apasă din vârf, fără greutatea brațului.</p>
 <p>Pentru că nu poți „cânta tare cu greutatea brațului”, mâna trebuie să fie relaxată: orice încordare se aude doar ca ritm neregulat.</p>`,
       demo(el) {
         const items = ['Scaunul la înălțimea la care antebrațul e aproape orizontal', 'Umerii relaxați, fără să ridici brațele', 'Degetele curbate, vârful degetului pe clapă', 'Încheietura la nivelul dosului palmei, nici sus, nici jos', 'Apăs doar cât să ciupesc coarda; nu „bat” în clapă'];
@@ -49252,14 +49252,14 @@ button.conga-cell { cursor: pointer; }
       note: 'Melodia din finalul Simfoniei a IX-a, aici simplificată la o singură voce. Mâna dreaptă, degetarul 3-3-4-5 | 5-4-3-2 | 1-1-2-3 | 3-2-2.',
       seq: 'E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 E4:1.5 D4:.5 D4:2 E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 D4:1.5 C4:.5 C4:2' },
     { id: 'steluta', title: 'Ah! vous dirai-je, maman', tag: 'melodie tradițională franceză, domeniu public', bpm: 84, pedal: false, from: 'C4', to: 'C6',
-      note: 'Melodia cunoscută în multe limbi (la noi, „Sclipește, mică stea”). Doar cinci sunete în sus, apoi coborâre.',
+      note: 'Melodia cunoscută în multe limbi (la noi, „Sclipește, mică stea”). Doar șase note vecine (Do–La): un salt de cvintă în sus, apoi coborâre pe trepte.',
       seq: 'C4:1 C4:1 G4:1 G4:1 A4:1 A4:1 G4:2 F4:1 F4:1 E4:1 E4:1 D4:1 D4:1 C4:2 G4:1 G4:1 F4:1 F4:1 E4:1 E4:1 D4:2 G4:1 G4:1 F4:1 F4:1 E4:1 E4:1 D4:2 C4:1 C4:1 G4:1 G4:1 A4:1 A4:1 G4:2 F4:1 F4:1 E4:1 E4:1 D4:1 D4:1 C4:2' },
     { id: 'clopotei', title: 'Clopoței (motiv original)', tag: 'motiv original, pentatonică Do', bpm: 92, pedal: true, from: 'C4', to: 'C6',
       note: 'Compus pentru această școală. Folosește doar Do Re Mi Sol La, deci nu poate suna „greșit”. Cu pedala, notele se amestecă ca într-o cutie muzicală.',
       seq: 'E5:.5 G5:.5 A5:1 G5:.5 E5:.5 D5:1 C5:.5 D5:.5 E5:1 G5:1 E5:2 E5:.5 G5:.5 A5:1 C6:1 A5:.5 G5:.5 E5:2 D5:.5 E5:.5 D5:.5 C5:.5 C5:3 R:1' },
     { id: 'cristal', title: 'Cutia de cristal (motiv original)', tag: 'motiv original, ritm de 3/4', bpm: 66, pedal: true, from: 'C4', to: 'C6',
       note: 'Compus pentru această școală, în 3/4, rar și liniștit. Pedala se schimbă la fiecare măsură (la fiecare trei bătăi), apăsând-o din nou imediat după ridicare.',
-      seq: 'C5:1 E5:1 G5:1 C6:2 G5:1 A5:1 G5:1 E5:1 F5:1 E5:1 D5:2 R:1 D5:1 F5:1 A5:1 G5:2 E5:1 E5:1 D5:1 C5:1 C5:3' },
+      seq: 'C5:1 E5:1 G5:1 C6:2 G5:1 A5:1 G5:1 E5:1 F5:1 E5:1 D5:1 D5:1 F5:1 A5:1 G5:2 E5:1 E5:1 D5:1 C5:1 C5:3' },
   ];
 
   /* ---------- lecții ---------- */
@@ -49277,7 +49277,7 @@ button.conga-cell { cursor: pointer; }
     { id: 'ce-este', title: 'Ce este celesta', level: 1, minutes: 5,
       html: `<p>Celesta arată ca un pian mic, dar sunetul vine din <b>lamele de metal</b> (plăci de oțel) lovite de ciocănele cu fetru, fiecare lamelă fiind așezată deasupra unei mici cutii de rezonanță din lemn. De aici sunetul limpede, ca de clopoțel sau de cutie muzicală.</p>
 <p>A fost patentată de Auguste Mustel la Paris, în 1886. Cea mai cunoscută apariție în orchestră este „Dansul Zânei Drajeu” din baletul <i>Spărgătorul de nuci</i> de Ceaikovski (1892).</p>
-<p>Se cântă ca un pian: cu degetele pe clape, cu o pedală de sustain în dreapta. Nu poți sufla mai tare sau mai încet cu pedala, dar poți lovi clapa mai ușor sau mai apăsat, iar sunetul se schimbă puțin.</p>
+<p>Se cântă ca un pian: cu degetele pe clape, cu o pedală de sustain în dreapta. Pedala nu schimbă volumul, dar poți lovi clapa mai ușor sau mai apăsat, iar intensitatea se schimbă puțin.</p>
 <p><b>Încearcă:</b> apasă clapele de mai jos. Poți și tasta literele A S D F G H J K de pe tastatură.</p>`,
       demo(el) { const d = mini(el, { title: 'Prima atingere', hint: 'Apasă orice clapă și ascultă cum se stinge sunetul.' }); d.kb.onPress = (m) => { d.out.textContent = 'Ai lovit lamela scrisă ' + full(m) + '.'; }; } },
     { id: 'octava', title: 'Scris și sunet: o octavă mai sus', level: 1, minutes: 7,
@@ -50155,7 +50155,7 @@ button.conga-cell { cursor: pointer; }
     { id: 'oda', title: 'Oda bucuriei (Beethoven, tema)', bpm: 84, note: 'Tot cântecul stă în poziția Do–Sol: degetul 1 pe Do, 5 pe Sol.',
       fingers: { C4: 1, D4: 2, E4: 3, F4: 4, G4: 5 },
       seq: 'E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2 E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:.5 C4:2' },
-    { id: 'maria', title: 'Mary Had a Little Lamb (tradițional)', bpm: 90, note: 'Trei note vecine, ideal pentru legato.',
+    { id: 'maria', title: 'Mary Had a Little Lamb (tradițional)', bpm: 90, note: 'Mai ales note vecine (Do–Re–Mi), cu un salt la Sol; ideal pentru legato.',
       seq: 'E4 D4 C4 D4 E4 E4 E4:2 D4 D4 D4:2 E4 G4 G4:2 E4 D4 C4 D4 E4 E4 E4 E4 D4 D4 E4 D4 C4:4' },
     { id: 'steluta', title: 'Twinkle, Twinkle (melodie tradițională franceză)', bpm: 84, note: 'Atenție la saltul de cvintă Do–Sol și la mutarea mâinii spre La.',
       seq: 'C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2 G4 G4 F4 F4 E4 E4 D4:2 G4 G4 F4 F4 E4 E4 D4:2 C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2' },
@@ -50170,7 +50170,7 @@ button.conga-cell { cursor: pointer; }
   }
 
   /* ---------- tab Game și acorduri ---------- */
-  function scaleSeq(toks) { const up = toks, down = toks.slice(0, -1).reverse(); return up.join(' ') + ' ' + down.join(' ') + ' ' + toks[0] + ':2'; }
+  function scaleSeq(toks) { const up = toks, down = toks.slice(0, -1).reverse(); return up.join(' ') + ' ' + down.slice(0, -1).join(' ') + ' ' + toks[0] + ':2'; }
   const SCALES = [
     { id: 'sc-do', title: 'Do major', toks: ['C4', 'D4', 'E4', 'F4', 'G4', 'A4', 'B4', 'C5'], fingers: { C4: 1, D4: 2, E4: 3, F4: 1, G4: 2, A4: 3, B4: 4, C5: 5 }, note: 'Fără alterații: doar clape albe. Cifrele sunt digitația de pian pentru mâna dreaptă, la urcare (adaptare, poți alege altă digitație comodă).' },
     { id: 'sc-sol', title: 'Sol major (un diez: Fa♯)', toks: ['G3', 'A3', 'B3', 'C4', 'D4', 'E4', 'F#4', 'G4'] },
@@ -50802,7 +50802,7 @@ button.conga-cell { cursor: pointer; }
   const parse = (s) => s.split(/\s+/).map((t) => { const [n, b] = t.split(':'); return { m: M.midi(n), b: Number(b) }; });
   const PIECES = [
     { id: 'oda', title: 'Oda bucuriei (Beethoven, tema)', tag: 'domeniul public', bpm: 100, notes: parse('E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 E4:1.5 D4:.5 D4:2 E4:1 E4:1 F4:1 G4:1 G4:1 F4:1 E4:1 D4:1 C4:1 C4:1 D4:1 E4:1 D4:1.5 C4:.5 C4:2'), hint: 'Do major, doar clapele albe Do–Sol. Tema începe pe Mi.' },
-    { id: 'clair', title: 'Au clair de la lune (cântec popular francez)', tag: 'domeniul public', bpm: 90, notes: parse('C4:1 C4:1 C4:1 D4:1 E4:2 D4:2 C4:1 E4:1 D4:1 D4:1 C4:4'), hint: 'Cinci clape albe consecutive: Do Re Mi.' },
+    { id: 'clair', title: 'Au clair de la lune (cântec popular francez)', tag: 'domeniul public', bpm: 90, notes: parse('C4:1 C4:1 C4:1 D4:1 E4:2 D4:2 C4:1 E4:1 D4:1 D4:1 C4:4'), hint: 'Trei clape albe consecutive: Do Re Mi.' },
     { id: 'mary', title: 'Mary Had a Little Lamb (cântec pentru copii)', tag: 'domeniul public', bpm: 100, notes: parse('E4:1 D4:1 C4:1 D4:1 E4:1 E4:1 E4:2 D4:1 D4:1 D4:2 E4:1 G4:1 G4:2 E4:1 D4:1 C4:1 D4:1 E4:1 E4:1 E4:1 E4:1 D4:1 D4:1 E4:1 D4:1 C4:4'), hint: 'Pune degetele pe Do–Sol: câte un deget pe clapă.' },
   ];
   const BASS = (() => { const r = [45, 43, 41, 40], pat = [0, 0, 12, 0, 0, 7, 12, 7], out = []; r.forEach((root) => pat.forEach((o) => out.push({ m: root + o, b: 0.5 }))); return out; })();
@@ -50983,7 +50983,7 @@ button.conga-cell { cursor: pointer; }
       html: '<p>Tema din <b>Oda bucuriei</b> (Beethoven, Simfonia a IX-a) se cântă numai cu clape albe, între Do4 și Sol4 – ideală pentru prima piesă. Mergi pe pași apropiați: de la Mi urci la Fa și Sol, apoi cobori treptat până la Do.</p><p>Notația: <b>Mi Mi Fa Sol · Sol Fa Mi Re · Do Do Re Mi · Mi. Re Re</b> și apoi <b>Mi Mi Fa Sol · Sol Fa Mi Re · Do Do Re Mi · Re. Do Do</b> („Mi.” = notă punctată, mai lungă).</p><p>Apasă „Învață”: clapa verde arată nota următoare și numără greșelile. Începe încet; ritmul vine după note.</p>',
       demo: odaDemo },
     { id: 'armonici', title: 'Armonici: din ce e făcut un timbru', level: 2, minutes: 9,
-      html: '<p>Orice sunet periodic este o sumă de <b>armonici</b>: sinusuri la frecvențele f, 2f, 3f, 4f… Dacă fundamentala (f) este 110 Hz, armonicele sunt 220, 330, 440 Hz etc. Ce diferențiază vocea de o flaut sau o trompetă este în mare parte <i>cât de puternice</i> sunt armonicele.</p><p>Mai jos construiești singur o undă (sinteză aditivă): fiecare cursor este amplitudinea unei armonici. Butoanele de presetare reproduc undele clasice: pătratul are doar armonici impare (1, 3, 5…), dinte de fierăstrău le are pe toate, cu amplitudine 1/n.</p><p>Notă: la presetarea „Triunghi”, fazele alternante ale undei reale nu sunt redate, dar spectrul (și deci timbrul) este practic același.</p>',
+      html: '<p>Orice sunet periodic este o sumă de <b>armonici</b>: sinusuri la frecvențele f, 2f, 3f, 4f… Dacă fundamentala (f) este 110 Hz, armonicele sunt 220, 330, 440 Hz etc. Ce diferențiază vocea de un flaut sau o trompetă este în mare parte <i>cât de puternice</i> sunt armonicele.</p><p>Mai jos construiești singur o undă (sinteză aditivă): fiecare cursor este amplitudinea unei armonici. Butoanele de presetare reproduc undele clasice: pătratul are doar armonici impare (1, 3, 5…), dinte de fierăstrău le are pe toate, cu amplitudine 1/n.</p><p>Notă: la presetarea „Triunghi”, fazele alternante ale undei reale nu sunt redate, dar spectrul (și deci timbrul) este practic același.</p>',
       demo: harmDemo },
     { id: 'filtru', title: 'Filtrul low-pass și cutoff-ul', level: 2, minutes: 9,
       html: '<p>Filtrul <b>low-pass</b> lasă să treacă frecvențele joase și atenuează tot ce e deasupra unei frecvențe numite <b>cutoff</b> (frecvența de tăiere). Pe măsură ce închizi filtrul (cutoff mai mic), armonicele înalte dispar și sunetul devine mai întunecat, „înfundat”; deschis, sunetul e strălucitor.</p><p>Aici filtrul scade cu 12 dB pe octavă peste cutoff (un filtru cu doi poli; unele sintetizatoare clasice au 24 dB/octavă, deci taie mai abrupt).</p><p>Apasă „Ține nota”, mișcă cursorul de cutoff și urmărește cum dispar armonicele în spectru. „Baleierea automată” face același lucru pentru tine.</p>',
@@ -51616,7 +51616,7 @@ button.conga-cell { cursor: pointer; }
   /* Digitații (flaut Boehm, scris): stânga [T=deget mare, 1 2 3, G=Sol♯] | dreapta [1 2 3, E=Mi♭] */
   const FING = {
     62: 'T123|123', 63: 'T123|123E', 64: 'T123|12', 65: 'T123|1', 66: 'T123|3', 67: 'T123|',
-    68: 'T123G|', 69: 'T12|', 70: 'T1|1', 71: 'T1|', 72: '1|', 73: '|',
+    68: 'T123G|', 69: 'T12|', 70: 'T1|1', 71: 'T1|', 72: '2|', 73: '|',
   };
   const fingOf = (w) => FING[w] != null ? FING[w] : (w >= 74 && w <= 83 ? FING[w - 12] : null);
   const regOf = (w) => (w <= 73 ? 1 : w <= 85 ? 2 : w <= 97 ? 3 : 4);
@@ -51828,7 +51828,7 @@ button.conga-cell { cursor: pointer; }
     { id: 'oda', title: 'Oda bucuriei (Beethoven, domeniu public)', bpm: 96, n: [[76, 1], [76, 1], [77, 1], [79, 1], [79, 1], [77, 1], [76, 1], [74, 1], [72, 1], [72, 1], [74, 1], [76, 1], [76, 1.5], [74, 0.5], [74, 2],
       [76, 1], [76, 1], [77, 1], [79, 1], [79, 1], [77, 1], [76, 1], [74, 1], [72, 1], [72, 1], [74, 1], [76, 1], [74, 1.5], [72, 0.5], [72, 2]] },
     { id: 'frere', title: 'Frère Jacques (tradițional)', bpm: 100, n: [[72, 1], [74, 1], [76, 1], [72, 1], [72, 1], [74, 1], [76, 1], [72, 1], [76, 1], [77, 1], [79, 2], [76, 1], [77, 1], [79, 2],
-      [79, .5], [81, .5], [79, .5], [77, .5], [76, 1], [72, 1], [79, .5], [81, .5], [79, .5], [77, .5], [76, 1], [72, 1], [72, 1], [67 + 12, 1], [72, 2], [72, 1], [67 + 12, 1], [72, 2]] },
+      [79, .5], [81, .5], [79, .5], [77, .5], [76, 1], [72, 1], [79, .5], [81, .5], [79, .5], [77, .5], [76, 1], [72, 1], [72, 1], [67, 1], [72, 2], [72, 1], [67, 1], [72, 2]] },
     { id: 'mary', title: 'Mary Had a Little Lamb (tradițional)', bpm: 104, n: [[76, 1], [74, 1], [72, 1], [74, 1], [76, 1], [76, 1], [76, 2], [74, 1], [74, 1], [74, 2], [76, 1], [79, 1], [79, 2],
       [76, 1], [74, 1], [72, 1], [74, 1], [76, 1], [76, 1], [76, 1], [76, 1], [74, 1], [74, 1], [76, 1], [74, 1], [72, 4]] },
   ];
@@ -52246,7 +52246,7 @@ button.conga-cell { cursor: pointer; }
       h('div.card', h('h3', 'Regula de aur'), h('p', 'Corn englez în Fa: ce vezi scris, sună cu o cvintă perfectă (7 semitonuri) mai jos. Scrii „în sus” o cvintă ca să obții nota scrisă din cea care trebuie să sune.'),
         h('div.cornenglez-range', { 'aria-label': 'Ambitus scris și ambitus real' },
           h('i.w', { style: { left: pct(LOW) + '%', width: pct(HIGH) - pct(LOW) + '%' }, title: 'Scris' }), h('i.s', { style: { left: pct(LOW - SHIFT) + '%', width: pct(HIGH) - pct(LOW) + '%' }, title: 'Sună' })),
-        h('p.muted.small', 'Sus (verde): ambitus scris, aproximativ Si3–Sol6. Jos (auriu): sunetul real, aproximativ Mi3–Do5. Limitele exacte diferă după instrument și interpret (unele modele coboară până la Si♭ scris); simplificare didactică.')),
+        h('p.muted.small', 'Sus (verde): ambitus scris, aproximativ Si3–Sol6. Jos (auriu): sunetul real, aproximativ Mi3–Do6. Limitele exacte diferă după instrument și interpret (unele modele coboară până la Si♭ scris); simplificare didactică.')),
       h('div.card', h('h3', 'Cele 12 note'), tbl),
       h('div.card', h('h3', 'Tonalitatea'), h('p', 'Partea scrisă pentru corn englez are cu o cvintă mai sus decât tonalitatea reală, adică cu un diez în plus sau cu un bemol în minus în armură.'),
         h('table.prose', h('tr', h('th', 'Tonalitate reală (sună)'), h('th', 'Tonalitate scrisă')), keys.map(([a, b]) => h('tr', h('td', a + ' major'), h('td', b + ' major'))))),
@@ -52587,7 +52587,7 @@ button.conga-cell { cursor: pointer; }
     piesa(el) { phraseDemo(el, PIECES[0].seq, PIECES[0].bpm); },
   };
   function phraseDemo(el, str, bpm) {
-    const ev = seq(str), box = h('div.shaku-seq'), spans = ev.map((e) => h('span', e.rest ? 'ma' : (NOTES.find((n) => n.m === (e.m > 72 + 2 ? e.m - 12 : e.m)) || {}).n + (e.m >= 74 ? '+' : '') + (e.br ? ' ’' : '')));
+    const ev = seq(str), box = h('div.shaku-seq'), spans = ev.map((e) => h('span', e.rest ? 'ma' : (NOTES.find((n) => n.m === (e.m >= 74 ? e.m - 12 : e.m)) || {}).n + (e.m >= 74 ? '+' : '') + (e.br ? ' ’' : '')));
     box.append(...spans); let pl = null;
     const b = h('button.btn.primary.shaku-opt', { type: 'button', onclick: () => { if (pl) { pl.stop(); pl = null; return; } b.textContent = 'Oprește'; pl = playPhrase(ev, bpm, (i) => spans.forEach((s, j) => s.classList.toggle('on', j === i)), () => { pl = null; b.textContent = 'Ascultă'; }); } }, 'Ascultă');
     el.append(h('div.stage.shaku-demo', box, h('div.small.muted', '’ = respirație. Fiecare notă ține câțiva timpi.'), b));
@@ -53372,7 +53372,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
   const L = (id, title, level, minutes, html, demo) => ({ id, title, level, minutes, html, demo });
   const lessons = [
     L('instrument', 'Cunoaște duduk-ul', 1, 6,
-      '<p>Duduk-ul este un instrument armean de suflat, din lemn (tradițional de caisă), cu <b>trestie dublă</b> (ghamîș): două lamele subțiri de trestie se apropie și vibrează între ele, ca la oboi. Tubul are, în varianta clasică, <b>8 găuri pe față</b> și <b>una pe spate</b>, pentru police.</p><p>Timbrul este cald și nazal. UNESCO a înscris muzica duduk-ului în lista patrimoniului imaterial (2005).</p><p>Apasă notele de mai jos și urmărește cum se schimbă digitația.</p>', holeDemo),
+      '<p>Duduk-ul este un instrument armean de suflat, din lemn (tradițional de caisă), cu <b>trestie dublă</b> (ghamîș): două lamele subțiri de trestie se apropie și vibrează între ele, ca la oboi. Tubul are, în varianta clasică, <b>8 găuri pe față</b> și <b>una pe spate</b>, pentru police.</p><p>Timbrul este cald și nazal. UNESCO a proclamat „Duduk-ul și muzica lui” capodoperă a patrimoniului oral și imaterial al umanității în 2005 (înscris pe Lista reprezentativă în 2008).</p><p>Apasă notele de mai jos și urmărește cum se schimbă digitația.</p>', holeDemo),
     L('pozitia', 'Poziția și prinderea', 1, 6,
       '<p>Ține duduk-ul în fața ta, ușor înclinat în jos. Mâna stângă acoperă găurile de sus, cea dreaptă pe cele de jos; policele sprijină și acoperă gaura de pe spate. Folosește <b>pulpa</b> degetelor, nu vârfurile, ca să acoperi complet găurile.</p><p>Umerii relaxați, spatele drept. Ghamîșul se ia în gură ușor, cu buzele moi peste dinți, fără să strângi. Exersează apăsarea notelor de mai jos și fii atent că toate găurile acoperite sunt etanșe.</p>', holeDemo),
     L('trestia', 'Trestia și suflul', 1, 8,
@@ -54320,7 +54320,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
 
   /* Digitații verificate (note scrise). Clarino = aceeași digitație + clapa de registru (o duodecimă mai sus). */
   const BASE = {
-    55: 'T 1 2 3 4 5 6', 57: 'T 1 2 3 4 5', 59: 'T 1 2 3 4', 60: 'T 1 2 3', 62: 'T 1 2', 64: 'T 1', 65: 'T', 67: '', 69: 'A',
+    55: 'T 1 2 3 4 5 6', 57: 'T 1 2 3 4 5', 59: 'T 1 2 3 5', 60: 'T 1 2 3', 62: 'T 1 2', 64: 'T 1', 65: 'T', 67: '', 69: 'A',
   };
   const NOTES = [55, 57, 59, 60, 62, 64, 65, 67, 69, 74, 76, 79, 81, 83, 84];
   const fingerOf = (m) => (m >= 72 ? (BASE[m - 19] || '') + ' R' : BASE[m]).split(' ').filter(Boolean);
@@ -54455,7 +54455,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
       h('div.row', { style: { justifyContent: 'space-between' } }, h('span.eyebrow', { style: { color: '#e0a443' } }, 'Clarinet bas în Si♭'), vibBtn),
       h('div.clarinetbas-body', diagBox, readout),
       h('div.scroll-x', row),
-      h('p.small.muted', 'Ține apăsat o clapă ca să cânți. Tastatură: A S D F G H J K L ; pentru notele din chalumeau și gât, Q W E R T Y pentru clarino. Notele din clarino au fundal mai deschis.'));
+      h('p.small.muted', 'Ține apăsat o clapă ca să cânți. Tastatură: A S D F G H J K L pentru notele din chalumeau și gât; ; Q W E R T pentru clarino. Notele din clarino au fundal mai deschis.'));
     el.append(stage, h('p.note', 'Notele sunt cele scrise în partitură; sunetul real e o nonă mare mai jos (de pildă, Do scris sună Si♭ mai grav). Aici ai doar notele cu digitații sigure; restul gamei (cu semitonuri) se învață cu profesorul și tabela producătorului.'));
   }
 
@@ -54597,7 +54597,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
     html: '<p>Prima notă se face mai întâi doar cu <b>muștiucul și gâtul</b>, apoi cu instrumentul întreg. Cea mai ușoară notă e <b>Sol scris</b> (Sol4), fără niciun deget apăsat; pentru clarinetul bas, Sol4 scris sună Fa3.</p><ol><li>Pune ambușura, trage aer adânc.</li><li>Pronunță în gând „tu”, cu limba atingând vârful trestiei.</li><li>Ține nota 4 timpi, fără să strângi mușchii feței.</li></ol><p>Dacă sunetul „țipă” sau se aud ciripituri, ai prea multă presiune cu buza sau muștiucul e prea înăuntru.</p>',
     demo: tonesDemo([[67, 'Sol4 scris (Fa3)'], [60, 'Do4 scris (Si♭2)']]) });
   L.push({ id: 'chalumeau', title: 'Registrul chalumeau: Sol–Do', level: 1, minutes: 10,
-    html: '<p>Notele grave ale clarinetului se numesc <b>chalumeau</b> (după vechiul instrument cu același nume): grave, pline, calde. Se obțin acoperind orificiile treptat, de jos în sus: de la Sol3 (toate orificiile acoperite) până la Do4.</p><table><tr><th>Scris</th><th>Digitație</th></tr><tr><td>Sol3</td><td>T + 1 2 3 + 1 2 3 (dreapta)</td></tr><tr><td>La3</td><td>T + 1 2 3 + 1 2 (dreapta)</td></tr><tr><td>Si3</td><td>T + 1 2 3 + 1 (dreapta)</td></tr><tr><td>Do4</td><td>T + 1 2 3 (stânga)</td></tr></table><p>Pe măsură ce ridici degetele, sunetul urcă. Păstrează aerul constant, nu sufla mai tare la note mai grave.</p>',
+    html: '<p>Notele grave ale clarinetului se numesc <b>chalumeau</b> (după vechiul instrument cu același nume): grave, pline, calde. Se obțin acoperind orificiile treptat, de jos în sus: de la Sol3 (toate orificiile acoperite) până la Do4.</p><table><tr><th>Scris</th><th>Digitație</th></tr><tr><td>Sol3</td><td>T + 1 2 3 + 1 2 3 (dreapta)</td></tr><tr><td>La3</td><td>T + 1 2 3 + 1 2 (dreapta)</td></tr><tr><td>Si3</td><td>T + 1 2 3 + 2 (dreapta, doar mijlociul)</td></tr><tr><td>Do4</td><td>T + 1 2 3 (stânga)</td></tr></table><p>Pe măsură ce ridici degetele, sunetul urcă. Păstrează aerul constant, nu sufla mai tare la note mai grave.</p>',
     demo: tonesDemo([[55], [57], [59], [60]]) });
   L.push({ id: 'gama', title: 'Gama Do major în chalumeau', level: 2, minutes: 10,
     html: '<p>Continuăm: Do4, Re4, Mi4, Fa4 se obțin ridicând pe rând degetele de la mâna stângă (T 1 2 3 → T 1 2 → T 1 → T), apoi Sol4 este fără niciun deget. Cântă gama încet, cu note egale, apoi coboară.</p><ul><li>Atac moale cu „tu”, apoi legato.</li><li>Degetele merg pe orificii fără să bată tare.</li><li>Respiri după frază, nu în mijlocul gamei.</li></ul><p class="note">Sună o nonă mare mai jos: Do scris sună Si♭.</p>',
@@ -55050,7 +55050,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
   } };
 
   function trainer(el) {
-    el.append(h('p.muted', 'Două jocuri pe note din registrul sousafonului (Si1–Mi4 aproape). Scorurile se salvează pe acest dispozitiv.'));
+    el.append(h('p.muted', 'Două jocuri pe note din registrul sousafonului (La1–Mi♭4). Scorurile se salvează pe acest dispozitiv.'));
     const range = [];
     for (let m = 33; m <= 63; m++) range.push(m);
 
@@ -56225,7 +56225,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
       '<p><b>Notele (scrise):</b> Mi Mi Fa Sol | Sol Fa Mi Re | Do Do Re Mi | Mi (pătrime cu punct) Re (optime) Re (două timpi).</p>' +
       '<ul><li>Ascultă mai întâi de la început până la sfârșit.</li><li>Folosește „Exersează pas cu pas”: lovești doar lamela marcată.</li><li>Apoi cântă fără ajutorul ecranului, lent, cu metronomul.</li></ul>' },
     { id: 'iacob', title: 'Frate Iacob: sărituri și cvintă', level: 2, minutes: 8, demo: demoMelody('iacob'), html:
-      '<p>„Frate Iacob” este o melodie populară cunoscută în multe limbi. Are câteva sărituri: Do – Sol este o <b>cvintă</b> (cinci trepte), iar Mi – Sol o <b>terță</b>.</p>' +
+      '<p>„Frate Iacob” este o melodie populară cunoscută în multe limbi. Are câteva sărituri: Mi – Do (în jos) este o <b>terță</b>, iar Do – Sol grav, la final, este o <b>cvartă</b>.</p>' +
       '<p>Ritmul amestecă pătrimi cu optimi (G A G F la mijloc), deci numără „1 și 2 și” în minte.</p>' +
       '<ul><li>Joacă fiecare frază de două măsuri separat, apoi leagă-le cu următoarea.</li><li>Ultima frază coboară în Sol grav (Sol4 scris): privește rândul de jos, la stânga.</li></ul>' },
     { id: 'twinkle', title: 'Twinkle, twinkle: salturi mari și repetiții', level: 2, minutes: 8, demo: demoMelody('twinkle'), html:
@@ -56245,7 +56245,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
       '<p class="note">Începe încet și lovește cu aceeași forță ambele ciocănele: ele trebuie să atingă lamelele în același moment.</p>' },
     { id: 'jingle', title: 'Piesă de sezon: Jingle Bells', level: 2, minutes: 9, demo: demoMelody('jingle'), html:
       '<p>„Jingle Bells” a fost compusă de James Lord Pierpont (1857) și este din domeniul public. Prima frază folosește aceeași notă de multe ori, deci tot ce contează e un ritm egal.</p>' +
-      '<ul><li>E E E (Mi Mi Mi, trei lovituri egale, ultima de două timpi).</li><li>E G C D E: mișcare spre Do și apoi pe Mi.</li><li>Folosește D S alternat și ține tempoul constant.</li></ul>' },
+      '<ul><li>E E E (Mi Mi Mi: două lovituri de un timp și a treia de două timpi).</li><li>E G C D E: mișcare spre Do și apoi pe Mi.</li><li>Folosește D S alternat și ține tempoul constant.</li></ul>' },
     { id: 'gliss', title: 'Glissando și numărarea pauzelor', level: 3, minutes: 9, demo: demoGliss, html:
       '<p>Glockenspielul apare în orchestră cu accente scurte, luminoase. Rolul tău este adesea ca să <b>numeri pauzele</b> corect și să intri precis.</p>' +
       '<ul><li><b>Glissando</b>: ciocănelul alunecă pe lamele, de jos în sus; sunetul seamănă cu o scară foarte rapidă.</li><li><b>Pauze lungi</b>: numără măsurile cu voce în gând (1 2 3 4, 2 2 3 4…).</li><li><b>Intrarea</b>: pregătește ciocănelele deasupra lamelei cu o măsură înainte.</li></ul>' },
@@ -56473,7 +56473,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
   }
 
   const RHYTHMS = [
-    { id: 'alt', name: 'Alternare simplă D–S', desc: 'Patru note egale, mâinile alternează. Baza oricărei improvizații.', steps: [4, 5, 4, 5, 4, 6, 4, 5], spb: 2, bpm: 80 },
+    { id: 'alt', name: 'Alternare simplă D–S', desc: 'Opt note egale (patru pulsații), mâinile alternează. Baza oricărei improvizații.', steps: [4, 5, 4, 5, 4, 6, 4, 5], spb: 2, bpm: 80 },
     { id: 'baza', name: 'Bătaie de bază 4/4', desc: 'Dingul pe prima pulsație, tonale pe celelalte.', steps: [0, -1, 4, -1, 5, -1, 4, -1], spb: 2, bpm: 76 },
     { id: 'leg', name: 'Legănat în 6/8', desc: 'Două pulsații a câte trei optimi, ca un leagăn.', steps: [0, -1, 4, 6, -1, 5], spb: 3, bpm: 84 },
     { id: 'val', name: 'Val în 3/4', desc: 'Trei timpi, dingul pe primul.', steps: [0, -1, 3, 4, 3, -1], spb: 2, bpm: 84 },
@@ -56800,7 +56800,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
     },
     {
       id: 'alternare', title: 'Alternarea mâinilor', level: 1, minutes: 7,
-      html: '<p>Cheia unui ritm curgător este alternarea: dreapta (D), stânga (S), dreapta… Fiecare mână lovește aproape de nota pe care o ajunge ușor, ca să nu încrucișezi brațele. Mâna dominantă o să preia, de obicei, nota mai importantă.</p><p>Începe cu un pas lent: patru note egale, alternând mâinile. Sub fiecare notă vezi litera mâinii sugerate.</p>',
+      html: '<p>Cheia unui ritm curgător este alternarea: dreapta (D), stânga (S), dreapta… Fiecare mână lovește aproape de nota pe care o ajunge ușor, ca să nu încrucișezi brațele. Mâna dominantă o să preia, de obicei, nota mai importantă.</p><p>Începe cu un pas lent: note egale, alternând mâinile. Sub fiecare notă vezi litera mâinii sugerate.</p>',
       demo(el) { patternPlayer(el, RHYTHMS.slice(0, 1)); },
     },
     {
@@ -58273,7 +58273,7 @@ button.taiko-c { cursor: pointer; height: 38px; }
       } },
     { id: 'pauza', title: 'Pauza și kiai', level: 2, minutes: 8,
       html: '<p>Pauza face parte din muzică: bachi se oprește <b>sus</b>, corpul rămâne gata. Numără în minte și ține postura; a doua lovitură va suna mai sigur.</p><p>În multe ansambluri, interpreții strigă scurt în momentele de forță (<b>kiai</b>), ca semn de energie și de sincronizare. Poate fi un „ho!” sau un „sa!”; nu e obligatoriu la început.</p><p>Exersează tiparul „Don – ka” cu pauze mari între fraze și numără 1-2-3-4.</p>',
-      demo(el) { pcdemo(el, 'dokoka'); } },
+      demo(el) { pcdemo(el, 'donka'); } },
     { id: 'piesa', title: 'Prima piesă: „Valuri” (originală)', level: 3, minutes: 12,
       html: '<p>Piesa de mai jos este un <b>motiv original</b> compus pentru acest curs (nu o piesă tradițională). Are opt măsuri și crește în volum și în număr de straturi: pulsul, don–ka, doko, ostinato, trei straturi, final.</p><p>Exersează în ordine: citește silabele cu voce tare, bate pe masă, apoi cântă pe toba virtuală cu metronomul. Poți schimba tempo-ul.</p>',
       demo(el) {
@@ -58716,7 +58716,7 @@ button.taiko-c { cursor: pointer; height: 38px; }
   // [bol, timp în bătăi, forță]; -1 = doar pauză (nu e nevoie, pauza = timp)
   const PIECES = [
     { id: 'unda', name: 'Undă (motiv original)', bpm: 44, long: 1.3, seq: [[3, 0, 0.6], [1, 4, 0.55], [0, 8, 0.7], [3, 12, 0.5], [4, 14, 0.5], [5, 16, 0.65]], note: 'Șase lovituri rare. Lasă fiecare sunet să se stingă aproape de tot înainte de următorul.' },
-    { id: 'perechi', name: 'Perechi (motiv original)', bpm: 52, long: 1, seq: [[0, 0, 0.7], [3, 0, 0.5], [1, 4, 0.6], [4, 4, 0.45], [2, 8, 0.65], [5, 8, 0.5], [0, 12, 0.7], [3, 12, 0.5], [5, 12, 0.4]], note: 'Două boluri lovite împreună, apoi alte două. Ascultă cum se amestecă parțialele.' },
+    { id: 'perechi', name: 'Perechi (motiv original)', bpm: 52, long: 1, seq: [[0, 0, 0.7], [3, 0, 0.5], [1, 4, 0.6], [4, 4, 0.45], [2, 8, 0.65], [5, 8, 0.5], [0, 12, 0.7], [3, 12, 0.5], [5, 12, 0.4]], note: 'Perechi de boluri lovite împreună; la final se adaugă și un al treilea. Ascultă cum se amestecă parțialele.' },
     { id: 'urcus', name: 'Urcuș și odihnă (motiv original)', bpm: 60, long: 0.9, seq: [[0, 0, 0.55], [1, 1.5, 0.55], [2, 3, 0.6], [3, 4.5, 0.6], [4, 6, 0.65], [5, 7.5, 0.75], [3, 12, 0.4], [0, 16, 0.6]], note: 'Gama urcă în pași egali, apoi urmează o pauză lungă și două lovituri blânde.' },
   ];
   function piecePlayer(root) {
@@ -59135,7 +59135,7 @@ button.taiko-c { cursor: pointer; height: 38px; }
     },
     {
       id: 'palma', title: 'Palma în centru: bătaia de bază', level: 1, minutes: 6,
-      html: `<p>Lovitura de bază se face cu <strong>palma sau cu degetele întinse</strong>, într-un loc între centru și margine, cu o mișcare scurtă, care sare imediat de pe piele (ca atunci când atingi o plită fierbinte). Sunetul are două părți: un „bum” surd al pielii și foșnetul zurgălăilor.</p>
+      html: `<p>Lovitura de bază se face cu <strong>palma sau cu degetele întinse</strong>, spre centrul pielii, nu chiar la margine, cu o mișcare scurtă, care sare imediat de pe piele (ca atunci când atingi o plită fierbinte). Sunetul are două părți: un „bum” surd al pielii și foșnetul zurgălăilor.</p>
 <p>Exersează <strong>sferturi egale</strong> cu metronomul: o bătaie la fiecare click. Contează să fie la timp și egale ca tărie, nu să fie tari.</p>`,
       demo(el) {
         const st = h('div.tamb-demo'); el.append(st);
@@ -59164,7 +59164,7 @@ button.taiko-c { cursor: pointer; height: 38px; }
     },
     {
       id: 'pop', title: 'Primul ritm pop: pe 2 și 4', level: 1, minutes: 8,
-      html: `<p>În multe cântece pop și rock tamburina cântă frecvent pe <strong>timpii 2 și 4</strong> ai măsurii de patru timpi, împreună cu lovitura de caia (tobă mică) a bateriei. Aici sunt notați în optimi: <code>1 + 2 + 3 + 4 +</code>, iar palmele cad pe „2” și „4”.</p>
+      html: `<p>În multe cântece pop și rock tamburina cântă frecvent pe <strong>timpii 2 și 4</strong> ai măsurii de patru timpi, împreună cu lovitura de tobă mică (snare) a bateriei. Aici sunt notați în optimi: <code>1 + 2 + 3 + 4 +</code>, iar palmele cad pe „2” și „4”.</p>
 <p>Numără tare „unu – DOI – trei – PATRU” și bate doar pe cuvintele scrise cu majuscule. Apoi pornește și al doilea ritm din lista de sus: cel cu atingeri ușoare pe contratimpi („+”).</p>`,
       demo: demoPlayer('..P...P.', 8, 90, PIECES),
     },
