@@ -153,6 +153,7 @@
 button.dizi-hole { cursor: pointer; touch-action: manipulation; }
 .dizi-hole.x { background: #e0a443; border-color: #3a2e17; color: #14201e; }
 .dizi-hole.hint { outline: 3px solid #d9e2dd; outline-offset: 2px; }
+.dizi-out { color: #e0a443; margin: 0; min-height: 1.5em; }
 .dizi-end { width: 16px; height: 16px; border-radius: 50%; background: #2f3a18; flex: none; }
 .dizi-keys { display: flex; gap: 5px; padding: 3px 14px 0 82px; min-width: max-content; font-size: .75rem; color: #9db0aa; }
 .dizi-keys span { width: 42px; text-align: center; flex: none; }
@@ -374,7 +375,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
       demo(el) {
         css();
         const parts = { emb: ['Embușura', 'Gaura în care sufli, pe o parte a tubului. Buza de jos o acoperă parțial; aerul se frânge de marginea opusă ca la flautul traversier.'], mem: ['Gaura cu membrană', 'Acoperită cu o membrană foarte subțire. Dacă lipsește sau e ruptă, dizi-ul sună mat, fără bâzâit.'], holes: ['Cele șase găuri', 'Se acoperă cu pulpa degetelor. Stânga: arătător, mijlociu, inelar (găurile 1–3, spre gură). Dreapta: aceleași trei degete pe 4–6.'], end: ['Capătul', 'Găurile mici de la capăt nu fac parte din digitații. Nu le acoperi.'] };
-        const out = h('p.note', 'Atinge o parte din desen.');
+        const out = h('p.dizi-out', 'Atinge o parte din desen.');
         const mk = (k, node) => { node.setAttribute('role', 'button'); node.tabIndex = 0; node.style.cursor = 'pointer'; const f = () => { out.replaceChildren(h('b', parts[k][0] + '. '), parts[k][1]); }; node.addEventListener('click', f); node.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') f(); }); };
         const v = holesView({ state: 'oooooo' });
         const t = v.el.firstChild; mk('emb', t.children[0]); mk('mem', t.children[1]);
@@ -385,7 +386,7 @@ button.dizi-hole { cursor: pointer; touch-action: manipulation; }
       html: '<p>Stai drept, cu umerii relaxați. Ține dizi-ul orizontal, puțin spre dreapta, cu embușura la mijlocul buzei de jos. Mâna stângă acoperă găurile 1–3 (cele mai apropiate de gură), mâna dreaptă pe 4–6. Folosești <b>pulpa degetului</b> (partea moale), nu vârful, ca să închizi gaura complet.</p><ul><li>Degetele mari susțin tubul pe dedesubt; nu strânge.</li><li>Degetele rămân curbate, aproape de găuri, și se mișcă mic.</li><li>Verifică în oglindă: umerii jos, bărbia nu se apasă pe tub.</li></ul><p>Atinge găurile de mai jos și vezi ce deget le acoperă.</p>',
       demo(el) {
         css();
-        const lab = h('p.note', 'Atinge o gaură.');
+        const lab = h('p.dizi-out', 'Atinge o gaură.');
         const v = holesView({ interactive: true, state: 'xxxxxx', onChange: () => {} });
         v.el.querySelectorAll('button').forEach((b, i) => b.addEventListener('click', () => { lab.textContent = 'Gaura ' + (i + 1) + ': ' + FINGERS[i] + '.'; }));
         el.append(h('div.stage', v.el, lab));
