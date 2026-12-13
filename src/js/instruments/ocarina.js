@@ -348,7 +348,7 @@
   const SONGS = [
     { id: 'oda', title: 'Odă bucuriei', by: 'Ludwig van Beethoven, tema din Simfonia a IX-a (1824)', bpm: 100, range: 'Do5–Sol5, numai mâna dreaptă se mișcă',
       notes: parse('E5 E5 F5 G5 |G5 F5 E5 D5 |C5 C5 D5 E5 |E5:1.5 D5:.5 D5:2 |E5 E5 F5 G5 |G5 F5 E5 D5 |C5 C5 D5 E5 |D5:1.5 C5:.5 C5:2') },
-    { id: 'frate', title: 'Frate Ioane (Frère Jacques)', by: 'canon tradițional francez, în Sol major', bpm: 104, range: 'Re5–Mi6, cu degetele mari la Re6 și Mi6',
+    { id: 'frate', title: 'Frate Iacob (Frère Jacques)', by: 'canon tradițional francez, în Sol major', bpm: 104, range: 'Re5–Mi6, cu degetele mari la Re6 și Mi6',
       notes: parse('G5 A5 B5 G5 |G5 A5 B5 G5 |B5 C6 D6:2 |B5 C6 D6:2 |D6:.5 E6:.5 D6:.5 C6:.5 B5 G5 |D6:.5 E6:.5 D6:.5 C6:.5 B5 G5 |G5 D5 G5:2 |G5 D5 G5:2') },
     { id: 'grace', title: 'Amazing Grace', by: 'melodie tradițională („New Britain”, 1829), în Fa major, măsura de 3/4', bpm: 92, range: 'Do5–Do6, fără Si♭',
       notes: parse('C5 |F5:2 A5:.5 F5:.5 |A5:2 G5 |F5:2 D5 |C5:2 C5 |F5:2 A5:.5 F5:.5 |A5:2 G5 |C6:3 |C6:2 A5 |C6:1.5 A5:.5 C6:.5 A5:.5 |F5:2 C5 |D5:1.5 F5:.5 F5:.5 D5:.5 |C5:2 C5 |F5:2 A5:.5 F5:.5 |A5:2 G5 |F5:3') },
@@ -607,7 +607,7 @@
 <li><strong>Fa6</strong>: și degetul mic stâng – toate găurile sunt deschise.</li></ul>
 <h3>Cine mai ține instrumentul?</h3>
 <p>La Fa6 nicio gaură nu mai e acoperită, deci ocarina trebuie prinsă în <strong>puncte de sprijin</strong> pregătite din timp:</p>
-<ol><li><strong>Degetul mic drept</strong> se așază pe coadă, dincolo de gaura lui, imediat ce a devenit liber (practic de la Sol5 în sus).</li>
+<ol><li><strong>Degetul mic drept</strong> se așază pe coadă, dincolo de gaura lui, imediat ce a devenit liber (practic de la Re5 în sus).</li>
 <li><strong>Arătătorul stâng</strong>, după ce se ridică pentru Do6, se sprijină pe corp, lângă gaura lui.</li>
 <li><strong>Degetele mari</strong> nu pleacă în aer: se rostogolesc sau alunecă de pe gaură și rămân lipite de corp, dedesubt.</li>
 <li>Muștiucul rămâne rezemat pe buza de jos.</li></ol>
@@ -630,7 +630,7 @@
 <table><thead><tr><th>Notă</th><th>Digitație</th></tr></thead><tbody>
 <tr><td><strong>Fa♯5</strong> (F♯5) = Sol♭5</td><td>ca Sol5, dar cu <em>mijlociul drept</em> pus la loc (arătătorul drept rămâne ridicat)</td></tr>
 <tr><td><strong>Si♭5</strong> (B♭5) = La♯5</td><td>ca Si5, dar cu <em>inelarul stâng</em> pus la loc (mijlociul stâng rămâne ridicat)</td></tr></tbody></table>
-<p>Cu Fa♯ poți cânta în Sol major și Re major; cu Si♭, în Fa major. Găurile nu au aceeași mărime, așa că o digitație încrucișată nimerește rareori perfect: <strong>corectează din suflu</strong>, cu acordorul în față.</p>
+<p>Cu Fa♯ poți cânta în Sol major; cu Si♭, în Fa major. Găurile nu au aceeași mărime, așa că o digitație încrucișată nimerește rareori perfect: <strong>corectează din suflu</strong>, cu acordorul în față.</p>
 <p class="note">Celelalte alterații (Do♯, Re♯/Mi♭, Sol♯/La♭ și cele din registrul acut) diferă mai mult de la un producător la altul. Pentru ele, ia digitațiile din fișa instrumentului tău.</p>`,
       demo(el) { explorer(el, [77, 78, 79, 81, 82, 83], { start: 79, seq: [79, 78, 79, 78, 77, 78, 79, 83, 82, 83, 82, 81, 82, 83], seqLabel: 'Redă Sol–Fa♯ și Si–Si♭', bpm: 76 }); } },
     { id: 'piesa', title: 'Prima piesă: Odă bucuriei', level: 2, minutes: 12,

@@ -524,7 +524,7 @@ ${pt(0, 12, 11)}${pt(1, 38, 53)}${pt(2, 66, 14)}${pt(3, 190, 20)}${pt(4, 190, 52
       tip: 'Aproape totul stă pe coarda Re; La apare ca o coardă liberă, iar la sfârșitul frazei a treia cobori pe coarda Sol pentru La grav (degetul 1). În fraza a treia, perechile de optimi se cântă cu arcuș scurt.',
       lines: ['D2 D2 D3 A0 A0 D3 D2 D1 D0 D0 D1 D2 D2:1.5 D1:0.5 D1:2', 'D2 D2 D3 A0 A0 D3 D2 D1 D0 D0 D1 D2 D1:1.5 D0:0.5 D0:2', 'D1 D1 D2 D0 D1 D2:0.5 D3:0.5 D2 D0 D1 D2:0.5 D3:0.5 D2 D1 D0 D1 G1:2', 'D2 D2 D3 A0 A0 D3 D2 D1 D0 D0 D1 D2 D1:1.5 D0:0.5 D0:2'] },
     { id: 'jacques', title: '„Frère Jacques” (Frate Ioane)', sub: 'canon tradițional francez · Re major · corzile Re, La și Sol', bpm: 100,
-      tip: 'Patru motive, fiecare repetat. La „Sună clopotul” (ultimul rând) treci de pe Re pe coarda Sol și înapoi: pregătește cotul drept din timp. Se poate cânta în canon, a doua voce intrând după primul rând.',
+      tip: 'Patru motive, fiecare repetat. La „Ding, dang, dong” (ultimul rând) treci de pe Re pe coarda Sol și înapoi: pregătește cotul drept din timp. Se poate cânta în canon, a doua voce intrând după primul rând.',
       lines: ['D0 D1 D2 D0 D0 D1 D2 D0', 'D2 D3 A0:2 D2 D3 A0:2', 'A0:0.5 A1:0.5 A0:0.5 D3:0.5 D2 D0 A0:0.5 A1:0.5 A0:0.5 D3:0.5 D2 D0', 'D0 G1 D0:2 D0 G1 D0:2'] },
   ];
 

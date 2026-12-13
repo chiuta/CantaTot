@@ -357,7 +357,7 @@
   const SONGS = [
     {
       id: 'oda', title: '„Odă bucuriei”', by: 'L. van Beethoven, tema din Simfonia a IX-a (domeniu public), în Sol major', bpm: 96,
-      tip: 'Merge numai treaptă cu treaptă, pe tuburi vecine, între Re și Re. Fără înclinare. Atacă fiecare notă cu „tu”.',
+      tip: 'Merge numai treaptă cu treaptă, pe tuburi vecine, între Sol și Re (cu un singur salt, spre Re grav). Fără înclinare. Atacă fiecare notă cu „tu”.',
       notes: n_('B4 B4 C5 D5 | D5 C5 B4 A4 | G4 G4 A4 B4 | B4:1.5 A4:.5 A4:2 | B4 B4 C5 D5 | D5 C5 B4 A4 | G4 G4 A4 B4 | A4:1.5 G4:.5 G4:2 | A4 A4 B4 G4 | A4 B4:.5 C5:.5 B4 G4 | A4 B4:.5 C5:.5 B4 A4 | G4 A4 D4:2 | B4 B4 C5 D5 | D5 C5 B4 A4 | G4 G4 A4 B4 | A4:1.5 G4:.5 G4:2'),
     },
     {
@@ -521,7 +521,7 @@
     {
       id: 'salturi', title: 'Salturi și arpegii', level: 2, minutes: 8,
       html: `<p>Melodiile nu merg numai din tub în tub. Un <strong>salt</strong> înseamnă să treci peste unul sau mai multe tuburi fără să le faci să sune.</p>
-<ul><li><strong>Terța</strong> = sari un tub (Sol → Si). <strong>Cvinta</strong> = sari trei tuburi (Sol → Re). <strong>Octava</strong> = al optulea tub (Sol → Sol), adică sari șapte.</li>
+<ul><li><strong>Terța</strong> = sari un tub (Sol → Si). <strong>Cvinta</strong> = sari trei tuburi (Sol → Re). <strong>Octava</strong> = al optulea tub (Sol → Sol), adică sari șase.</li>
 <li>Oprește aerul cu limba chiar înainte de mișcare, mută naiul hotărât și atacă din nou cu „tu” când tubul e în dreptul buzelor.</li>
 <li>Învață distanțele „din mână”: nu te uita la tuburi, ascultă dacă ai nimerit.</li>
 <li>Pentru notele acute strânge puțin deschiderea buzelor și grăbește aerul; pentru cele grave relaxează și dă mai mult aer, mai lent.</li></ul>

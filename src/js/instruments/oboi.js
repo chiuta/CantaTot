@@ -74,9 +74,9 @@
     { m: 67, f: F('123', '') },
     { m: 68, f: F('123', '', 'gs') },
     { m: 69, f: F('12', '') },
-    { m: 70, f: F('12', '1') },
+    { m: 70, f: F('1', '1') },
     { m: 71, f: F('1', '') },
-    { m: 72, f: F('1', '1') },
+    { m: 72, f: F('2', '') },
     { m: 73, f: F('h23', '123', 'cs') },
     { m: 74, f: F('h23', '123') },
     { m: 75, f: F('h23', '123', 'eb') },
@@ -86,9 +86,9 @@
     { m: 79, f: F('123', '', 'o1') },
     { m: 80, f: F('123', '', 'gs', 'o1') },
     { m: 81, f: F('12', '', 'o2') },
-    { m: 82, f: F('12', '1', 'o2') },
+    { m: 82, f: F('1', '1', 'o2') },
     { m: 83, f: F('1', '', 'o2') },
-    { m: 84, f: F('1', '1', 'o2') },
+    { m: 84, f: F('2', '', 'o2') },
   ];
   const BY = {}; NOTES.forEach((n) => (BY[n.m] = n));
   const PLAYABLE = NOTES.filter((n) => n.f);
@@ -509,8 +509,8 @@
     { id: 'do', title: 'Do grav și Do mediu', level: 2, minutes: 10,
       html: `<p>Două Do-uri, două lumi diferite:</p>
 <ul><li><strong>Do4</strong> (Do central): toate cele șase degete <em>plus</em> <strong>clapa de Do</strong>, apăsată cu degetul mic drept. E una dintre cele mai grave note; cere aer cald, ambușură lejeră și degete care etanșează perfect.</li>
-<li><strong>Do5</strong>: doar <strong>arătătorul stâng și arătătorul drept</strong> – câte un deget la fiecare mână. Din Si (stânga 1) adaugi pur și simplu arătătorul drept.</li></ul>
-<p>Exersează trecerea Si4–Do5–Si4 (un singur deget se mișcă) și apoi Re4–Do4–Re4 (doar degetul mic). Degetul mic drept trebuie să rămână rotunjit, deasupra clapelor lui.</p>
+<li><strong>Do5</strong>: doar <strong>mijlociul stâng</strong> (degetul 2), mâna dreaptă liberă. Din Si (stânga 1) arătătorul se ridică și mijlociul coboară.</li></ul>
+<p>Exersează trecerea Si4–Do5–Si4 (arătătorul și mijlociul stâng își schimbă locul) și apoi Re4–Do4–Re4 (doar degetul mic). Degetul mic drept trebuie să rămână rotunjit, deasupra clapelor lui.</p>
 <p class="note">Lângă clapa de Do sunt clapele de Do♯ și Mi♭, tot pentru degetul mic drept. Le găsești în tabul „Digitații”.</p>`,
       demo(el) { noteStrip(el, [60, 62, 71, 72]); } },
     { id: 'fa', title: 'Fa: două digitații', level: 2, minutes: 10,
@@ -559,7 +559,7 @@
       demo(el) { seqPlayer(el, PIECES[0].s, { bpm: 84, title: 'Odă bucuriei – în Re major', hint: 'Atinge orice notă ca să-i vezi digitația. Alte piese găsești în tabul „Piese”.' }); } },
     { id: 'acut', title: 'Registrul acut: La5–Do6 și clapa II de octavă', level: 3, minutes: 12,
       html: `<p>De la <strong>La5</strong> în sus intră în joc <strong>clapa II de octavă</strong>, clapa laterală de pe corpul superior. O apeși cu <strong>marginea arătătorului stâng</strong>, aproape de încheietura degetului, printr-o mică rotire a mâinii – vârful arătătorului rămâne pe clapa lui.</p>
-<table><tr><th>Nota</th><th>Digitație</th></tr><tr><td>La5</td><td>clapa II + stânga 1 2</td></tr><tr><td>Si♭5</td><td>clapa II + stânga 1 2 | dreapta 1</td></tr><tr><td>Si5</td><td>clapa II + stânga 1</td></tr><tr><td>Do6</td><td>clapa II + stânga 1 | dreapta 1</td></tr></table>
+<table><tr><th>Nota</th><th>Digitație</th></tr><tr><td>La5</td><td>clapa II + stânga 1 2</td></tr><tr><td>Si♭5</td><td>clapa II + stânga 1 | dreapta 1</td></tr><tr><td>Si5</td><td>clapa II + stânga 1</td></tr><tr><td>Do6</td><td>clapa II + stânga 1 | dreapta 1</td></tr></table>
 <p>Sunt aceleași digitații ca la La4–Do5, cu clapa II. Pe oboaiele cu sistem semiautomat (cele mai multe) degetul mare poate rămâne pe clapa I când apeși clapa II.</p>
 <ul><li>Aerul devine <strong>mai rapid și mai concentrat</strong>, dar buzele nu strâng. Gândește vocala „i”.</li>
 <li>Trecerea <strong>Sol5 ↔ La5</strong> schimbă clapa de octavă: exerseaz-o legat, foarte rar.</li>

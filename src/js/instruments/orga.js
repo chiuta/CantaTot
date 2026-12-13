@@ -784,7 +784,7 @@
     {
       id: 'cum-functioneaza', title: 'Cum funcționează orga', level: 1, minutes: 6,
       html: `<p>Orga cu tuburi este un instrument de suflat cântat de la clape. Un ventilator electric (pe vremuri foale acționate cu piciorul sau de un ajutor) împinge aer într-un rezervor, iar de acolo în <strong>sumiere</strong>, cutiile pe care stau tuburile. Când apeși o clapă se deschide o supapă și aerul intră în tub; când ridici degetul, supapa se închide și sunetul se oprește pe loc.</p>
-<ul><li><strong>Tuburile</strong> sunt de două feluri: <em>labiale</em> (funcționează ca un fluier) și <em>cu ancie</em> (o lamă de metal vibrează, ca la trompetă sau oboi). Fiecare tub dă o singură notă.</li>
+<ul><li><strong>Tuburile</strong> sunt de două feluri: <em>labiale</em> (funcționează ca un fluier) și <em>cu ancie</em> (o lamă de metal vibrează, ca ancia unui clarinet sau a unui oboi). Fiecare tub dă o singură notă.</li>
 <li><strong>Registrul</strong> este un rând întreg de tuburi cu același timbru, câte unul pentru fiecare clapă. Îl pornești trăgând un buton (manubriu) de lângă clape.</li>
 <li><strong>Manualele</strong> sunt claviaturile pentru mâini (de obicei 2–3, fiecare cu 56–61 de clape). Fiecare manual are registrele lui.</li>
 <li><strong>Pedalierul</strong> este o claviatură mare pentru picioare (30–32 de clape) pe care se cântă basul.</li>
@@ -849,7 +849,7 @@
 <ul><li><strong>Legato</strong> – notele se ating. Obișnuit în muzica romantică și în corale lente.</li>
 <li><strong>Non-legato</strong> (atingerea „obișnuită” a barocului) – fiecare notă e puțin scurtată, ca silabele rostite limpede. Așa se cântă de regulă Bach și contemporanii lui, dacă nu scrie altceva.</li>
 <li><strong>Staccato</strong> – nota ține cam jumătate din valoare.</li>
-<li><strong>Nota repetată</strong> trebuie neapărat ridicată înainte de a fi apăsată din nou. O regulă practică, din școala franceză: prima notă pierde cam jumătate din valoare (la valori scurte) sau o pătrime (la valori lungi).</li>
+<li><strong>Nota repetată</strong> trebuie neapărat ridicată înainte de a fi apăsată din nou. O regulă practică: prima notă se scurtează puțin, cu atât mai mult cu cât valorile sunt mai scurte.</li>
 <li><strong>Accentul</strong> se obține ținând nota importantă mai mult și scurtând-o pe cea dinainte: mica pauză face ca nota următoare să pară mai puternică.</li></ul>
 <p>Ascultă aceeași frază în patru feluri și urmărește lungimea barelor.</p>`,
       demo: demoArtic,
@@ -870,7 +870,7 @@
 <p>Fiecare picior are două „degete”: <strong>vârful</strong>, notat <strong>^</strong>, și <strong>călcâiul</strong>, notat <strong>o</strong> (în unele ediții ∪). Semnele scrise <em>deasupra</em> portativului sunt pentru piciorul drept, cele de <em>dedesubt</em> pentru stângul.</p>
 <ul><li>Genunchii stau apropiați, iar mișcarea vine din gleznă, nu din coapsă.</li>
 <li>Stângul cântă mai ales jumătatea de jos a pedalierului, dreptul pe cea de sus.</li>
-<li>Clapele negre se cântă numai cu vârful.</li>
+<li>Clapele negre se cântă, de regulă, cu vârful.</li>
 <li><strong>Vârfuri alternate</strong> (stâng–drept–stâng) este tehnica veche, potrivită pentru Bach și pentru salturi.</li>
 <li><strong>Vârf–călcâi</strong> cu același picior leagă două clape vecine: piciorul stâng pune de obicei vârful pe nota de jos și călcâiul pe cea de sus, dreptul invers.</li>
 <li>Nu te uita la picioare. Găsești notele pipăind golurile dintre grupurile de clape negre (între Mi–Fa și Si–Do), exact ca la manual.</li></ul>
