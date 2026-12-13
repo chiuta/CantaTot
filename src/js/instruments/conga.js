@@ -636,7 +636,7 @@ button.conga-cell { cursor: pointer; }
       h('div.row', seg([[1, 'Ușor (pe timpi)'], [2, 'Mediu (optimi)']], level, (v) => { level = v; S.store.set('conga.eco.lvl', v); }, 'Dificultate'), speed),
       h('div.row', h('button.btn.primary', { type: 'button', onclick: start }, 'Ascultă și repetă')), tapB,
       h('div.conga-head', 'Modelul'), modelRow, h('div.conga-head', 'Tu'), youRow, status, stats,
-      h('p.muted.small', 'Prima măsură: modelul cântat de aplicație, cu pulsul marcat. A doua: repetă-l. Toleranța este de circa ±120 ms.')));
+      h('p.muted.small', 'Prima măsură: modelul cântat de aplicație, cu pulsul marcat. A doua: repetă-l. Toleranța este de circa ±140 ms.')));
     showStats();
   }
 

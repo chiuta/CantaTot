@@ -46,7 +46,7 @@
            '3.0 3.0 3.1 3.3 3.3 3.1 3.0 2.2 2.0 2.0 2.2 3.0 2.2:1.5 2.0:.5 2.0:2' },
     { id: 'frere', title: 'Frère Jacques (Frate Ioane)', by: 'canon tradițional francez, în Do major', bpm: 100, beats: 4,
       src: '2.0 2.2 3.0 2.0 2.0 2.2 3.0 2.0 3.0 3.1 3.3:2 3.0 3.1 3.3:2 ' +
-           '3.3:.5 3.4:.5 3.3:.5 3.1:.5 3.0 2.0 3.3:.5 3.4:.5 3.3:.5 3.1:.5 3.0 2.0 2.0 1.0 2.0:2 2.0 1.0 2.0:2' },
+           '3.3:.5 3.5:.5 3.3:.5 3.1:.5 3.0 2.0 3.3:.5 3.5:.5 3.3:.5 3.1:.5 3.0 2.0 2.0 1.0 2.0:2 2.0 1.0 2.0:2' },
     { id: 'clair', title: 'Au clair de la lune', by: 'cântec tradițional francez, în Do major (primele două fraze)', bpm: 96, beats: 4,
       src: '2.0 2.0 2.0 2.2 3.0:2 2.2:2 2.0 3.0 2.2 2.2 2.0:4 2.0 2.0 2.0 2.2 3.0:2 2.2:2 2.0 3.0 2.2 2.2 2.0:4' },
     { id: 'motiv', title: 'Motiv în La minor (original)', by: 'motiv ORIGINAL pentru exercițiu, în spirit andin, simplificat; nu e o piesă tradițională', bpm: 84, beats: 4,
@@ -541,7 +541,7 @@
     OPEN.forEach((m, i) => { const d = h('div', { style: { height: (30 + (m - lo) / (hi - lo) * 80) + 'px' } }, CN[i]); els.push(d); bars.append(d); });
     const tm = [];
     const playAll = () => { const w = A.now() + 0.05; OPEN.forEach((m, i) => { playMidi(m, { when: w + i * 0.55 }); tm.push(setTimeout(() => els.forEach((d, k) => d.classList.toggle('on', k === i)), i * 550)); }); tm.push(setTimeout(() => els.forEach((d) => d.classList.remove('on')), 5 * 550)); S.onLeave(stopAll); S.onLeave(() => tm.forEach(clearTimeout)); };
-    el.append(h('div.col', h('p.muted', 'Înălțimea fiecărei perechi (mai înalt = mai înalt sunetul). Observă: perechea 4 (La) e mai joasă decât perechile 2, 3 și 5.'), bars,
+    el.append(h('div.col', h('p.muted', 'Înălțimea fiecărei perechi (bară mai înaltă = sunet mai acut). Observă: perechea 4 (La) e mai joasă decât perechile 2, 3 și 5.'), bars,
       h('div.row', h('button.btn.primary', { type: 'button', onclick: playAll }, '▶ Ascultă acordajul în ordine')),
       h('h4', 'Sunete de referință'), refTones()));
   }

@@ -667,7 +667,7 @@
     },
     {
       id: 'piesa', title: 'Prima piesă: „Boil Them Cabbage Down”', level: 3, minutes: 15,
-      html: `<p>„Boil Them Cabbage Down” este un cântec tradițional american, de obicei prima piesă pe care o învață banjoiștii și violoniștii de bluegrass. Are opt măsuri și doar cele trei acorduri pe care le știi:</p>
+      html: `<p>„Boil Them Cabbage Down” este un cântec tradițional american, o piesă simplă, des întâlnită printre primele învățate la banjo și vioară în stilul bluegrass și old-time. Are opt măsuri și doar cele trei acorduri pe care le știi:</p>
 <table><tr><td>Sol</td><td>Do</td><td>Sol</td><td>Re7</td></tr><tr><td>Sol</td><td>Do</td><td>Sol · Re7</td><td>Sol</td></tr></table>
 <p>În stilul Scruggs, melodia nu se cântă separat: este <strong>ascunsă în rulou</strong>. Nota melodiei cade pe bătăile 1 și 3, iar restul optimilor sunt umplutură din acord și coarda 5.</p>
 <ol><li>Ascultă și fredonează melodia: Si Si · Do Do · Si Si · La La…</li>

@@ -788,7 +788,7 @@
     { id: 'oda', title: 'Prima piesă: „Odă bucuriei”', level: 2, minutes: 15, demo: (el) => songWidget(el, [SONGS[0]]), html: `
 <p>Tema din finalul Simfoniei a IX-a de Beethoven este piesa ideală de început: melodia merge aproape numai din clapă în clapă și stă în poziția de cinci degete în Do.</p>
 <ul>
-<li>Măsura este 4/4. Aproape toate notele sunt pătrimi; la sfârșitul fiecărei fraze apare ritmul <b>pătrime cu punct – optime – doime</b> (lung – scurt – lung).</li>
+<li>Măsura este 4/4. Aproape toate notele sunt pătrimi; la sfârșitul frazelor 1, 2 și 4 apare ritmul <b>pătrime cu punct – optime – doime</b> (lung – scurt – lung).</li>
 <li>Piesa are patru fraze. Prima, a doua și a patra sunt aproape identice; diferă doar ultima măsură.</li>
 <li>Începi pe <b>Mi</b>, cu degetul 3 al mâinii drepte.</li>
 <li>În fraza a treia apare un singur Sol grav, sub Do central. Îl cântă policele mâinii stângi, care stă pregătit pe clapă.</li>
