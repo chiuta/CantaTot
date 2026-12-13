@@ -156,7 +156,7 @@ button.taiko-c { cursor: pointer; height: 38px; }
   /* Piesă originală (compusă pentru acest curs, nu o piesă tradițională). */
   const SONG = {
     titles: ['1. Pulsul', '2. Pulsul', '3. Don – ka', '4. Doko', '5. Ostinato', '6. Ostinato (mai tare)', '7. Trei straturi', '8. Final'],
-    layers: [['D...D...D...D...'], ['D...D...D...D...'], ['D...D...D...D...', '..K...K...K...K.'], ['Dd..Dd..Dd..Dd..'], ['D...D...D...D...', '..s...s...s...s.'], ['D...D...D...D...', '..s...s...s...s.', 'K.......K.......'], ['D.......D.......', 'K...k...K...k...', 'S.s.S.s.S.s.S.s.'], ['D...D...D...D...', 'D...D...D...D...'].slice(0, 1).concat(['....K...K...K...']).concat(['S...............'])],
+    layers: [['D...D...D...D...'], ['D...D...D...D...'], ['D...D...D...D...', '..K...K...K...K.'], ['Dd..Dd..Dd..Dd..'], ['D...D...D...D...', '..s...s...s...s.'], ['D...D...D...D...', '..s...s...s...s.', 'K.......K.......'], ['D.......D.......', 'K...k...K...k...', 'S.s.S.s.S.s.S.s.'], ['D...D...D...D...', '....K...K...K...', 'S...............']],
     vols: [0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1]
   };
 
@@ -305,15 +305,15 @@ button.taiko-c { cursor: pointer; height: 38px; }
   function tabTrain(el) {
     const games = [{ id: 'ureche', label: 'Ureche', fn: gameEar }, { id: 'memorie', label: 'Repetă', fn: gameRepeat }, { id: 'ritm', label: 'Ritm', fn: gameTiming }];
     const box = h('div.col'), bar = h('div.taiko-opt', { style: { marginBottom: '10px' } });
-    const show = (g) => { S.ui; [...bar.children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.id === g.id)); box.replaceChildren(); g.fn(box); S.store.set(keyOf('game'), g.id); };
-    games.forEach((g) => bar.append(h('button.btn', { type: 'button', 'data-id': g.id, 'aria-pressed': 'false', onclick: () => { S.onLeaveGame && 0; show(g); } }, g.label)));
+    const show = (g) => { [...bar.children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.id === g.id)); box.replaceChildren(); g.fn(box); S.store.set(keyOf('game'), g.id); };
+    games.forEach((g) => bar.append(h('button.btn', { type: 'button', 'data-id': g.id, 'aria-pressed': 'false', onclick: () => { show(g); } }, g.label)));
     el.append(h('h3', 'Antrenament'), bar, box);
     show(games.find((g) => g.id === S.store.get(keyOf('game'), 'ureche')) || games[0]);
   }
 
   /* ----------------------------------------------------------------- tab Referință */
   function tabRef(el) {
-    const rows = [['Don', 'centrul pielii', 'sunet adânc, plin'], ['Ka', 'marginea pielii sau corpul', 'sunet sec, înalt'], ['Doko', 'don + o lovitură mai ușoară', 'alternezi mâinile; „pas” de bază'], ['Su / pauză', 'bachi rămâne sus', 'pauza face parte din ritm']];
+    const rows = [['Don', 'centrul pielii', 'sunet adânc, plin'], ['Ka', 'marginea pielii sau corpul', 'sunet sec, înalt'], ['Doko', 'don + o lovitură mai ușoară', 'alternezi mâinile; „pas” de bază'], ['Pauză', 'bachi rămâne sus', 'pauza face parte din ritm']];
     const t = h('table.tbl', { style: { width: '100%', borderCollapse: 'collapse' } }, h('tr', h('th', 'Silabă'), h('th', 'Unde'), h('th', 'Sunet / rol')));
     rows.forEach((r) => t.append(h('tr', ...r.map((c) => h('td', { style: { padding: '6px 8px', borderTop: '1px solid var(--line)' } }, c)))));
     el.append(h('div.card', h('strong', 'Kuchishōga (silabe)'), h('div.scroll-x', t), h('p.small.muted', 'Simplificat: silabele și loviturile variază între școli și ansambluri. Verifică cu profesorul tău.')),
