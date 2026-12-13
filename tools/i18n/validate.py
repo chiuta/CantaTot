@@ -11,6 +11,9 @@ for i in range(1, 5):
     if not os.path.exists(p): print('LIPSEȘTE', p); bad += 1; continue
     t = json.load(open(p))
     for k in src:
+        if not k.strip():
+            if t.get(k) != k: print('cheie albă modificată', repr(k)); bad += 1
+            continue
         if k not in t or not isinstance(t[k], str) or not t[k].strip(): print('cheie lipsă/goală', i, repr(k[:50])); bad += 1; continue
         if ph(k) != ph(t[k]): print('placeholder', repr(k[:50]), repr(t[k][:50])); bad += 1
         if k.startswith(' ') and not t[k].startswith(' '): print('spațiu inițial pierdut', repr(k)); bad += 1
