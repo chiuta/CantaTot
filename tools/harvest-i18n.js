@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: Apache-2.0 */
 // Crawls the app in Romanian and records every string that goes through School.i18n.t (UI literals, names, tab labels, lesson titles).
-// Usage: python3 -m http.server 8810 -d src & node tools/harvest-i18n.js http://localhost:8810/ tools/i18n-source.json
+// Usage: python3 -m http.server 8810 -d src & node tools/harvest-i18n.js http://localhost:8810/ tools/i18n/source.json
 const {chromium}=require('playwright');const fs=require('fs');
 (async()=>{const url=process.argv[2],out=process.argv[3];const b=await chromium.launch();
 const p=await b.newPage({viewport:{width:1200,height:900}});p.on('pageerror',e=>console.log('ERR',e.message));
