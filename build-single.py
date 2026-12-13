@@ -16,7 +16,7 @@ VERSION = '1.0.0'
 UPDATED = '2026-12-13'
 HOST = 'https://cantatot.chiuta.ro/'
 TITLE = 'CantaTot — învață să cânți la 90 de instrumente'
-DESC = ('Școală de muzică interactivă, în română: lecții pas cu pas, instrumente virtuale pe care le cânți în pagină '
+DESC = ('Școală de muzică interactivă: lecții pas cu pas, instrumente virtuale pe care le cânți în pagină '
         'și un plan de exersare personalizat, pentru 90 de instrumente. Un singur fișier HTML, funcționează offline.')
 MODULES = 'core,store,dialog,exit,view,a11y,share,ux,label,bundle,qr,p2p,sync,history,tts'.split(',')
 
@@ -35,6 +35,29 @@ html, n_scripts = re.subn(r'<script src="(js/[^"]+)"></script>', lambda m: '<scr
 html = html.replace('{{VERSION}}', VERSION).replace('{{UPDATED}}', UPDATED)
 
 kit = read(os.path.join(ROOT, 'vendor', 'fff-kit-1.8.2.html')).replace('{{SLUG}}', SLUG)
+
+
+def extend_kit(kit):
+    """Adaugă limbile suplimentare (tools/i18n/kit-<cod>.json) la kitul FFF: lista SUP, LOC și JSON-ul fff-i18n."""
+    LOC = {'zh': 'zh-CN', 'hi': 'hi-IN', 'ar': 'ar-SA', 'bn': 'bn-BD', 'ru': 'ru-RU', 'ja': 'ja-JP', 'ur': 'ur-PK', 'id': 'id-ID', 'tr': 'tr-TR',
+           'ko': 'ko-KR', 'vi': 'vi-VN', 'pl': 'pl-PL', 'uk': 'uk-UA', 'nl': 'nl-NL', 'el': 'el-GR', 'cs': 'cs-CZ', 'sv': 'sv-SE', 'th': 'th-TH', 'fa': 'fa-IR'}
+    m = re.search(r'(<script type="application/json" id="fff-i18n">)(.*?)(</script>)', kit, re.S)
+    data = json.loads(m.group(2)); added = []
+    for code in LOC:
+        p = os.path.join(ROOT, 'tools', 'i18n', 'kit-%s.json' % code)
+        if not os.path.exists(p): continue
+        tr = json.load(open(p, encoding='utf-8'))
+        for mod in data:
+            data[mod][code] = dict(data[mod]['en'], **tr.get(mod, {}))
+        added.append(code)
+    if not added: return kit
+    kit = kit[:m.start(2)] + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + kit[m.end(2):]
+    kit = kit.replace("var SUP = ['ro', 'en', 'fr', 'it', 'es', 'pt', 'hu', 'de'];", "var SUP = ['ro', 'en', 'fr', 'it', 'es', 'pt', 'hu', 'de'%s];" % ''.join(", '%s'" % c for c in added), 1)
+    kit = kit.replace("hu: 'hu-HU'};", "hu: 'hu-HU'%s};" % ''.join(", %s: '%s'" % (c, LOC[c]) for c in added), 1)
+    return kit
+
+
+kit = extend_kit(kit)
 
 jsonld = {
     '@context': 'https://schema.org', '@type': 'WebApplication', 'name': NAME, 'description': DESC, 'url': HOST,
