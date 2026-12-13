@@ -153,3 +153,6 @@ kbd { font: 600 .82rem var(--font-body); border: 1px solid var(--line); border-b
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
 select, .input { max-width: 100%; }
+
+#site-foot { text-align: center; color: var(--muted); font-size: .8rem; padding: 28px 16px 4px; }
+.app-version { text-align: center; color: var(--muted); font-size: .75rem; margin: 4px 0 28px; }

@@ -3,12 +3,19 @@
 Aplicație web în limba română, într-un singur fișier HTML, care te învață să cânți la 90 de instrumente: lecții progresive, instrument virtual pe ecran, jocuri de antrenament și un plan de exersare personalizat (nivel, minute pe zi, scop).
 
 ## Folosire
-Deschide `index.html` într-un browser. Fără server, fără instalare, fără dependențe. Progresul se salvează local, în browser (`localStorage`). Fonturile se încarcă de la Google Fonts, iar fără rețea apar cele implicite.
+Deschide `index.html` într-un browser. Fără server, fără instalare, fără dependențe. Progresul se salvează local, în browser (`localStorage`). Funcționează 100% offline: nicio cerere externă, fără telemetrie, fonturile sunt cele ale sistemului.
+
+![CantaTot](screenshot.png)
+
+## Fără urmărire (FFF kit)
+Fișierul include kitul „trade-free” FFF (`vendor/fff-kit-1.8.2.html`): apasă pe linia „Versiune” din subsol ca să deschizi dialogul de transparență (cereri externe: 0, permisiuni, dimensiune, SHA-256). Politica CSP e generată la build cu hash pentru fiecare script inline, iar SHA-256 din `fff-info` se poate verifica împotriva fișierului.
 
 ## Structură
 - `index.html` – aplicația completă (generată).
 - `src/` – sursele: `css/app.css`, `js/core.js` (audio, rutare, plan personalizat) și un modul pe instrument în `js/instruments/`.
-- `build-single.py` – reconstruiește `index.html` din `src/`: `python3 build-single.py`.
+- `vendor/` – kitul FFF inclus la build.
+- `screenshot.png` – imaginea de previzualizare (Open Graph / Twitter), 1280×800.
+- `build-single.py` – reconstruiește `index.html` din `src/`, adaugă kitul, CSP, metadate și hash-ul: `python3 build-single.py`.
 - `MODULE_API.md` – contractul unui modul de instrument; `BRIEF_COMMON.md` – cerințele de conținut.
 
 ## Limite
