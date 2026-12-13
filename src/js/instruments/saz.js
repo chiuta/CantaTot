@@ -180,7 +180,7 @@
     api.flash = flash;
     api.play = play;
     api.reset = () => { def().forEach((c, i) => (frets[i] = c)); layout(); if (o.onFret) o.onFret(-1); };
-    api.neutral = () => { api.reset(); frets[2] = 350; frets[9] = 1050; layout(); if (o.onFret) o.onFret(2, 350); };
+    api.neutral = () => { api.reset(); frets[2] = 350; layout(); if (o.onFret) o.onFret(2, 350); };
     api.mark = (ci, j, cls) => { const z = api.zones[ci] && api.zones[ci][j]; if (z) z.classList.add(cls || 'mk'); };
     api.clear = () => courses.forEach((ci) => api.zones[ci].forEach((z) => z.classList.remove('mk', 'ok', 'no')));
     layout();
@@ -197,7 +197,7 @@
   ];
   function cellsFor(seq) {
     return seq.map((e) => e.s ? h('span.saz-cell', h('small', 'strum'), h('b', e.s === 'D' ? '↓' : e.s === 'U' ? '↑' : '·'))
-      : h('span.saz-cell', h('small', CL[e.c] + (e.d ? '+A' : '')), h('b', e.f)));
+      : h('span.saz-cell', h('small', CL[e.c] + (e.d ? '+A' : '')), h('b', String(e.f))));
   }
   function pieceCard(p, opt) {
     opt = opt || {};
@@ -279,7 +279,7 @@
     const b = board({ n: 8, L: 900, edit: true, courses: [2, 1], onPlay: (ci, j, c) => { rd.textContent = CFULL[ci] + ', perdeaua ' + j + ': ' + label(ci, c); }, onFret: (i, c) => { if (i >= 0) { const d = c - (i + 1) * 100; rd.textContent = 'Perdeaua ' + (i + 1) + ': ' + (d > 0 ? '+' : '') + d + ' cenți față de pian'; } else rd.textContent = 'Perdele readuse la semitonuri egale.'; } });
     el.append(h('div.stage', h('div.scroll-x', b.el), rd,
       h('div.row', h('button.btn', { type: 'button', onclick: () => b.reset() }, 'Semitonuri egale'), h('button.btn', { type: 'button', onclick: () => b.neutral() }, 'Treaptă neutră (ilustrativ)'))),
-      h('p.small.muted', 'Un cent = a suta parte dintr-un semiton. O „koma” din teoria turcă este aproximativ 22,6 cenți (1/53 dintr-o octavă). „Treapta neutră” de aici (350 ¢ pe perdeaua 3, 1050 ¢ pe perdeaua 10) este doar o demonstrație, nu o reprezentare exactă a unui makam.'));
+      h('p.small.muted', 'Un cent = a suta parte dintr-un semiton. O „koma” din teoria turcă este aproximativ 22,6 cenți (1/53 dintr-o octavă). „Treapta neutră” de aici (350 ¢ pe perdeaua 3) este doar o demonstrație, nu o reprezentare exactă a unui makam.'));
   }
 
   function demoTremolo(el) {

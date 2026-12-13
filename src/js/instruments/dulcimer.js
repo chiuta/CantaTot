@@ -347,7 +347,7 @@
   ];
   function modeFrets(start) {
     // 8 trepte din gama diatonică de Re major pornind de la lunetă (începe de la coarda deschisă La = fretul 0, dar gama e aceeași pe tot griful)
-    const dia = [0, 2, 4, 5, 7, 9, 10, 12, 14, 16, 17, 19]; // semitonuri pe coarda La, fără 6½
+    const dia = [0, 2, 4, 5, 7, 9, 10, 12, 14, 16, 17, 19, 21, 22, 24]; // semitonuri pe coarda La, fără 6½
     const res = [], base = dia.indexOf(FRETS[start].s);
     for (let i = 0; i < 8; i++) res.push(dia[base + i]);
     return res.filter((x) => x != null);
@@ -356,7 +356,7 @@
     const b = makeBoard({ tuning: 'DAA' }), T = bag();
     const sels = MODES.map((m) => h('button.btn', { type: 'button', onclick: () => {
       T.clear(); const sem = modeFrets(m[2]), t0 = A.now() + 0.05; dronesSound('DAA', t0, 0.25);
-      sem.forEach((s, k) => { const fi = FRETS.findIndex((f) => f.s === s); sound(TUN.DAA.open[0] + s, t0 + 0.3 + k * 0.4, 0.8); T.after(300 + k * 400, () => { b.setNoter(fi); b.anim(0, fi); b.say(m[0] + ': lunetă ' + FRETS[fi].lab + ' = ' + full(TUN.DAA.open[0] + s)); }); });
+      sem.forEach((s, k) => { const fi = FRETS.findIndex((f) => f.s === s); sound(TUN.DAA.open[0] + s, t0 + 0.3 + k * 0.4, 0.8); T.after(300 + k * 400, () => { if (fi < 0) return; b.setNoter(fi); b.anim(0, fi); b.say(m[0] + ': lunetă ' + FRETS[fi].lab + ' = ' + full(TUN.DAA.open[0] + s)); }); });
     } }, m[0]));
     el.append(h('div.col', b.el, h('div.dulcimer-ctl', ...sels),
       h('p.small.muted', 'Toate modurile folosesc aceleași note ca Re major (La, Si, Do♯, Re, Mi, Fa♯, Sol), doar începi de pe altă lunetă. Scara afișată de la lunetă la octava ei, pe coarda melodică DAA.')));
@@ -461,7 +461,7 @@
     {
       id: 'piese', title: 'Piese cu drone: Oda bucuriei', level: 3, minutes: 12, demo: pieceDemo('ode'),
       html: `<p>Temă din Simfonia a IX-a de Beethoven (domeniu public), transpusă în Re major pe coarda melodică. Folosește noterul și lasă drone-urile să sune.</p>
-<p>Cântă mai întâi lent, apoi urmărește ritmul punctat din măsura a patra („3 4 4 3 | 3 —”). Repetă cu drone continuu din tabul „Cântă”.</p>
+<p>Cântă mai întâi lent, apoi urmărește ritmul punctat din măsura a patra („5 4 | 4 —”, cu prima notă mai lungă). Repetă cu drone continuu din tabul „Cântă”.</p>
 <p>În tabul „Piese” găsești încă patru melodii, inclusiv un motiv original scris pentru curs.</p>`,
     },
     {
@@ -542,7 +542,7 @@
         api.msg.textContent = ok ? 'Corect!' : 'Nu. Era ' + full(target) + '; luneta ' + FRETS[fretOf('DAA', target)].lab + '.';
         target = null; T.after(900, api.next);
       }; }
-      else { target = midiAt('DAA', 0, rnd([0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11])); api.pr.textContent = full(target).replace(/ \(.*/, '') + ' (' + M.name(target, false) + ')'; api.msg.textContent = ''; }
+      else { target = midiAt('DAA', 0, rnd([0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11])); api.pr.textContent = full(target); api.msg.textContent = ''; }
     });
     void g1;
     // Joc 2: ureche

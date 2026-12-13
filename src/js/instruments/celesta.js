@@ -546,7 +546,8 @@
 .celesta-cell small { font-size: .62rem; color: #9fb3ab; }
 .celesta-cell.celesta-cur { background: rgba(224,164,67,.28); border-color: #e0a443; }
 .celesta-check { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; font-weight: 600; font-size: .9rem; cursor: pointer; }
-.celesta-check input { width: 18px; height: 18px; accent-color: #e0a443; }
+.celesta-check input[type=checkbox] { width: 18px; height: 18px; accent-color: #e0a443; }
+.celesta-check input[type=range] { width: 130px; accent-color: #e0a443; }
 .celesta-sep { width: 1px; height: 28px; background: #33443f; }
 .celesta-tbl { width: 100%; border-collapse: collapse; font-size: .9rem; display: block; overflow-x: auto; }
 .celesta-tbl th, .celesta-tbl td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }

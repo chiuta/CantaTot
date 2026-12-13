@@ -288,7 +288,7 @@
     },
     {
       id: 'postura', title: 'Poziția la harpă și mâinile', level: 1, minutes: 8,
-      html: `<p>Stai pe un scaun stabil, fără brațe, la marginea scaunului, cu spatele drept și relaxat. Harpa se înclină ușor spre umărul <strong>drept</strong>; corpul ei se sprijină pe genunchi (harpe mici) sau pe podea între genunchi (harpe mari). Partea de sus a resonatorului atinge umărul sau pieptul, ca vibrațiile să se simtă.</p>
+      html: `<p>Stai pe un scaun stabil, fără brațe, la marginea scaunului, cu spatele drept și relaxat. Harpa se înclină ușor spre umărul <strong>drept</strong>; corpul ei se sprijină pe genunchi (harpe mici) sau pe podea între genunchi (harpe mari). Partea de sus a rezonatorului atinge umărul sau pieptul, ca vibrațiile să se simtă.</p>
 <ul><li><strong>Mâna stângă</strong> cântă corzile grave (la stânga mijlocului), <strong>mâna dreaptă</strong> cele înalte; ambele palme sunt orientate unul spre celălalt, ca și cum ai ține o minge mică.</li>
 <li>Degetele sunt numerotate: <strong>1 = degetul mare</strong>, <strong>2 = arătătorul</strong>, <strong>3 = mijlociul</strong>, <strong>4 = inelarul</strong>. Degetul mic nu se folosește la harpă.</li>
 <li>Coarda se ciupește cu <strong>pulpa</strong> degetului (nu cu unghia), prin închiderea degetului spre palmă; degetele sunt curbate, încheieturile moi, încheietura mâinii dreaptă.</li>
@@ -431,7 +431,7 @@
   /* ---------- player de acorduri / progresii ---------- */
   function chordPlayer(o) {
     o = o || {};
-    const hp = makeHarp({ start: 0, count: o.compact ? 12 : 12, noinfo: true });
+    const hp = makeHarp({ start: 0, noinfo: true });
     const bg = bag(); let pat = S.store.get('harpaceltica.pat', 3), prog = S.store.get('harpaceltica.prog', 1), bpm = 80, curBar = -1;
     pat = Math.min(pat, PATTERNS.length - 1); prog = Math.min(prog, PROGS.length - 1);
     const grid = h('div.hc-chords');
@@ -475,7 +475,7 @@
   /* ---------- pieseler (ascultă / ghidat) ---------- */
   function pieceTrainer(ids) {
     const list = ids ? PIECES.filter((p) => ids.includes(p.id)) : PIECES;
-    const hp = makeHarp({ nolever: true, start: 0, count: 12 }); const bg = bag();
+    const hp = makeHarp({ nolever: true, start: 0 }); const bg = bag();
     let pi = 0, mode = 'idle', pos = 0, ok = 0, bad = 0, items = seqOf(list[0]);
     const notes = h('div.hc-notes'), status = h('div.note', 'Alege ascultă sau cântă ghidat. Pârghiile sunt coborâte pentru piese în Do major.');
     const sel = ids && ids.length === 1 ? null : h('label.field', 'Piesa', h('select.input', { onchange: (e) => { pi = +e.target.value; load(); } }, list.map((p, k) => h('option', { value: k }, p.title))));

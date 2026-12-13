@@ -106,7 +106,7 @@
 .guz-row .btn{min-height:40px}
 .guz-read{font-variant-numeric:tabular-nums;font-weight:700}
 .guz-chips{display:flex;flex-wrap:wrap;gap:6px}
-.guz-chips span{min-width:38px;text-align:center;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);font-variant-numeric:tabular-nums}
+.guz-chips span{color:#14201e;min-width:38px;text-align:center;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface);font-variant-numeric:tabular-nums}
 .guz-chips span.on{background:var(--brass);color:#14201e;border-color:var(--brass)}
 .guz-chips small{display:block;font-size:.65rem;opacity:.7}
 .guz-tab{width:100%;border-collapse:collapse;font-size:.9rem}

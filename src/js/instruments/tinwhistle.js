@@ -95,7 +95,7 @@
       if (!opt.small) svg.append(sv('text', { x: 100, y: y + 5, class: 'tw-lbl' }, document.createTextNode(String(i + 1))));
     });
     if (!opt.small) {
-      svg.append(sv('text', { x: 4, y: 150, class: 'tw-hand' }, document.createTextNode('stânga')), sv('text', { x: 4, y: 318, class: 'tw-hand' }, document.createTextNode('dreapta')));
+      svg.append(sv('text', { x: 0, y: 0, class: 'tw-hand', transform: 'translate(26 224) rotate(-90)', 'text-anchor': 'middle' }, document.createTextNode('stânga')), sv('text', { x: 0, y: 0, class: 'tw-hand', transform: 'translate(26 342) rotate(-90)', 'text-anchor': 'middle' }, document.createTextNode('dreapta')));
     }
     const set = (f) => holes.forEach((c, i) => c.classList.toggle('on', f[i] === 'x'));
     if (opt.onToggle) {
@@ -384,6 +384,7 @@
 .tw-ctl,.tw-piece>.col{flex:1 1 240px;min-width:0}
 .tw-pdiag{flex:0 0 auto;color:var(--stage-ink,#e9efe9)}
 .tw-pdiag .tw-svg{color:var(--stage-ink,#e9efe9)}
+.stage kbd{color:#14201e}
 .tw-now{font:800 1.6rem var(--font-display)}
 .tw-blow{min-height:48px}
 .tw-q{min-width:44px}

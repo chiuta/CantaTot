@@ -95,6 +95,7 @@
 .charango-ch .ln { stroke: var(--ink); stroke-width: 1.4; } .charango-ch .nut { stroke: var(--ink); stroke-width: 4; }
 .charango-ch .fr { stroke: var(--muted); stroke-width: 1; } .charango-ch .dot { fill: var(--brass); stroke: var(--ink); stroke-width: 1; }
 .charango-ch .op { fill: none; stroke: var(--ink); stroke-width: 1.4; } .charango-ch text { fill: var(--muted); font: 10px var(--font-body); }
+.stage .charango-ch .ln, .stage .charango-ch .nut, .stage .charango-ch .op { stroke: #d9e2dd; } .stage .charango-ch .fr { stroke: #5d706a; } .stage .charango-ch text { fill: #b9c6bf; } .stage .charango-ch .dot { fill: #e0a443; stroke: #14201e; }
 .charango-mini { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
 .charango-mini > div { border: 1px solid var(--line); border-radius: 8px; padding: 8px; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
 .charango-mini > div.active { border-color: var(--brass); background: var(--brass-soft); }
