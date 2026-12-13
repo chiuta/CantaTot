@@ -221,7 +221,7 @@
       cur.steps.forEach((n, s) => {
         const on = n >= 0, hd = on ? (k++ % 2 ? 'S' : 'D') : '';
         hands[s] = hd;
-        strip.append(h('div.handpan-cell' + (s % cur.spb === 0 ? '.handpan-beat' : ''), h('b', on ? RO[n] : '·'), h('small', hd)));
+        strip.append(h('div.handpan-cell' + (s % cur.spb === 0 ? '.handpan-beat' : ''), h('b', on ? (n === 0 ? 'Ding' : RO[n]) : '·'), h('small', hd)));
       });
       info.textContent = cur.desc + ' Mâna sugerată: D = dreapta, S = stânga (doar o sugestie, alternează cum ți se pare natural).';
     }
@@ -312,7 +312,7 @@
     const cells = [];
     function draw() {
       tab.replaceChildren(); cells.length = 0;
-      cur.seq.forEach((e) => { const c = h('div.handpan-tcell', h('b', RO[e[0]]), h('small', INTL[e[0]] + ' · ' + durTxt(e[1]))); cells.push(c); tab.append(c); });
+      cur.seq.forEach((e) => { const c = h('div.handpan-tcell', h('b', e[0] === 0 ? 'Ding' : RO[e[0]]), h('small', INTL[e[0]] + ' · ' + durTxt(e[1]))); cells.push(c); tab.append(c); });
       info.textContent = 'Melodie ORIGINALĂ pentru exercițiu. ' + cur.note + ' Durate în timpi: 1 = un timp, ½ = jumătate.';
     }
     function mark() { cells.forEach((c, k) => { c.classList.toggle('handpan-cur', learning && k === pos); c.classList.toggle('handpan-done', learning && k < pos); }); pan.light(learning && pos >= 0 && pos < cur.seq.length ? [cur.seq[pos][0]] : null); }
