@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "slug": "cantatot",
+  "name": "CantaTot — învață să cânți la 90 de instrumente",
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "description": "Școală de muzică interactivă: lecții pas cu pas, instrumente virtuale pe care le cânți în pagină și un plan de exersare personalizat, pentru 90 de instrumente. Un singur fișier HTML, funcționează offline.",
+  "egress": [],
+  "permissions": [
+    "serviceWorker",
+    "localStorage"
+  ],
+  "storageKeys": [
+    "didgeridoo.earRhythm",
+    "didgeridoo.earVowel",
+    "didgeridoo.precBest",
+    "scoala.",
+    "scoala.lang"
+  ],
+  "sizeBytes": 9227250,
+  "sha256": "68d3d3d032535aaf03e386baf9a1bc2dee79291cef9e89f23bea42242c69a0ef",
+  "csp": {
+    "present": true,
+    "directives": {
+      "default-src": "'none'",
+      "script-src": "sha256×122",
+      "style-src": "'unsafe-inline'",
+      "img-src": "'self' data: blob:",
+      "media-src": "'self' data: blob:",
+      "connect-src": "'self' data: blob:",
+      "manifest-src": "'self'",
+      "worker-src": "'self'",
+      "base-uri": "'none'",
+      "form-action": "'none'",
+      "upgrade-insecure-requests": "''"
+    },
+    "scriptInline": "hash",
+    "connect": "'self' data: blob:"
+  },
+  "features": {
+    "export": true,
+    "import": true,
+    "i18n": [],
+    "pwa": {
+      "manifest": true,
+      "serviceWorker": true
+    },
+    "modules": [
+      "core",
+      "store",
+      "dialog",
+      "exit",
+      "view",
+      "a11y",
+      "share",
+      "ux",
+      "label",
+      "quality",
+      "bundle",
+      "qr",
+      "p2p",
+      "sync",
+      "history",
+      "tts"
+    ]
+  },
+  "kit": {
+    "version": "1.8.3",
+    "modules": [
+      "core",
+      "store",
+      "dialog",
+      "exit",
+      "view",
+      "a11y",
+      "share",
+      "ux",
+      "label",
+      "quality",
+      "bundle",
+      "qr",
+      "p2p",
+      "sync",
+      "history",
+      "tts"
+    ]
+  },
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 34,
+      "a11y": 96,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
+}
