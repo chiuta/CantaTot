@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "cantatot",
+  "slug": "CantaTot",
   "name": "CantaTot — învață să cânți la 90 de instrumente",
   "version": "1.0.0",
   "updated": "2026-12-13",
@@ -17,8 +17,8 @@
     "scoala.",
     "scoala.lang"
   ],
-  "sizeBytes": 9228851,
-  "sha256": "7e3ec638d85359cd98bb03aceeac889da403bdf854e02f6dde76c97bd6e94e39",
+  "sizeBytes": 9228852,
+  "sha256": "f7b208ee83ac2feeeecb7dc7c10132f09a65d71396b0b67523807f7dbe13c63b",
   "csp": {
     "present": true,
     "directives": {
@@ -88,8 +88,8 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 34,
-      "a11y": 96,
+      "perf": 23,
+      "a11y": 100,
       "bp": 100,
       "seo": 100
     },
